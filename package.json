@@ -7,6 +7,8 @@
     "build": "node scripts/build.mjs",
     "start": "node scripts/serve.mjs",
     "test": "npm --prefix playground test",
+    "test:models": "node scripts/glb/verify.mjs models && node scripts/glb/test-import.mjs",
+    "test:signs": "npm run build && cd .build/game && node engine/test-sign-patches.mjs",
     "playground": "npm --prefix playground start",
     "test:release": "node scripts/build.mjs --verify"
   },

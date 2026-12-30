@@ -1,8 +1,18 @@
 # Živinice 3D
 
+## 3D modeli za druge igre
+
+[Biblioteka modela](models/README.md) sadrži 531 GLB datoteku s ugrađenim teksturama, ukupno 3,43 GB. Otvori [znamenitosti](models/city/landmarks/), [vozila](models/library/car/), [likove](models/library/people/) ili [katalog](models/catalog.json). Za uvoz odabranog modela nije potrebno pokrenuti našu igru ni pristupiti njenom CDN-u.
+
+Za posljednju verziju bez historije preuzmi repozitorij ovom komandom.
+
+```sh
+git clone --depth 1 https://github.com/zlatkomarjanovic/zivinice-city.git
+```
+
 [Istraži grad](https://zivinice-3d.vercel.app/igra) pješice, autom ili u letu. Za vođenu turu otvori [obilazak Živinica](https://zivinice-3d.vercel.app/obilazak.html).
 
-## Lokalno pokretanje
+## Lokalno pokretanje cijele igre
 
 Koristi Node.js 22.12 ili noviji. Za instalaciju paketa i preuzimanje resursa s CDN-a potrebna je internetska veza. U korijenu repozitorija pokreni
 

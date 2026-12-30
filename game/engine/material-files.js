@@ -16,6 +16,7 @@
 import {decodeBC7,decodeBC5,supports} from './surface-arrays.js'
 import {zoneStream,scanLoader,matchingZones} from './atlas-zones.js'
 import {noiseTexture} from './surface-noise.js'
+import {signPatches} from './sign-patches.js'
 const block=(w,h=w)=>Math.max(1,w+3>>2)*Math.max(1,h+3>>2)*16
 
 // Each full page is 4 MiB. Keep at most four compressed pages in flight or
@@ -78,16 +79,16 @@ export async function openMaterials({T,renderer,load,size=1024,compressed=suppor
   const ext=gl.getExtension('EXT_texture_filter_anisotropic');if(ext)gl.texParameterf(gl.TEXTURE_2D_ARRAY,ext.TEXTURE_MAX_ANISOTROPY_EXT,Math.min(aniso,gl.getParameter(ext.MAX_TEXTURE_MAX_ANISOTROPY_EXT)))
   const p=renderer.properties.get(t);p.__webglTexture=g;p.__webglInit=true;t.name=name;t.generateMipmaps=false
   for(let m=0;m<mips;m++)stats.memory+=(compressed?block(Math.max(1,w>>m)):(Math.max(1,w>>m))**2*4)*count
-  const put=(mip,layer,depth,data)=>{
-   const s=Math.max(1,w>>mip);renderer.state.bindTexture(gl.TEXTURE_2D_ARRAY,g)
-   if(compressed)gl.compressedTexSubImage3D(gl.TEXTURE_2D_ARRAY,mip,0,0,layer,s,s,depth,format,data)
+  const put=(mip,layer,depth,data,x=0,y=0,width=Math.max(1,w>>mip),height=width)=>{
+   renderer.state.bindTexture(gl.TEXTURE_2D_ARRAY,g)
+   if(compressed)gl.compressedTexSubImage3D(gl.TEXTURE_2D_ARRAY,mip,x,y,layer,width,height,depth,format,data)
    else{
-    const each=block(s),length=s*s*4*depth
+    const each=block(width,height),length=width*height*4*depth
     if(!staging||staging.length<length)staging=new Uint8Array(length)
     const out=staging.subarray(0,length)
-    for(let k=0;k<depth;k++)(two?decodeBC5:decodeBC7)(data.subarray(k*each,(k+1)*each),s,s,out.subarray(k*s*s*4,(k+1)*s*s*4))
+    for(let k=0;k<depth;k++)(two?decodeBC5:decodeBC7)(data.subarray(k*each,(k+1)*each),width,height,out.subarray(k*width*height*4,(k+1)*width*height*4))
     gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,false);gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL,false);gl.pixelStorei(gl.UNPACK_ALIGNMENT,4)
-    gl.texSubImage3D(gl.TEXTURE_2D_ARRAY,mip,0,0,layer,s,s,depth,gl.RGBA,gl.UNSIGNED_BYTE,out)
+    gl.texSubImage3D(gl.TEXTURE_2D_ARRAY,mip,x,y,layer,width,height,depth,gl.RGBA,gl.UNSIGNED_BYTE,out)
    }
    stats.bytes+=data.length
   }
@@ -123,7 +124,7 @@ export async function openMaterials({T,renderer,load,size=1024,compressed=suppor
  for(let k=0;k<n;k++)mark(k)
 
  // The atlas has four pages at most in one go, small mips first as well.
- let atlas=null,pages=null
+ let atlas=null,pages=null,patch=null
  if(doc.atlas?.pages){
   const A=doc.atlas,half=size<1024?1:0,s=storage('surface pictures',A.size>>half,A.pages,A.levels-half,true,false,true);atlas=s.t
   const d=atlasTail;let o=0
@@ -137,7 +138,10 @@ export async function openMaterials({T,renderer,load,size=1024,compressed=suppor
   const g=s.g,base=v=>{renderer.state.bindTexture(gl.TEXTURE_2D_ARRAY,g);gl.texParameteri(gl.TEXTURE_2D_ARRAY,gl.TEXTURE_BASE_LEVEL,v)}
   base(A.big-half)
   const commit=(level,m)=>{base(level);stats.atlas=m}
-  pages=zoned?zoneStream(zone,half,load,s.put,commit):atlasStream(A,half,load,s.put,commit,half?2:4)
+  patch=signPatches(doc,half,s.put)
+  patch?.resident(A.big)
+  const upload=patch?(m,p,count,data)=>{s.put(m,p,count,data);patch.resident(m+half,p)}:s.put
+  pages=zoned?zoneStream(zone,half,load,upload,commit):atlasStream(A,half,load,upload,commit,half?2:4)
  }
  let noise
  if(doc.noise){const d=noiseData;noise=noiseTexture(T,{data:d,size:doc.noise.size,layers:doc.noise.layers})}else noise=noiseTexture(T)
@@ -168,13 +172,14 @@ export async function openMaterials({T,renderer,load,size=1024,compressed=suppor
   // A zoned pair becomes 5 MiB of RGBA. Never decode multiple pairs in
   // the same turn, or add one on top of a full turn of surface scans.
   if(pages?.step(compressed?limit:0,!done))done=true
-  if(staging&&!open&&!ready.length&&!pages?.busy())staging=null
+  if(!done&&limit>0&&patch?.step(Math.min(limit,compressed?524288:65536)))done=true
+  if(staging&&!open&&!ready.length&&!pages?.busy()&&!patch?.busy())staging=null
   return done
  }
  pull()
  const names=new Map(doc.rows.map(r=>[r.name,r.id]))
  return {doc,table,layerLine:doc.table.layerLine,arrays:{albedo:maps[0].t,normal:maps[1].t,surface:maps[2].t,noise},atlas,stats,step,
   row:name=>names.get(name),want(wishes){list=[...wishes,...doc.layers.map((_,k)=>[k,2])];pull()},
-  zoneFocus:pages?.focus,busy:()=>open+ready.length+(pages?.busy()||0),level:k=>have[k]+skip,
-  dispose(){gone=true;staging=null;pages?.close();for(const m of maps)gl.deleteTexture(m.g);if(atlas)gl.deleteTexture(renderer.properties.get(atlas).__webglTexture);table.dispose();noise.dispose()}}
+  zoneFocus:pages?.focus,busy:()=>open+ready.length+(pages?.busy()||0),signsReady:()=>patch?.busy(),level:k=>have[k]+skip,
+  dispose(){gone=true;staging=null;pages?.close();patch?.close();for(const m of maps)gl.deleteTexture(m.g);if(atlas)gl.deleteTexture(renderer.properties.get(atlas).__webglTexture);table.dispose();noise.dispose()}}
 }

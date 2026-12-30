@@ -240,7 +240,7 @@ export async function openTown({T,renderer,scene,source,desk=null,reduced=false,
    city.update(cam,velocity,dt)
    // Share one transfer budget across geometry, instance rows and textures.
    if(loading&&!reduced)materials.step(12*1048576)
-   else if(materials.busy()){
+   else if(materials.busy()||materials.signsReady()){
     const left=(dt>1/40?786432:city.stats.inflight>2?1.2e6:3e6)-city.stats.uploaded
     // Never starve one large layer on a continuous flight.
     if(left>0||city.stats.frame%4===0)materials.step(Math.max(0,left))
