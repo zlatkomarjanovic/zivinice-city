@@ -1,0 +1,5141 @@
+{
+ "version": 1,
+ "units": "metres",
+ "up": "Y",
+ "bytes": 3425731492,
+ "files": [
+  {
+   "path": "city/districts/alije-1.glb",
+   "bytes": 15055680,
+   "sha256": "f56d3962f50e0e98cd709393042e37ed13f4158928a5dad9159cc0e17f70be0c",
+   "meshes": 19,
+   "images": 2,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "city/districts/alije-2.glb",
+   "bytes": 1016432,
+   "sha256": "13c09b94974b255116b82d14364e6bdf61b18fef864e25809aa6898f3514e36a",
+   "meshes": 8,
+   "images": 7,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ],
+   "art": [
+    244
+   ]
+  },
+  {
+   "path": "city/districts/alije-3.glb",
+   "bytes": 15170360,
+   "sha256": "06c9040ea1d083845e020c984e35ef6e362b619b8cc8bab4604d7f7b331fd9e2",
+   "meshes": 9,
+   "images": 5,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "city/districts/alije-4.glb",
+   "bytes": 14905200,
+   "sha256": "75d139cd1b19a1efd0b2bd1ad3d74e0e112614b29bc4bad77b498396a60252a5",
+   "meshes": 1,
+   "images": 2,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "city/districts/alije-5.glb",
+   "bytes": 14900040,
+   "sha256": "9c55210b8718f44c23e2b8de589f7872b183480ce4e41e607c5fc76572fdeee9",
+   "meshes": 1,
+   "images": 2,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "city/districts/alije-dress.glb",
+   "bytes": 94984,
+   "sha256": "fe1d7ab8225790b5ce46c2b880c554235bed730d6e4e6840edd777a8686a0192",
+   "meshes": 8,
+   "images": 4
+  },
+  {
+   "path": "city/districts/alije-ground.glb",
+   "bytes": 5093800,
+   "sha256": "531f1c92e3558441878b7a1e0cdba26298511932e8451aed764ce0a147f455a7",
+   "meshes": 11,
+   "images": 8,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "city/districts/alije-kit.glb",
+   "bytes": 973408,
+   "sha256": "44a628e056259ebbabc6c0056fb4f1163abfa0d4ee3fcb2ad75c329a34f8218c",
+   "meshes": 8,
+   "images": 3,
+   "art": [
+    187,
+    319,
+    320
+   ]
+  },
+  {
+   "path": "city/districts/alije-roads.glb",
+   "bytes": 24223104,
+   "sha256": "79db45a728b01668f4daa23472a874b87f6a2656cf3e6b4f88f3752346ebdb56",
+   "meshes": 7,
+   "images": 8
+  },
+  {
+   "path": "city/districts/avenue-beds.glb",
+   "bytes": 48400,
+   "sha256": "97fdb0b2b52aadb15f0ebec1b28c46b38b220fef9b3952438960cb3c8a7a5a37",
+   "meshes": 3,
+   "images": 0,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "city/districts/block-frontage.glb",
+   "bytes": 223840,
+   "sha256": "ce826492aefd39c01096108fc5e536e9907ccdf0751aa4fc0e99779940cf8cd0",
+   "meshes": 2,
+   "images": 0,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "city/districts/boulevard-ground.glb",
+   "bytes": 13521448,
+   "sha256": "943d90cf0aa0133fdfb226f54cf9308fcabf7241c46a682c2282629d3277d3e7",
+   "meshes": 3,
+   "images": 9
+  },
+  {
+   "path": "city/districts/boulevard-terraces.glb",
+   "bytes": 5430636,
+   "sha256": "cfc3025d59fecb513969e72b16bf297274287b0bb2db566a57e183ff29328c3a",
+   "meshes": 1,
+   "images": 2
+  },
+  {
+   "path": "city/districts/boulevard.glb",
+   "bytes": 10203784,
+   "sha256": "ab4aeaa28dc28cf21bf2a5b60972e489614269892cba35cb60f3c13511af6566",
+   "meshes": 10,
+   "images": 10,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "city/districts/brick-paving.glb",
+   "bytes": 7747424,
+   "sha256": "3cd33f78755f4f5cf6aa7128f3d89538a94d145a0b08db0c3c3f580f1816a40f",
+   "meshes": 18,
+   "images": 9,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "city/districts/campus-finish.glb",
+   "bytes": 7567732,
+   "sha256": "c953bfe012d231941eddd08be1d283103f5faf7059f716c4e3679a60a914f4d4",
+   "meshes": 5,
+   "images": 6,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "city/districts/centre-build.glb",
+   "bytes": 30914400,
+   "sha256": "9c1ae3aef7ac3002a6901d315c87db840bef1b11562b0e96261c55d1297a46b4",
+   "meshes": 96,
+   "images": 28,
+   "art": [
+    193,
+    194,
+    195,
+    309,
+    310,
+    311,
+    313,
+    314
+   ]
+  },
+  {
+   "path": "city/districts/centre-square.glb",
+   "bytes": 629884,
+   "sha256": "1153ddf669eacfed1ea87fc721c7802dfc723b6f3aa005464a40667a38cdc916",
+   "meshes": 12,
+   "images": 5,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ],
+   "art": [
+    300,
+    301,
+    302,
+    303,
+    304
+   ]
+  },
+  {
+   "path": "city/districts/city-memorial.glb",
+   "bytes": 4213320,
+   "sha256": "1b5eefb13f11b1d4d22dcafc01d08e574e1370aee95e83979d636941265453b1",
+   "meshes": 9,
+   "images": 5,
+   "art": [
+    203
+   ]
+  },
+  {
+   "path": "city/districts/civic-garden.glb",
+   "bytes": 5456356,
+   "sha256": "613bafd58e6d54b57aa66fb7dfd458d77f7d92de83d4896e016d181b347560ba",
+   "meshes": 2,
+   "images": 3
+  },
+  {
+   "path": "city/districts/civic-walk.glb",
+   "bytes": 933800,
+   "sha256": "10b2cffba0baa60c907802f01710c73f94e1650839169f5906b649f397268275",
+   "meshes": 5,
+   "images": 3,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "city/districts/corridor.glb",
+   "bytes": 20450300,
+   "sha256": "39dcd00d13d157656102693adaa8831dd6d9a25391e4b764950b618778124be6",
+   "meshes": 53,
+   "images": 9,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ],
+   "art": [
+    232
+   ]
+  },
+  {
+   "path": "city/districts/court-ground.glb",
+   "bytes": 117308,
+   "sha256": "210cf0b11b5dc157d67ec14ee0ccb8c3269cb0c928a98d5b9804030e8bcd68eb",
+   "meshes": 1,
+   "images": 0
+  },
+  {
+   "path": "city/districts/culture.glb",
+   "bytes": 9868748,
+   "sha256": "74d6d3c6f6a62b8d75dcd2397bdeecbd53ecac50b05e418d4a759cfbbe50aa73",
+   "meshes": 36,
+   "images": 13,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "city/districts/district-kit.glb",
+   "bytes": 31110232,
+   "sha256": "d54db03fd616ca531c8e797c48d435f2091566327a5ae376e0e7e075a8a42cb2",
+   "meshes": 30,
+   "images": 22
+  },
+  {
+   "path": "city/districts/east.glb",
+   "bytes": 8263504,
+   "sha256": "af5b4d4df56892735f86acdbbf61877d292a15ae126f9c118d5cda084c8028de",
+   "meshes": 23,
+   "images": 5,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "city/districts/elvisa.glb",
+   "bytes": 6432544,
+   "sha256": "5fd27856ce58debbf8bb0a8128a4598fbda703da566b0aea1038df152bf628c9",
+   "meshes": 25,
+   "images": 7,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ],
+   "art": [
+    102,
+    103,
+    105
+   ]
+  },
+  {
+   "path": "city/districts/flower-beds.glb",
+   "bytes": 183744,
+   "sha256": "c4e19a8bd475fdd6cf05d6b0c85b9b98965c9c760d05b1f03229c61829447dd0",
+   "meshes": 5,
+   "images": 0,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "city/districts/fountain-paths.glb",
+   "bytes": 994680,
+   "sha256": "f6e95aa390c92fd2cab5aa432341a90235935e4d5446967ae365fce872ee1851",
+   "meshes": 3,
+   "images": 2,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "city/districts/frontage-detail.glb",
+   "bytes": 12620,
+   "sha256": "0df589e3f487934bba13e58a8bbc9b99c55ecdfab985c342c02756137e87e9d0",
+   "meshes": 2,
+   "images": 0,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "city/districts/fuel.glb",
+   "bytes": 22794432,
+   "sha256": "dd5d5adbe48d7ba71eab561953960ffbe71d165bb012be7fa0af867e0c4bf31a",
+   "meshes": 182,
+   "images": 19,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ],
+   "art": [
+    235
+   ]
+  },
+  {
+   "path": "city/districts/gaps.glb",
+   "bytes": 221056,
+   "sha256": "168b660cf1c88fa7eebaeca2494e3a8388b56ed25185834881382f905d710273",
+   "meshes": 1,
+   "images": 3,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "city/districts/ground-holes.glb",
+   "bytes": 4307684,
+   "sha256": "36ab6664502b2431eb4f924f2886176fda41f4505b01e4f4dc48eef840177b4b",
+   "meshes": 1,
+   "images": 3
+  },
+  {
+   "path": "city/districts/health-centre.glb",
+   "bytes": 182012,
+   "sha256": "d3ccdf49f9e5ed75b5760c826b945b0037aa086e6baf1344be6d24ececb67766",
+   "meshes": 3,
+   "images": 3,
+   "art": [
+    255,
+    256,
+    257
+   ]
+  },
+  {
+   "path": "city/districts/home-gardens.glb",
+   "bytes": 16173700,
+   "sha256": "d16fdf870e1683714d9bd71e399a3134729f8aa5e658c20e83618e5180f46340",
+   "meshes": 1833,
+   "images": 3
+  },
+  {
+   "path": "city/districts/homes.glb",
+   "bytes": 17627240,
+   "sha256": "24db0425313cf6faf54ff2aa7cd4270c826ac53c3e02ea698c1585fb6674a7c1",
+   "meshes": 204,
+   "images": 5,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "city/districts/house-openings.glb",
+   "bytes": 3576224,
+   "sha256": "1de21611aaa284997ad4dc12566df4234de5daf5de380019f1e6fc5e44bc2442",
+   "meshes": 1,
+   "images": 3
+  },
+  {
+   "path": "city/districts/kugla.glb",
+   "bytes": 4828568,
+   "sha256": "0482236ac11ea65786d2ac5e1913e156671007095b7ded6d2eba5324accec904",
+   "meshes": 3,
+   "images": 3
+  },
+  {
+   "path": "city/districts/landmark-sites.glb",
+   "bytes": 106996,
+   "sha256": "9c2955cd3d89dd4ed745321a427e7f26f827a53ad780dcedb8a14fb6e40b3368",
+   "meshes": 2,
+   "images": 2,
+   "art": [
+    144,
+    145
+   ]
+  },
+  {
+   "path": "city/districts/lily-park.glb",
+   "bytes": 7302192,
+   "sha256": "d1c8d7463783724fdef106a2bb9417924ff6e41376668d5ad879f10e198cea1f",
+   "meshes": 24,
+   "images": 7,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ],
+   "art": [
+    199,
+    200,
+    201
+   ]
+  },
+  {
+   "path": "city/districts/markanova.glb",
+   "bytes": 7155204,
+   "sha256": "52b58568f9025a5b12b7b8d33e3fef24e08a21f67b353e0c58382574645880ce",
+   "meshes": 26,
+   "images": 11,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ],
+   "art": [
+    224,
+    225,
+    226
+   ]
+  },
+  {
+   "path": "city/districts/meet.glb",
+   "bytes": 3737668,
+   "sha256": "9681a251a0cd6fd6c66a40a42b1836f5931942a694691d660b5d4bfb85d0da0b",
+   "meshes": 1,
+   "images": 1
+  },
+  {
+   "path": "city/districts/nature-pond.glb",
+   "bytes": 966244,
+   "sha256": "ccae8e47cb71c469c98af4b13fee991d3db22d88342c7293c8b042dab95e90fb",
+   "meshes": 3,
+   "images": 3
+  },
+  {
+   "path": "city/districts/park-cafe.glb",
+   "bytes": 3813200,
+   "sha256": "91fc51f6aedb1056644adc2984f749d071c003062e94d94b2427dccb555f1546",
+   "meshes": 38,
+   "images": 16,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ],
+   "art": [
+    307
+   ]
+  },
+  {
+   "path": "city/districts/park-details.glb",
+   "bytes": 1087452,
+   "sha256": "f3a04cebc8527cd46a409588ade2751de8e506c212b15368bbe58f80485c4174",
+   "meshes": 5,
+   "images": 3,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "city/districts/park-fountain.glb",
+   "bytes": 646260,
+   "sha256": "8b6e631590598a133c4b2f0192217f48e19b84eab1d6be4bd7165ffa17cb2419",
+   "meshes": 3,
+   "images": 1
+  },
+  {
+   "path": "city/districts/park-joins.glb",
+   "bytes": 4284740,
+   "sha256": "4ee2c41e24054c31d4cbe1c53dd8c5ddaaee92e08b771bc8f9637cf6fc5cb4dc",
+   "meshes": 3,
+   "images": 3,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "city/districts/park-layout.glb",
+   "bytes": 24789548,
+   "sha256": "aeb090f9cd693c9b2860e2569f2b1c1eb50894bdecf27131a5ed71d8ac24cc57",
+   "meshes": 2,
+   "images": 12,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "city/districts/pijaca.glb",
+   "bytes": 6374928,
+   "sha256": "5f9afff4a414a04e28dbf52393df221e07c89643194a81a0c8c05d8a254a1fd0",
+   "meshes": 80,
+   "images": 8,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ],
+   "art": [
+    223
+   ]
+  },
+  {
+   "path": "city/districts/promenade.glb",
+   "bytes": 28308900,
+   "sha256": "850cce82d6f5a6a28aaaf14205e0d3522de728b6d15d5ba9f156175b8d941705",
+   "meshes": 49,
+   "images": 18,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ],
+   "art": [
+    95,
+    96,
+    97
+   ]
+  },
+  {
+   "path": "city/districts/public-offices.glb",
+   "bytes": 358660,
+   "sha256": "7cd3460471951f1919da2be9640846a058e7f9ee51b8bf33fee331cd7372c30d",
+   "meshes": 4,
+   "images": 4,
+   "art": [
+    315,
+    316,
+    317,
+    318
+   ]
+  },
+  {
+   "path": "city/districts/room-window.glb",
+   "bytes": 4289284,
+   "sha256": "d7af3daa3abd3d4b94f2cf4152cdfb4d416cd04709023aa586dd7945602b5880",
+   "meshes": 22,
+   "images": 9
+  },
+  {
+   "path": "city/districts/school-graffiti.glb",
+   "bytes": 425600,
+   "sha256": "85a334816d8a3c7e550e991ad2ae62da70f64a5aeb7fcf8fb9c060cd67494f9e",
+   "meshes": 1,
+   "images": 1,
+   "art": [
+    183
+   ]
+  },
+  {
+   "path": "city/districts/school-hall.glb",
+   "bytes": 881592,
+   "sha256": "65b0ee43ba2192cfb0029d5a3a28c65caef6d61aa1251c8a6ce00dca59ca2758",
+   "meshes": 1,
+   "images": 3
+  },
+  {
+   "path": "city/districts/school-kit.glb",
+   "bytes": 54720416,
+   "sha256": "2fe43ade7d9b1f2e99fc69fc87bc5093d4ae908865877a4f97244b22842a8c5b",
+   "meshes": 431,
+   "images": 60
+  },
+  {
+   "path": "city/districts/schools.glb",
+   "bytes": 7497480,
+   "sha256": "04273ed89263c7945c978345ed2cf0e6a120c74d828ba13157fcb5e99540083e",
+   "meshes": 43,
+   "images": 8,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ],
+   "art": [
+    178,
+    179
+   ]
+  },
+  {
+   "path": "city/districts/seka-atelier.glb",
+   "bytes": 93488,
+   "sha256": "fb88ef2ec7928a8b35fe66db7c32150545762ebbe6ea90ba107373e75ff69d9f",
+   "meshes": 5,
+   "images": 0,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "city/districts/shop-street.glb",
+   "bytes": 3783168,
+   "sha256": "035e496af4579d32c594b64224d4be5a316c56e938ef7d5e533e5b4d2d4a9b8f",
+   "meshes": 3,
+   "images": 3,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "city/districts/shopkit.glb",
+   "bytes": 3711128,
+   "sha256": "2d9c49ed9f31ce0b4f496dbd2045c9c35be532e9db425ae5821fc1164953e62d",
+   "meshes": 6,
+   "images": 4,
+   "art": [
+    188,
+    196
+   ]
+  },
+  {
+   "path": "city/districts/sites.glb",
+   "bytes": 7049492,
+   "sha256": "1a1702b9c4ec415618dc6fd74c6d6a8db47d81e1a3a55f50b99cb046c4b101bd",
+   "meshes": 11,
+   "images": 7,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ],
+   "art": [
+    121,
+    122
+   ]
+  },
+  {
+   "path": "city/districts/south.glb",
+   "bytes": 7281336,
+   "sha256": "d99c6bf0b5b67e3368cc9dee6a8df4a46d3dfa2ac725709e2e86f75972e7a97b",
+   "meshes": 24,
+   "images": 3,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ],
+   "art": [
+    98
+   ]
+  },
+  {
+   "path": "city/districts/station-yard.glb",
+   "bytes": 1418552,
+   "sha256": "65afee03cd0e036c60cb10831f6305011021892941dd6d6d102313848a00e203",
+   "meshes": 3,
+   "images": 6,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "city/districts/street-building-01.glb",
+   "bytes": 65114524,
+   "sha256": "5e1ca33f01aa1f420ea168ca1dc9036043ed5d7a754e6955542695f385323a78",
+   "meshes": 188,
+   "images": 54,
+   "art": [
+    243,
+    245,
+    258,
+    259,
+    260,
+    261,
+    262,
+    263,
+    264,
+    265,
+    266,
+    267,
+    268,
+    269,
+    270,
+    271,
+    272,
+    273,
+    274,
+    275,
+    276
+   ]
+  },
+  {
+   "path": "city/districts/street-building-02.glb",
+   "bytes": 68391256,
+   "sha256": "993b56b78ed17e23f82a1f0de7199ba0afe461be9623cd10b66419ef8cb22b5b",
+   "meshes": 150,
+   "images": 51,
+   "art": [
+    277,
+    278,
+    279,
+    280,
+    281,
+    282,
+    283,
+    284,
+    285
+   ]
+  },
+  {
+   "path": "city/districts/street-building-03.glb",
+   "bytes": 24476004,
+   "sha256": "5c133aa9953c6d8e96ea14c4e9b6c163a0cd63dcafdf7938c34c6ae6d6da753f",
+   "meshes": 45,
+   "images": 24
+  },
+  {
+   "path": "city/districts/transport-finish.glb",
+   "bytes": 17301128,
+   "sha256": "2e87d5b434ab6a3bcec8b86eaad929484d0e315b1f929910c12f0b2caf7cb8fd",
+   "meshes": 8,
+   "images": 6,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "city/districts/urban.glb",
+   "bytes": 361676,
+   "sha256": "8547c5f08e4c8e27d60273f0aca841469aaa45ba8b77189a1d3a4c655f374618",
+   "meshes": 62,
+   "images": 0
+  },
+  {
+   "path": "city/districts/walk-bulevar.glb",
+   "bytes": 5435700,
+   "sha256": "a2a19128c427b2ae43aede7853691c3d5c2cc47926341e4b4255a6a8b65db176",
+   "meshes": 25,
+   "images": 8,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ],
+   "art": [
+    191,
+    192
+   ]
+  },
+  {
+   "path": "city/districts/walk-centre.glb",
+   "bytes": 11296640,
+   "sha256": "f17b93cea46cdbb5bcc8607e08e76ff99bef39f4c17617c8c47941b4b970b40f",
+   "meshes": 65,
+   "images": 24,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ],
+   "art": [
+    202,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215,
+    216,
+    217,
+    218,
+    219,
+    220,
+    221,
+    222
+   ]
+  },
+  {
+   "path": "city/districts/walk-end.glb",
+   "bytes": 8035880,
+   "sha256": "57a6113103996682bc7a13f55204c52fd366c9bd01eef898ef24b0e4d1a45009",
+   "meshes": 37,
+   "images": 8,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ],
+   "art": [
+    238
+   ]
+  },
+  {
+   "path": "city/districts/walk-school.glb",
+   "bytes": 6260732,
+   "sha256": "0ec97784857b1ff488f980cd26e78d5b81b03afe3b04aee24c7242ccbdbbc5c3",
+   "meshes": 5,
+   "images": 6,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "city/districts/walk-start.glb",
+   "bytes": 6336980,
+   "sha256": "ed0d6b8b50b321560e4a3b5933471ee304bf7c7d03aedd0702ac53c2c17514a4",
+   "meshes": 39,
+   "images": 6,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ],
+   "art": [
+    197
+   ]
+  },
+  {
+   "path": "city/districts/windows.glb",
+   "bytes": 2798640,
+   "sha256": "8ffb455bf6ef02538a0d1ae26d52c93802efed326beb75ded7aa26b9bafe5f17",
+   "meshes": 1,
+   "images": 2,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "city/housing/houses-01.glb",
+   "bytes": 71487116,
+   "sha256": "f31ebbc9398bc04d41f7237082857a53f1921477cf4ab8e080b6126d628372bc",
+   "meshes": 1208,
+   "images": 45
+  },
+  {
+   "path": "city/housing/houses-02.glb",
+   "bytes": 72005688,
+   "sha256": "d2b4aa28956874109246d3014edbf7d99045d119ae81e2a57b61271e6486948e",
+   "meshes": 1348,
+   "images": 45
+  },
+  {
+   "path": "city/housing/houses-03.glb",
+   "bytes": 71974536,
+   "sha256": "67122a7551db0e33eaef88b1ffa0b11ca20e449f1a8bd02d80bd0d507e51720c",
+   "meshes": 1341,
+   "images": 45
+  },
+  {
+   "path": "city/housing/houses-04.glb",
+   "bytes": 71924976,
+   "sha256": "0bdb95e1fd8d2d355d9690c4f6602c7f3ca926240cc256cc29707a4a65c2db54",
+   "meshes": 1324,
+   "images": 45
+  },
+  {
+   "path": "city/housing/houses-05.glb",
+   "bytes": 72169576,
+   "sha256": "cc1483d0e5455c8823914341a22fafcbb6b605c8f9ccb38cf199fe69f1fafa66",
+   "meshes": 1554,
+   "images": 45
+  },
+  {
+   "path": "city/housing/houses-06.glb",
+   "bytes": 71706856,
+   "sha256": "2bb085d9843928884cf59b9668ecf37887375b684ac38aeafa2a9fb2a0f50cfa",
+   "meshes": 1315,
+   "images": 45
+  },
+  {
+   "path": "city/housing/houses-07.glb",
+   "bytes": 71826856,
+   "sha256": "244a07ab70b18f5fc83e998366c6b9ba8e816063a5e920391217a9a70564ac95",
+   "meshes": 1190,
+   "images": 45
+  },
+  {
+   "path": "city/housing/houses-08.glb",
+   "bytes": 71779484,
+   "sha256": "d8aeb66b60e1ee5dd5f0def44dbc21f321a5f7e5afc86ad32251c5510af0ad9a",
+   "meshes": 1147,
+   "images": 45
+  },
+  {
+   "path": "city/housing/houses-09.glb",
+   "bytes": 71594056,
+   "sha256": "7c394f3846d57cfa0d0c2f1d2956efe9a78a16068c2fc8a2ab8e5caca91df67a",
+   "meshes": 1155,
+   "images": 45
+  },
+  {
+   "path": "city/housing/houses-10.glb",
+   "bytes": 71788600,
+   "sha256": "92f21bf8fa57751be6ea6bba370deb02f57cd0f7f616b771eae108d02bd933af",
+   "meshes": 1139,
+   "images": 45
+  },
+  {
+   "path": "city/housing/houses-11.glb",
+   "bytes": 71391144,
+   "sha256": "3e76ce8e1113d5d6eae25755dbe335a9ac62ad5b5f7c27f4b53be08f53b7b4a4",
+   "meshes": 1362,
+   "images": 45
+  },
+  {
+   "path": "city/housing/houses-12.glb",
+   "bytes": 71666932,
+   "sha256": "053cebf2f79f1ff85bc100aa0cb05d2f8d4280fd37d34c777334f219708e2170",
+   "meshes": 1102,
+   "images": 45
+  },
+  {
+   "path": "city/housing/houses-13.glb",
+   "bytes": 39567316,
+   "sha256": "927a78b001e30d5e4fd2f23be015fb30ad73dc64dd0e7cdb37f1ba5c13e411d5",
+   "meshes": 408,
+   "images": 45
+  },
+  {
+   "path": "city/housing/parts-01.glb",
+   "bytes": 50148144,
+   "sha256": "48b75af0cdf43eb5306268e819f64a115628d6384fd2e9acb10d720eeb85a77c",
+   "meshes": 88,
+   "images": 24,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "city/housing/parts-02.glb",
+   "bytes": 45506612,
+   "sha256": "996c2f6b69ea17a86cc50b23180d031c067eff1035e86ecd41681e7a0e6202b8",
+   "meshes": 28,
+   "images": 3,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "city/housing/parts-03.glb",
+   "bytes": 50899600,
+   "sha256": "23d7892e441f3da8952c6e3898b1ccc01b764573c1a541ac27c0ebf360e56841",
+   "meshes": 105,
+   "images": 51,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "city/landmarks/bingo.glb",
+   "bytes": 36954720,
+   "sha256": "3fe845e602e7bf0d028202816879b35f5c866df10dc0da5a485316b44f38ed37",
+   "meshes": 159,
+   "images": 30,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ],
+   "art": [
+    235,
+    241,
+    308,
+    312
+   ]
+  },
+  {
+   "path": "city/landmarks/crkva.glb",
+   "bytes": 71047648,
+   "sha256": "86771489dc120d0a74b3dc1c491c066afd34ba3f59d50d76db2b8c242bcb3977",
+   "meshes": 137,
+   "images": 68,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "city/landmarks/druga-osnovna.glb",
+   "bytes": 19131248,
+   "sha256": "44a5dee7a3aedbfbef80d64007910c43ad98030522e32e4c72604755a0337209",
+   "meshes": 23,
+   "images": 34,
+   "art": [
+    169
+   ]
+  },
+  {
+   "path": "city/landmarks/gradska-uprava.glb",
+   "bytes": 38400832,
+   "sha256": "14bfbca79229efacae4cee33bca1829ef331e97e51ce6ad078adcbb63d9afbc3",
+   "meshes": 24,
+   "images": 32,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ],
+   "art": [
+    138,
+    139
+   ]
+  },
+  {
+   "path": "city/landmarks/hotel-konjuh.glb",
+   "bytes": 8097164,
+   "sha256": "f59180234e44c6ff04cadf214e93e122d918e24849e4171cbf2c9ebd85f8af6c",
+   "meshes": 19,
+   "images": 13,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "city/landmarks/islamski-centar.glb",
+   "bytes": 23452948,
+   "sha256": "f43e8958f5594405c495269cfa355574f9deb495cec04140e5ed99da824df6cc",
+   "meshes": 145,
+   "images": 49,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ],
+   "art": [
+    295,
+    296,
+    297,
+    298,
+    299
+   ]
+  },
+  {
+   "path": "city/landmarks/kapelica.glb",
+   "bytes": 18258100,
+   "sha256": "dd1e767788282da50a3a1014bdb2eba307a837bac6cf73cb55ff9cf9f12f6556",
+   "meshes": 24,
+   "images": 34,
+   "art": [
+    177
+   ]
+  },
+  {
+   "path": "city/landmarks/konjuh.glb",
+   "bytes": 28142664,
+   "sha256": "4ab034b58c51fc7be6aa851cea5cf443587e32d6dca317639826fd305721744a",
+   "meshes": 76,
+   "images": 17,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ],
+   "art": [
+    167,
+    168
+   ]
+  },
+  {
+   "path": "city/landmarks/monte.glb",
+   "bytes": 47051964,
+   "sha256": "a0721006d38fc4b89ca2e34840a049f9039a1e29db38dff66d8ee454c75b8f81",
+   "meshes": 57,
+   "images": 38,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ],
+   "art": [
+    305
+   ]
+  },
+  {
+   "path": "city/landmarks/omega-home.glb",
+   "bytes": 25858112,
+   "sha256": "4b89ace81f7d73fd8512ad62c6529d396172d0fe1944a0e3accf40d05462465b",
+   "meshes": 52,
+   "images": 36
+  },
+  {
+   "path": "city/landmarks/omega.glb",
+   "bytes": 26818088,
+   "sha256": "c28dfd92391d55a5793a6c8b6c218848f7205c56bf68f02c97352201c684bde6",
+   "meshes": 93,
+   "images": 43,
+   "art": [
+    254
+   ]
+  },
+  {
+   "path": "city/landmarks/prva-osnovna.glb",
+   "bytes": 47871376,
+   "sha256": "0e1fc997d2f81daf83e690c4d2887e396897d8e0139145268642cd3f25ed597c",
+   "meshes": 198,
+   "images": 66,
+   "art": [
+    171,
+    172,
+    173,
+    174,
+    175,
+    176
+   ]
+  },
+  {
+   "path": "city/landmarks/sportska-dvorana.glb",
+   "bytes": 47923280,
+   "sha256": "0d8c64b3fd0af4e8a71cc702c022b470bff23f5a45eb60ebadb688e5df44cd70",
+   "meshes": 79,
+   "images": 42,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ],
+   "art": [
+    151,
+    155
+   ]
+  },
+  {
+   "path": "city/landmarks/stanica.glb",
+   "bytes": 47109992,
+   "sha256": "fadcb8bd72980db13deb35869cf46856c77b7a6d87da0222931a2e3c317b6951",
+   "meshes": 237,
+   "images": 48,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "city/proxies/council.glb",
+   "bytes": 123336,
+   "sha256": "8bd50b0b43c8a3f14a309e840ea626bb22af706b82c6c7987d010db3832676e6",
+   "meshes": 1,
+   "images": 0
+  },
+  {
+   "path": "city/proxies/details.glb",
+   "bytes": 13785508,
+   "sha256": "132552ed4e4577fba14733ee01f603c857d289c4eadeb7672a7d139fee17e2a3",
+   "meshes": 36,
+   "images": 24
+  },
+  {
+   "path": "city/proxies/fuel.glb",
+   "bytes": 1107692,
+   "sha256": "a9f4e6661ba0acd42e58cb1649ea272e34948557cdfc168b74eb1bf2b05ecdd8",
+   "meshes": 38,
+   "images": 6,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "city/proxies/lighting.glb",
+   "bytes": 207140,
+   "sha256": "a42af5d4e812d9df2f13c9846db10887df510e4f05413e3d518150d9aeb0fd26",
+   "meshes": 3,
+   "images": 0,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "city/proxies/street-building.glb",
+   "bytes": 22446184,
+   "sha256": "77e7c5b8856dbffd89a6bc50c4f61d6d6d3b1844b0ea7e2fcf3d214ee54e7f56",
+   "meshes": 105,
+   "images": 36
+  },
+  {
+   "path": "city/streets/boundaries.glb",
+   "bytes": 1146372,
+   "sha256": "052159da3a17be8678cbfd485b79c77bf526e0fb21746593d9942e8f13192842",
+   "meshes": 3,
+   "images": 0,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "city/streets/bridges.glb",
+   "bytes": 61247136,
+   "sha256": "007e465cb8217750471ff3e1e09b8a94d929b9d94a030174e7077a521555fb60",
+   "meshes": 112,
+   "images": 12
+  },
+  {
+   "path": "city/streets/details.glb",
+   "bytes": 13820192,
+   "sha256": "55af969a5417b8df176393ec9665f7739d3a62a678cf322a9807ced1f00cf510",
+   "meshes": 34,
+   "images": 23,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ],
+   "art": [
+    156,
+    327
+   ]
+  },
+  {
+   "path": "city/streets/lighting.glb",
+   "bytes": 2604180,
+   "sha256": "49c690032eaf6576dad3cf45ed86c524f355205a2022e1cd0803699536fe25b6",
+   "meshes": 6,
+   "images": 1,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "city/streets/placed-props.glb",
+   "bytes": 27289308,
+   "sha256": "8f7b229d81436cefdd1cab5cc07d7aff29439bbd7f927413a32e51daa0579140",
+   "meshes": 298,
+   "images": 51,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "city/streets/rail.glb",
+   "bytes": 6355564,
+   "sha256": "9f861ba5c75c62eb9f04473d1fd70c7addca1f00d38d9a15b8f93ecc8c71841e",
+   "meshes": 124,
+   "images": 6,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "city/streets/rivers.glb",
+   "bytes": 9085452,
+   "sha256": "6fdaa3bca9f077ba631cfed1bb10596468dfb4dabf967878243c668bbe29f3bc",
+   "meshes": 157,
+   "images": 2
+  },
+  {
+   "path": "city/streets/road-infill.glb",
+   "bytes": 18762324,
+   "sha256": "9cb202144d93bcc045d916933de2696d0ba17189cdbcd1542c1f60016221ef28",
+   "meshes": 1,
+   "images": 4
+  },
+  {
+   "path": "city/streets/roadkit.glb",
+   "bytes": 8662748,
+   "sha256": "a655fb71ff4842b1b598180368c6ca79d4f14ce6b9c22be332141c86d6e5bb01",
+   "meshes": 983,
+   "images": 0
+  },
+  {
+   "path": "city/streets/roadside-kit.glb",
+   "bytes": 66410024,
+   "sha256": "5a05234209003f8b3dbb657e31bd1bdfc5027237c934f5f17ffaa44ffcffd4fd",
+   "meshes": 451,
+   "images": 45,
+   "art": [
+    60,
+    231,
+    233,
+    234,
+    236,
+    237
+   ]
+  },
+  {
+   "path": "city/streets/sidewalks.glb",
+   "bytes": 33686916,
+   "sha256": "0d9f1114eece2c09c84c83ecb386f79bc6c20a4bffceb078631d0cd82a582e42",
+   "meshes": 97,
+   "images": 12,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "city/streets/signals.glb",
+   "bytes": 918788,
+   "sha256": "89767cd404de640f34bd41bf8aed819201d3e795d1c437d703561458fdbbf80d",
+   "meshes": 10,
+   "images": 1
+  },
+  {
+   "path": "city/terrain/surface-01.glb",
+   "bytes": 65487624,
+   "sha256": "57c1ab93cb088fde661a4a0aee6997ec87ce2dbfac2463265ffc8c81c8e7f8d2",
+   "meshes": 75,
+   "images": 3
+  },
+  {
+   "path": "city/terrain/surface-02.glb",
+   "bytes": 78771588,
+   "sha256": "684afc3fcc46f3c3a998280b71d5e3a76bf8a97db126a23d723d52a875e1e3ff",
+   "meshes": 1762,
+   "images": 14
+  },
+  {
+   "path": "city/terrain/surface-03.glb",
+   "bytes": 92521984,
+   "sha256": "54ff93e904c5af3d44f4579a880a49e24c63a9f064d29ec0be51e0f9f9a07cb4",
+   "meshes": 759,
+   "images": 47,
+   "art": [
+    14,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    43
+   ]
+  },
+  {
+   "path": "city/terrain/surface-04.glb",
+   "bytes": 15169532,
+   "sha256": "f2bb19363334c2ab283fc836aa563838e4ac36ec8a20426f4842c5cbc7cb4afb",
+   "meshes": 186,
+   "images": 17,
+   "art": [
+    43
+   ]
+  },
+  {
+   "path": "forest/tree_apple_a.glb",
+   "bytes": 1595412,
+   "sha256": "91a5f4a65defeed0b0b1007757c5380947142205474962bc59d9029981fb6b46",
+   "meshes": 1,
+   "images": 4,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "forest/tree_apple_b.glb",
+   "bytes": 1351260,
+   "sha256": "982faed2077ea98e575cb61534fef009ecc1ff12bcb0b31692946a866844c075",
+   "meshes": 1,
+   "images": 4,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "forest/tree_beech_a.glb",
+   "bytes": 2957884,
+   "sha256": "15d959265ed152646bcb8195f4470ff243c242b064823daafd1b24ec0197ae4c",
+   "meshes": 1,
+   "images": 4,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "forest/tree_beech_b.glb",
+   "bytes": 2281132,
+   "sha256": "e66eca8dcdb04552fe4010b251df2d812debaaa278434942f28527affc7c20f6",
+   "meshes": 1,
+   "images": 4,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "forest/tree_birch_a.glb",
+   "bytes": 2003476,
+   "sha256": "62fff646bbee0f6ab032d640b6155517021104f112eb16fa9beec6f4725985f7",
+   "meshes": 1,
+   "images": 4,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "forest/tree_birch_b.glb",
+   "bytes": 1368224,
+   "sha256": "d013ef50111350808d93aeccf498c1ea2a2799836ce6645cd188540b607956db",
+   "meshes": 1,
+   "images": 4,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "forest/tree_cypress_a.glb",
+   "bytes": 2235496,
+   "sha256": "fbeaff222ec92844eb42a5f4008d08d9eace63d9a523d71a9769f67725f810d4",
+   "meshes": 1,
+   "images": 6,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "forest/tree_juniper_a.glb",
+   "bytes": 1404236,
+   "sha256": "a63410042a23fd02c3ccaac19855eeddcf63c54b407600ab444d83bc152c6252",
+   "meshes": 1,
+   "images": 4,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "forest/tree_linden_a.glb",
+   "bytes": 1541976,
+   "sha256": "ba3a97dd07206f7709277d727cc810beedde2c5077194c6212dcb1880036fa2f",
+   "meshes": 1,
+   "images": 4,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "forest/tree_linden_b.glb",
+   "bytes": 1511740,
+   "sha256": "2a7451208ba771a2d671e8539f731d6e83240671e37935b7ba457d1572201c36",
+   "meshes": 1,
+   "images": 4,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "forest/tree_linden_c.glb",
+   "bytes": 1478736,
+   "sha256": "b4fba205ad0b71859f781e62c1df9f788313c492cd20a9c43c4fd8fd677596f5",
+   "meshes": 1,
+   "images": 4,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "forest/tree_maple_a.glb",
+   "bytes": 1812788,
+   "sha256": "1d25882fe1370391e59e536d01ec8f853a9ad5f8609678d41f73553f06eebaf1",
+   "meshes": 1,
+   "images": 4,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "forest/tree_maple_b.glb",
+   "bytes": 1478948,
+   "sha256": "e70a5efa069b3bc9d838bd2f4c971d64a3a660b52a79231fbf11cae3584bb9d7",
+   "meshes": 1,
+   "images": 4,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "forest/tree_maple_c.glb",
+   "bytes": 1848080,
+   "sha256": "b9876a13847f4291a1cf31743b261de0ad2006d3d2164bc358699f39649ad5dd",
+   "meshes": 1,
+   "images": 4,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "forest/tree_oak_a.glb",
+   "bytes": 2441364,
+   "sha256": "6c5d1ff35df4e31f1f2c645c83cb5782e16601c795ae0f3d765292d728f34f2a",
+   "meshes": 1,
+   "images": 4,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "forest/tree_oak_b.glb",
+   "bytes": 2141628,
+   "sha256": "8f199b233e8f6dd4dac4e204db8ddc7de222bbf044da72f0aa7d5dd8178eef80",
+   "meshes": 1,
+   "images": 4,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "forest/tree_oak_c.glb",
+   "bytes": 2404976,
+   "sha256": "264bc17dde437c372fc5271fef6b8aa8add22ec96bf8e3871fefa9aedd8ab751",
+   "meshes": 1,
+   "images": 4,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "forest/tree_pine_a.glb",
+   "bytes": 2170592,
+   "sha256": "50b8e398937d7e312dc41f84d182c23b19b5ec2634ef15ac751afed917458e73",
+   "meshes": 1,
+   "images": 4,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "forest/tree_pine_b.glb",
+   "bytes": 1862756,
+   "sha256": "c8d0e34888dcf6221c00a372d0cb902dbd11d17709f529d0ce3de3b13899e3c5",
+   "meshes": 1,
+   "images": 4,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "forest/tree_plane_a.glb",
+   "bytes": 1614296,
+   "sha256": "1ae942a104a73d8facb7b65a0c46208db75347ba279b71376fc2121c96e7ee0e",
+   "meshes": 1,
+   "images": 4,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "forest/tree_plane_b.glb",
+   "bytes": 1568924,
+   "sha256": "80806b5f9c44b8f13fea6a1d50e3257bf7d802cf7186ad3f61c9b5c64e9e9cfe",
+   "meshes": 1,
+   "images": 4,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "forest/tree_plane_c.glb",
+   "bytes": 1631360,
+   "sha256": "1cb17e2c569a1eb8035633719d61ee545ff02818aabf8f778f67c857b461d72e",
+   "meshes": 1,
+   "images": 4,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "forest/tree_plum_a.glb",
+   "bytes": 1752492,
+   "sha256": "33f4d8e629db81d90a70c446ba7200fa56c76b463e78bb0d1bba1c6c9641ec13",
+   "meshes": 1,
+   "images": 4,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "forest/tree_plum_b.glb",
+   "bytes": 1392008,
+   "sha256": "b91ccc78065559d91a6fa1a9485e19a808d8b67d6b84b27b35ce36d94898d376",
+   "meshes": 1,
+   "images": 4,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "forest/tree_poplar_a.glb",
+   "bytes": 1619372,
+   "sha256": "5a4f94cfb05eac3a3fe87c0205ba15bfe59b2d19d359f7e1425f60d1dc64a18c",
+   "meshes": 1,
+   "images": 4,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "forest/tree_poplar_b.glb",
+   "bytes": 1629728,
+   "sha256": "018893fac082c90712188430a2d40db1271965356ccfd97da4e994cbd891281d",
+   "meshes": 1,
+   "images": 4,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "forest/tree_redplum_a.glb",
+   "bytes": 1291652,
+   "sha256": "3dee7b8cfa076e7fac81a13636bbe905f6f7855497ac5ba9561e50efe253e4cb",
+   "meshes": 1,
+   "images": 4,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "forest/tree_spruce_a.glb",
+   "bytes": 2509184,
+   "sha256": "d584a723827a49769ecca59ef1ea731ff3973e696cc0e121d5d211546cc3e13e",
+   "meshes": 1,
+   "images": 4,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "forest/tree_spruce_b.glb",
+   "bytes": 3251000,
+   "sha256": "e151bfb33bcf84b3212210022fadeb43722ac7ed59ead0d86f3a8811a410d043",
+   "meshes": 1,
+   "images": 4,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "forest/tree_spruce_c.glb",
+   "bytes": 2411416,
+   "sha256": "41537865adc7cd33f2df01e3014921d16980cd6b57a0d74d9302c3770c9bfdf6",
+   "meshes": 1,
+   "images": 4,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "forest/tree_thuja_a.glb",
+   "bytes": 2279288,
+   "sha256": "937b6d3102ca75359954bb358d62c1a5ec9a6ececc52ae2e2ec02531d399915c",
+   "meshes": 1,
+   "images": 6,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "forest/tree_walnut_a.glb",
+   "bytes": 1492956,
+   "sha256": "6fea370cd013960cb2362788639c32d963ba1b9300cc298f221b9833ded59a1a",
+   "meshes": 1,
+   "images": 4,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "forest/tree_walnut_b.glb",
+   "bytes": 1288308,
+   "sha256": "8ff5e98de01b71515f6dbaf5cc77e72bf5f85e3c192fe85e881181406dec4a25",
+   "meshes": 1,
+   "images": 4,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "forest/tree_willow_a.glb",
+   "bytes": 1722808,
+   "sha256": "5bb4d279cd85938333ee34624d906c459bf62eec6cd7ef8a810e3e75524eaab4",
+   "meshes": 1,
+   "images": 4,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "forest/tree_willow_b.glb",
+   "bytes": 1581396,
+   "sha256": "aff13cbdbc7d36c8fee32f01223c0118ad593c06fcfec53d5d3c58a8ad17daff",
+   "meshes": 1,
+   "images": 4,
+   "requires": [
+    "EXT_mesh_gpu_instancing"
+   ]
+  },
+  {
+   "path": "library/cafe/cafe_chair_alu.glb",
+   "bytes": 201356,
+   "sha256": "903aaa01451da612c5b4dbaf1e1ce5261041a9083c993915b0e2b99b11cbdb95",
+   "meshes": 2,
+   "images": 3
+  },
+  {
+   "path": "library/cafe/cafe_chair_rattan.glb",
+   "bytes": 208416,
+   "sha256": "cb115a07f73d0396b1a758ebd55ac6d745d7b3c9da55a69665c93792c5c826b2",
+   "meshes": 6,
+   "images": 0
+  },
+  {
+   "path": "library/cafe/cafe_chair_wood.glb",
+   "bytes": 335248,
+   "sha256": "4889a040f68cf3d79f9e27d31689d1a85eeed5eaf20d91018209948f042fb470",
+   "meshes": 4,
+   "images": 6
+  },
+  {
+   "path": "library/cafe/cafe_icecream_freezer.glb",
+   "bytes": 73120,
+   "sha256": "39a1eb276d2fb4b6b8c87a799b10677e3c9a2c24627b34ce94b22f129c7a609c",
+   "meshes": 8,
+   "images": 0
+  },
+  {
+   "path": "library/cafe/cafe_menu_board.glb",
+   "bytes": 97680,
+   "sha256": "05698d264316d1b8668cbcad00b9d488903fd0815d773b5517fc224228b9a685",
+   "meshes": 4,
+   "images": 3
+  },
+  {
+   "path": "library/cafe/cafe_parasol_cream.glb",
+   "bytes": 398856,
+   "sha256": "49678a9b5f50c728e234c5dd458bcb3258a98955d3d0448869647657c9255fad",
+   "meshes": 5,
+   "images": 6
+  },
+  {
+   "path": "library/cafe/cafe_parasol_green.glb",
+   "bytes": 398860,
+   "sha256": "dec427a64e90a65b27e6e8bfe9ff8611dbecdeb2bb96456c3f79ffb95cc25842",
+   "meshes": 5,
+   "images": 6
+  },
+  {
+   "path": "library/cafe/cafe_parasol_red.glb",
+   "bytes": 398852,
+   "sha256": "e053b248166458f78036b82dd7323686fa19d13d959af8a34e64d8b4b3a4f397",
+   "meshes": 5,
+   "images": 6
+  },
+  {
+   "path": "library/cafe/cafe_planter_trough.glb",
+   "bytes": 385128,
+   "sha256": "c22a40e00909a69467cd087ddf8628cf6d19eb4f983696daffaa1c67682a8844",
+   "meshes": 2,
+   "images": 6
+  },
+  {
+   "path": "library/cafe/cafe_table_round.glb",
+   "bytes": 201036,
+   "sha256": "8e5be6c73401c2f7da537b9d1f75d82c00c1531e50ccba1d728ad635a1340591",
+   "meshes": 2,
+   "images": 3
+  },
+  {
+   "path": "library/cafe/cafe_table_square.glb",
+   "bytes": 45612,
+   "sha256": "81c7f6b953ec191bb328ee449b5df9ba0709cb76c9665f86a495f6cd86d792f6",
+   "meshes": 5,
+   "images": 0
+  },
+  {
+   "path": "library/car/car_a3.glb",
+   "bytes": 3279604,
+   "sha256": "e3459d9afc75f2124f11c35eff924e08b8869f3a9cf66d954643c1bb38000db6",
+   "meshes": 28,
+   "images": 0
+  },
+  {
+   "path": "library/car/car_astra.glb",
+   "bytes": 5111432,
+   "sha256": "0005a940cb9fef995a9e81fbfd0ca798b6de986928c3e36ae884ec1e9720c8f2",
+   "meshes": 18,
+   "images": 0
+  },
+  {
+   "path": "library/car/car_bmw4.glb",
+   "bytes": 3439372,
+   "sha256": "319dc7a89f148f61a611831ef19646455a84abfb60af80d9525a57f9d35b1c4f",
+   "meshes": 26,
+   "images": 0
+  },
+  {
+   "path": "library/car/car_bus.glb",
+   "bytes": 1405136,
+   "sha256": "90b0be1ec4be3de975144fe7768716cea7236d053d0d62eecf2c03cdf9f70792",
+   "meshes": 19,
+   "images": 0
+  },
+  {
+   "path": "library/car/car_clio.glb",
+   "bytes": 1351164,
+   "sha256": "8d704d00536caf611d859d29a2b27ba17e298de1bd031d8b9fcdb00f931ae7fb",
+   "meshes": 10,
+   "images": 0
+  },
+  {
+   "path": "library/car/car_duster.glb",
+   "bytes": 960640,
+   "sha256": "9e2d1564708270950d57b2f3cfbbbadef4f5f2dd0a0e534892b2182eb5931aea",
+   "meshes": 16,
+   "images": 0
+  },
+  {
+   "path": "library/car/car_e34.glb",
+   "bytes": 735680,
+   "sha256": "f60f16865677c76591a7cce2ed47938e5940b3be319871330f29d3884779d3b0",
+   "meshes": 16,
+   "images": 0
+  },
+  {
+   "path": "library/car/car_e46.glb",
+   "bytes": 5503576,
+   "sha256": "af193c01e32e2d3317416dbfb13632d51c9437c124c2d965ae66b31f14108d69",
+   "meshes": 16,
+   "images": 0
+  },
+  {
+   "path": "library/car/car_felicia.glb",
+   "bytes": 779928,
+   "sha256": "0f34afd695e8f38dd3f6e22456f1274546182ef0249e6e90a4c6525626af7fde",
+   "meshes": 12,
+   "images": 0
+  },
+  {
+   "path": "library/car/car_fiat126.glb",
+   "bytes": 131992,
+   "sha256": "20f31ce5da87850040c66ef296088c9a49da45922cc64518607771467ae6d310",
+   "meshes": 12,
+   "images": 0
+  },
+  {
+   "path": "library/car/car_golf2.glb",
+   "bytes": 3151688,
+   "sha256": "e3fb2f087c1c850e3d74df66e5950e4c2799151771fdfe44fc8d23017ed2a3ec",
+   "meshes": 27,
+   "images": 0
+  },
+  {
+   "path": "library/car/car_golf4.glb",
+   "bytes": 2774200,
+   "sha256": "b439a2957b959b91742819cb54ddf2f50b62d05159746096b1883ae4d702c3ec",
+   "meshes": 20,
+   "images": 0
+  },
+  {
+   "path": "library/car/car_golf6.glb",
+   "bytes": 1422920,
+   "sha256": "7143f441cd6f349064efd0a763e64dc5fb857139ceaa835db0bc8a5cc446523c",
+   "meshes": 10,
+   "images": 0
+  },
+  {
+   "path": "library/car/car_golf7.glb",
+   "bytes": 1374272,
+   "sha256": "91c246449ee4897fd9835466a0293fa2d005c03f101660b47c3c182d42987267",
+   "meshes": 10,
+   "images": 0
+  },
+  {
+   "path": "library/car/car_huracan.glb",
+   "bytes": 1244444,
+   "sha256": "09080fa76d482321ca8fdc331427058d99000815dd122783b5d445137c222f57",
+   "meshes": 10,
+   "images": 0
+  },
+  {
+   "path": "library/car/car_italia.glb",
+   "bytes": 1344108,
+   "sha256": "6c062b7468ee78074be91d204df5b068dcadd5fb11279c2ce05aa0d6a238cf40",
+   "meshes": 10,
+   "images": 0
+  },
+  {
+   "path": "library/car/car_jetta.glb",
+   "bytes": 741432,
+   "sha256": "67826159b4fc085dd48e16a0a9104a9e507e1f6511b827a48869cc18f2d53086",
+   "meshes": 11,
+   "images": 0
+  },
+  {
+   "path": "library/car/car_m4.glb",
+   "bytes": 3847988,
+   "sha256": "9755db5d94538e6678d952c478bbd925490837479dbd5557f2c052267346fe9e",
+   "meshes": 24,
+   "images": 0
+  },
+  {
+   "path": "library/car/car_merc.glb",
+   "bytes": 4964336,
+   "sha256": "04a1968bdbf1698b7aaf935417e5eb12bee0e24f358324aa23221b062fd5dda5",
+   "meshes": 14,
+   "images": 0
+  },
+  {
+   "path": "library/car/car_octavia.glb",
+   "bytes": 1384276,
+   "sha256": "2525d51ac23c17f6757b79930b01722f56f2eba71ab80d880f611be9f19c3973",
+   "meshes": 10,
+   "images": 0
+  },
+  {
+   "path": "library/car/car_passat.glb",
+   "bytes": 760048,
+   "sha256": "1099c4089f58bf0b0d7e228fbc5a5f4fb1a65e940e46cb00e90030d163b14477",
+   "meshes": 17,
+   "images": 0
+  },
+  {
+   "path": "library/car/car_police.glb",
+   "bytes": 1392128,
+   "sha256": "70f946beac9100e3ea3047bfa5aa8eb62d06708366da2c8a8f55fdaea1e9c992",
+   "meshes": 10,
+   "images": 0
+  },
+  {
+   "path": "library/car/car_punto.glb",
+   "bytes": 369260,
+   "sha256": "f0be48ffc54311e60fdc907e3a66a4fcb0ba016fe3dc31d3eb4e1cc99b9b4261",
+   "meshes": 14,
+   "images": 0
+  },
+  {
+   "path": "library/car/car_q5.glb",
+   "bytes": 1466152,
+   "sha256": "48e93acb8001af92488c6d0aea2e836fcae6985421e12878aa636bd940e1e620",
+   "meshes": 10,
+   "images": 0
+  },
+  {
+   "path": "library/car/car_q7.glb",
+   "bytes": 985332,
+   "sha256": "3128cb7b0cb0663fb123a70038a5b1f80c5f5361caa6ffe9aaada0a2a9867431",
+   "meshes": 18,
+   "images": 0
+  },
+  {
+   "path": "library/car/car_q8.glb",
+   "bytes": 1464344,
+   "sha256": "78bd0cc6cb8e01abe79533f76568267163f2c29bad674206639715ca2f00298c",
+   "meshes": 10,
+   "images": 0
+  },
+  {
+   "path": "library/car/car_scania.glb",
+   "bytes": 2976540,
+   "sha256": "6ca14b2f02f48af68a894dbf3c2a8d20ebe9aa39b0eb15c8bc627727647fcb4a",
+   "meshes": 13,
+   "images": 0
+  },
+  {
+   "path": "library/car/car_superb.glb",
+   "bytes": 2632072,
+   "sha256": "2cda164813f16f3b46d396f4d4ac8973db15326e46d2504576bce718a17e94e6",
+   "meshes": 12,
+   "images": 0
+  },
+  {
+   "path": "library/car/car_tiguan.glb",
+   "bytes": 5971784,
+   "sha256": "be1ee0d7cef3e0bd89106dbcaa77f85db67d370d78361a3a586c3cf8febb811f",
+   "meshes": 13,
+   "images": 0
+  },
+  {
+   "path": "library/car/car_truck.glb",
+   "bytes": 440548,
+   "sha256": "88f62a59451ef70c3108c1c601f2532e8775cc45877857a40dc0861908983b1e",
+   "meshes": 11,
+   "images": 0
+  },
+  {
+   "path": "library/car/car_tucson.glb",
+   "bytes": 798060,
+   "sha256": "cf78ec782dc5707c90458c76c0297835eae59e2d779f3d02bc333e51a530c959",
+   "meshes": 18,
+   "images": 0
+  },
+  {
+   "path": "library/car/car_van.glb",
+   "bytes": 934096,
+   "sha256": "d0529705b3f4e5f2c9c9a88df14f46eb17b5af7b866129952a379e79d5a74275",
+   "meshes": 18,
+   "images": 0
+  },
+  {
+   "path": "library/car/car_wheel_m4f.glb",
+   "bytes": 447108,
+   "sha256": "09fadfc08a2bc53c14e2b12979d5fca15add784761d08d75afd1952d85c37100",
+   "meshes": 10,
+   "images": 0
+  },
+  {
+   "path": "library/car/car_wheel_m4r.glb",
+   "bytes": 447128,
+   "sha256": "9d313d335cbcea325ff0a81d6668d9e093c342e594727f867c1a4b4a05f3820d",
+   "meshes": 10,
+   "images": 0
+  },
+  {
+   "path": "library/car/car_wheel_std.glb",
+   "bytes": 140560,
+   "sha256": "c717da1f2ad51bbe18cb1832689bd8c515db2df158bc95e71418945167708e5f",
+   "meshes": 7,
+   "images": 0
+  },
+  {
+   "path": "library/car/car_x1.glb",
+   "bytes": 1410804,
+   "sha256": "2fe8e62b195454f22b13a5a4cee2aa4702abfcbf542835ff597540534d50093a",
+   "meshes": 10,
+   "images": 0
+  },
+  {
+   "path": "library/car/car_x6.glb",
+   "bytes": 1401708,
+   "sha256": "5e4b042056d1f966115972ab4a6641a069b52afb5f893b9fe9f882b036b3ec5c",
+   "meshes": 10,
+   "images": 0
+  },
+  {
+   "path": "library/car/car_zastava.glb",
+   "bytes": 3254796,
+   "sha256": "31124d26b6fa99d496b555e7e4dd84969139fe234615d4bfbb894a1d2ed9d763",
+   "meshes": 26,
+   "images": 0
+  },
+  {
+   "path": "library/centre/centre_balcony.glb",
+   "bytes": 2803784,
+   "sha256": "f7576a3dff9508c05f4e0ee53f23270027af22e2ceb4e209a7feb170ab4887eb",
+   "meshes": 14,
+   "images": 15
+  },
+  {
+   "path": "library/centre/centre_cypress_pot.glb",
+   "bytes": 1899988,
+   "sha256": "7ee535e00eb5313c87c43d6c047c488685c6060384ae98f178936d5f06cfdd7d",
+   "meshes": 12,
+   "images": 9
+  },
+  {
+   "path": "library/centre/centre_shrub_ball.glb",
+   "bytes": 1010504,
+   "sha256": "4b03e7c310c1e08946aadffea65bbcef5344cd51b9551790bc466835babca65c",
+   "meshes": 8,
+   "images": 3
+  },
+  {
+   "path": "library/centre/centre_window_blind.glb",
+   "bytes": 2389284,
+   "sha256": "64335d777c290af0887c1ed9fe015fa059ebeccf189d5d0f306571756adc5bf6",
+   "meshes": 14,
+   "images": 6
+  },
+  {
+   "path": "library/centre/centre_window_curtain.glb",
+   "bytes": 2633948,
+   "sha256": "df156789496fb6c6b00b39381460936d1000eb5deb1a595ebb102ce9bc316198",
+   "meshes": 14,
+   "images": 9
+  },
+  {
+   "path": "library/centre/centre_window_plain.glb",
+   "bytes": 2373728,
+   "sha256": "dae4bb3f5bea8269f15eabe72c281b86d315cf1aaf66668ad7c7809e7b411a4b",
+   "meshes": 12,
+   "images": 6
+  },
+  {
+   "path": "library/centre/centre_window_small.glb",
+   "bytes": 2373500,
+   "sha256": "22da26b8df66edbc2e2abc79947c895901219905704f7c3b6dd5b032d8479bc3",
+   "meshes": 12,
+   "images": 6
+  },
+  {
+   "path": "library/church/church_pew.glb",
+   "bytes": 107924,
+   "sha256": "59033df7b9812a8736860587d4d5d521a9f420b689b0b743ccea06394f336e26",
+   "meshes": 1,
+   "images": 0
+  },
+  {
+   "path": "library/duhan/duhan.glb",
+   "bytes": 4964800,
+   "sha256": "b964c43cbfe61ef2bbc27a0c838dd44fd2189103f7753477a55fd60e06277c41",
+   "meshes": 1,
+   "images": 1
+  },
+  {
+   "path": "library/fence/fence_blockwall.glb",
+   "bytes": 2122340,
+   "sha256": "cd90041a624ef3337f516811d18e0bcab8214b159288d3c85e00e87f88601560",
+   "meshes": 2,
+   "images": 3
+  },
+  {
+   "path": "library/fence/fence_chainlink.glb",
+   "bytes": 140096,
+   "sha256": "e93333e3d2ce8a92456c113692cbe5d3467b49db17fc33876539a623b8954bc5",
+   "meshes": 2,
+   "images": 3
+  },
+  {
+   "path": "library/fence/fence_metal.glb",
+   "bytes": 2379152,
+   "sha256": "4a06832f2bd8245283c0aea5a3baa860feb305efa23bf8807d31196f65d48f91",
+   "meshes": 2,
+   "images": 6
+  },
+  {
+   "path": "library/fence/fence_planks.glb",
+   "bytes": 349136,
+   "sha256": "91ca9b589b93b9164f597830107aafb4f015365601ffbb4eba2e08f8b966d16f",
+   "meshes": 2,
+   "images": 6
+  },
+  {
+   "path": "library/fence/fence_timber.glb",
+   "bytes": 327524,
+   "sha256": "6b873d8efd1c67c602199a7adbbcbcbb9d563ac9158271640d4e51ea7b5c6cb1",
+   "meshes": 2,
+   "images": 6
+  },
+  {
+   "path": "library/fence/fence_wrought.glb",
+   "bytes": 2185944,
+   "sha256": "bfe166f568b4888e3ae9fa04cc7f9c766eeafaa91bafe7ffa78180dfc06ebcb7",
+   "meshes": 2,
+   "images": 3
+  },
+  {
+   "path": "library/fuel/fuel_air_unit.glb",
+   "bytes": 500976,
+   "sha256": "544ffe4cf97ebf43e7c3c04f0501b6aca12fbc3af7fce4af3cadba73c6bb838f",
+   "meshes": 2,
+   "images": 6
+  },
+  {
+   "path": "library/fuel/fuel_bin.glb",
+   "bytes": 378972,
+   "sha256": "8f1e88db7a1896103dc938ce2284147d37768ce332d86d8681a1b912148e0446",
+   "meshes": 2,
+   "images": 6
+  },
+  {
+   "path": "library/fuel/fuel_bollard.glb",
+   "bytes": 268836,
+   "sha256": "ccfcae82a567d860a0dcce232ceea2ca2eac84c9936726d95a02e2d8614e5828",
+   "meshes": 2,
+   "images": 6
+  },
+  {
+   "path": "library/fuel/fuel_column.glb",
+   "bytes": 390820,
+   "sha256": "d94295e4179f01d6a15f5b0cd813405f640b55b0236d5a730512f63a628ff1eb",
+   "meshes": 2,
+   "images": 6
+  },
+  {
+   "path": "library/fuel/fuel_dispenser.glb",
+   "bytes": 724140,
+   "sha256": "9bf36b989a14d4d5fd3b656acc3ae1e9a48c4835b8a5b02cbe4d40f25f173dca",
+   "meshes": 2,
+   "images": 3
+  },
+  {
+   "path": "library/fuel/fuel_fire_point.glb",
+   "bytes": 799412,
+   "sha256": "82d48041ef11e01c9fc79a53806491b3b22f7e9a80249172b9afe13e2a1cfe87",
+   "meshes": 2,
+   "images": 6
+  },
+  {
+   "path": "library/fuel/fuel_sandbox.glb",
+   "bytes": 262108,
+   "sha256": "b862dba322a2a21e97d1bdc9acd627ca8f65b27628cdb69a1eaea1f9c2e08d2c",
+   "meshes": 2,
+   "images": 3
+  },
+  {
+   "path": "library/fuel/fuel_totem.glb",
+   "bytes": 447944,
+   "sha256": "70030d89b5c7182285f9b32e8460c2e40a18c635625314abc80d110af47cf925",
+   "meshes": 2,
+   "images": 6
+  },
+  {
+   "path": "library/fuel/fuel_wash_bay.glb",
+   "bytes": 508804,
+   "sha256": "4f40d6b98d8de1ce2db6908e738d010f9149572c1dfec10713c5c107922ac2b3",
+   "meshes": 2,
+   "images": 6
+  },
+  {
+   "path": "library/fuel/fuel_wash_stand.glb",
+   "bytes": 394592,
+   "sha256": "e8f2d43476587c548224738a16889243be39e39bc3aa83ae3afc9e01f73c66d5",
+   "meshes": 2,
+   "images": 6
+  },
+  {
+   "path": "library/gate/gate_pillar.glb",
+   "bytes": 2125588,
+   "sha256": "6dbab154be3634b953af922793e1e4983b7c70cbc5ba8bd15b33e85df6fb2083",
+   "meshes": 2,
+   "images": 3
+  },
+  {
+   "path": "library/gate/gate_sliding.glb",
+   "bytes": 285900,
+   "sha256": "36c181e1808892221d6a4dccb5c12a0a4455be7cad54536064d05c569c5b6d3e",
+   "meshes": 2,
+   "images": 3
+  },
+  {
+   "path": "library/gate/gate_swing.glb",
+   "bytes": 289884,
+   "sha256": "73ce4dad7d540ac7d8be37dbb6167f0c9058fcaa6d1bdf5cc8ff30f73ed1b002",
+   "meshes": 2,
+   "images": 3
+  },
+  {
+   "path": "library/gate/gate_wicket.glb",
+   "bytes": 248344,
+   "sha256": "f43e36302ca612355d47696d61f5fe512a76d63a26c5cc82d47cc5eca024aeb5",
+   "meshes": 2,
+   "images": 3
+  },
+  {
+   "path": "library/house/house_ac_unit.glb",
+   "bytes": 138520,
+   "sha256": "df05786140596ddc25d7464baad0bec625c5e3d466cae58575e119302bc52743",
+   "meshes": 2,
+   "images": 3
+  },
+  {
+   "path": "library/house/house_balcony_bars_24.glb",
+   "bytes": 2183952,
+   "sha256": "d1c84a7caeed9be2ca5c54cff54b64e79e70369405b71a636cef1ebb3fc92b0f",
+   "meshes": 2,
+   "images": 3
+  },
+  {
+   "path": "library/house/house_balcony_bars_34.glb",
+   "bytes": 2200032,
+   "sha256": "be2f11fca63cb92893a1467be1ea158a3ad1a453b0c339d8a637ee8018eaa5aa",
+   "meshes": 2,
+   "images": 3
+  },
+  {
+   "path": "library/house/house_balcony_concrete_24.glb",
+   "bytes": 2258040,
+   "sha256": "053edac43aa55cd737ceba5eb074100cb96283a6bdd5cee786f1f004cd896e8c",
+   "meshes": 2,
+   "images": 3
+  },
+  {
+   "path": "library/house/house_balcony_concrete_34.glb",
+   "bytes": 2293356,
+   "sha256": "922a2a03bf17653e1a387f3e8b8d518eeff58756ae93dbddd06f155dbc7852e7",
+   "meshes": 2,
+   "images": 3
+  },
+  {
+   "path": "library/house/house_balcony_glass_24.glb",
+   "bytes": 2135884,
+   "sha256": "73ccf635b555d752e4a81d59f986121b4ab3301cbbd29a508b403312b0267746",
+   "meshes": 2,
+   "images": 3
+  },
+  {
+   "path": "library/house/house_balcony_glass_34.glb",
+   "bytes": 2135884,
+   "sha256": "31f9d17ad6c453eaa0f3f3493f441c8ade2b83c6b436358eaf0cd200ed5177be",
+   "meshes": 2,
+   "images": 3
+  },
+  {
+   "path": "library/house/house_balcony_iron_24.glb",
+   "bytes": 2193544,
+   "sha256": "eefb737bf1a534adcd3c00023b4739233f11faf65d38a1dec5a85b969d31974c",
+   "meshes": 2,
+   "images": 3
+  },
+  {
+   "path": "library/house/house_balcony_iron_34.glb",
+   "bytes": 2210348,
+   "sha256": "5540ec3ed66b027a2a085842c0d4f8fb821b80fbfd8d471220c592f9dc033df8",
+   "meshes": 2,
+   "images": 3
+  },
+  {
+   "path": "library/house/house_bdoor_090.glb",
+   "bytes": 2136384,
+   "sha256": "af4707d9710ea005a17d8e05518f832f2a392ffe38fc3d06d170f564fe7c798e",
+   "meshes": 2,
+   "images": 3
+  },
+  {
+   "path": "library/house/house_bdoor_140.glb",
+   "bytes": 2151364,
+   "sha256": "64c8b0b4968d21a7a3052eff64f7e9512710e84cc55871978821ac35c00b7e9a",
+   "meshes": 2,
+   "images": 3
+  },
+  {
+   "path": "library/house/house_canopy_flat.glb",
+   "bytes": 2446736,
+   "sha256": "ced011a95ea7a2db96135dbb8a8614d1605db4e13d203fa1bf5f3caf24ecd839",
+   "meshes": 2,
+   "images": 9
+  },
+  {
+   "path": "library/house/house_canopy_gable.glb",
+   "bytes": 963944,
+   "sha256": "28037ecd20eb672a76b83fdbf88311b2125ba689e8fd78d1d690ac28ff4a9ade",
+   "meshes": 2,
+   "images": 6
+  },
+  {
+   "path": "library/house/house_canopy_terrace.glb",
+   "bytes": 242720,
+   "sha256": "7d89f95f4d87d8b827c45de683adb2473478b8301c2755c08e0846a4490b028a",
+   "meshes": 2,
+   "images": 3
+  },
+  {
+   "path": "library/house/house_chimney_a.glb",
+   "bytes": 4039748,
+   "sha256": "28747d75e6b3d9630faebaa044314fbf140e7ac9c0a2c44c09320a91eac91f86",
+   "meshes": 2,
+   "images": 9
+  },
+  {
+   "path": "library/house/house_chimney_b.glb",
+   "bytes": 2226332,
+   "sha256": "85b28090d21c15433b3684944c3f1fe1e1aaa70b0a2362bb481f70fdad69642d",
+   "meshes": 2,
+   "images": 6
+  },
+  {
+   "path": "library/house/house_chimney_c.glb",
+   "bytes": 3948300,
+   "sha256": "fbe3cce03d4a84ba1e54ffc299063018ed0ef5feeee31062652b05dd83ad2864",
+   "meshes": 2,
+   "images": 6
+  },
+  {
+   "path": "library/house/house_dish.glb",
+   "bytes": 355728,
+   "sha256": "9bb7827e8d033bffedd27bd5d05ecdd60545bac9b9fa3c39bd9ae5272731c8d9",
+   "meshes": 2,
+   "images": 6
+  },
+  {
+   "path": "library/house/house_door_cellar.glb",
+   "bytes": 234696,
+   "sha256": "259d2a5a213021c7c9dd743c409b8612bccccb8b8a041b15c0037c8dc47476b2",
+   "meshes": 2,
+   "images": 3
+  },
+  {
+   "path": "library/house/house_door_entry_a.glb",
+   "bytes": 2140860,
+   "sha256": "2e2a41253b40004848f6ece40ec5a3230ea152a43d0919b636a97b8976e705de",
+   "meshes": 2,
+   "images": 3
+  },
+  {
+   "path": "library/house/house_door_entry_b.glb",
+   "bytes": 2210640,
+   "sha256": "c3b49e4f223c5d8fef0e22f77bcf39bb89da8eddfb2296bc5db77fb472cc0b5d",
+   "meshes": 2,
+   "images": 6
+  },
+  {
+   "path": "library/house/house_door_entry_c.glb",
+   "bytes": 2353740,
+   "sha256": "7764fc973cd75e9c85c8e64519eddf061350ed8fd35f910cb01a04742fce98b9",
+   "meshes": 2,
+   "images": 6
+  },
+  {
+   "path": "library/house/house_door_garage_a.glb",
+   "bytes": 2390924,
+   "sha256": "1985b7cdfcd5a0c70a6ed46a262fc5ce8e6e2310888a8c89264d160a09935c11",
+   "meshes": 2,
+   "images": 6
+  },
+  {
+   "path": "library/house/house_door_garage_b.glb",
+   "bytes": 2404380,
+   "sha256": "d1252bd792220279871f574d94b43e6f56eb9258e3c1203d86656384f098792f",
+   "meshes": 2,
+   "images": 6
+  },
+  {
+   "path": "library/house/house_downpipe.glb",
+   "bytes": 125876,
+   "sha256": "631a46b16ac59aaf94f501dfd03a437750834350950dd479623f343f575d70f5",
+   "meshes": 2,
+   "images": 3
+  },
+  {
+   "path": "library/house/house_gutter.glb",
+   "bytes": 119480,
+   "sha256": "3409a10ffab90fce9f8adb5f72fbc69b238794e23fa065239f0b7c58f8b19855",
+   "meshes": 2,
+   "images": 3
+  },
+  {
+   "path": "library/house/house_lamp.glb",
+   "bytes": 243220,
+   "sha256": "6166685c937d4633309bf09a527961564cda8a6e24e326b6d9b42d5ab40fc4ac",
+   "meshes": 2,
+   "images": 3
+  },
+  {
+   "path": "library/house/house_meterbox.glb",
+   "bytes": 22788,
+   "sha256": "ce5f8ed18b516440bbdd638c2d847f6004e36503d9f651be9bd5197610fe0751",
+   "meshes": 2,
+   "images": 0
+  },
+  {
+   "path": "library/house/house_ridge.glb",
+   "bytes": 843732,
+   "sha256": "a5a79601088ab40bb3e50de30c9f4371eb98332d6d12a12fbb9b7c18d312b01a",
+   "meshes": 2,
+   "images": 3
+  },
+  {
+   "path": "library/house/house_shutter_box.glb",
+   "bytes": 13616,
+   "sha256": "b79c13d28007c9882cab35b3996ecc6f494122ce8791c4da38219ccd193c1a5c",
+   "meshes": 2,
+   "images": 0
+  },
+  {
+   "path": "library/house/house_shutter_slats.glb",
+   "bytes": 44200,
+   "sha256": "64af6a6b1a719145eed54345fd2fe83da4ed001c3549040077b65f07cef485c7",
+   "meshes": 2,
+   "images": 0
+  },
+  {
+   "path": "library/house/house_snowguard.glb",
+   "bytes": 219492,
+   "sha256": "8101a5164503d7cb384ac00d57b5625afd435d53ace73be8a2e4539f7e3e4957",
+   "meshes": 2,
+   "images": 3
+  },
+  {
+   "path": "library/house/house_solar.glb",
+   "bytes": 24944,
+   "sha256": "e932ac50c343aafad8b4a842c53d42052dab7ccd217db4ff35103fb3664dd902",
+   "meshes": 2,
+   "images": 0
+  },
+  {
+   "path": "library/house/house_stairs_ext_l.glb",
+   "bytes": 2214720,
+   "sha256": "6cd5c4222131b4f6b5a4f057196d7f9d3dee7df5b258c18195bca99f9029a637",
+   "meshes": 2,
+   "images": 3
+  },
+  {
+   "path": "library/house/house_stairs_ext_r.glb",
+   "bytes": 2214760,
+   "sha256": "de5e06e11d4710f77bc7c198aaeda7ff57322c11da017c808c5aab81308bb48d",
+   "meshes": 2,
+   "images": 3
+  },
+  {
+   "path": "library/house/house_win_060x060.glb",
+   "bytes": 2138972,
+   "sha256": "55c159d99a466ef08d372252707155bcf64e1d97afe26954669d47dab67e977b",
+   "meshes": 2,
+   "images": 3
+  },
+  {
+   "path": "library/house/house_win_060x090.glb",
+   "bytes": 2138968,
+   "sha256": "204de6fbc2534d28ee1a14c730af28eefb4470bbb38829aaa41d6eb4982dabf4",
+   "meshes": 2,
+   "images": 3
+  },
+  {
+   "path": "library/house/house_win_090x120.glb",
+   "bytes": 2138968,
+   "sha256": "eb326c8c2960cd80ced105eb74f218ab0ce3aa84d8477f2b9be586e057848251",
+   "meshes": 2,
+   "images": 3
+  },
+  {
+   "path": "library/house/house_win_090x140.glb",
+   "bytes": 2138968,
+   "sha256": "7f989cfe5132ce03d4a95a43dfadb5e51ecbb9995953d6da0fafbbe2e4fdf8b7",
+   "meshes": 2,
+   "images": 3
+  },
+  {
+   "path": "library/house/house_win_120x140.glb",
+   "bytes": 2153952,
+   "sha256": "1152cb86e1768bd5cdb0892ffdabff74ceb7a5a5567361ddc07dceabc7343f5f",
+   "meshes": 2,
+   "images": 3
+  },
+  {
+   "path": "library/house/house_win_150x140.glb",
+   "bytes": 2153960,
+   "sha256": "64ea1c41aafaef38a9eb52bc6590c9b8e64f09df1095f7db0d5e0b17ebac2279",
+   "meshes": 2,
+   "images": 3
+  },
+  {
+   "path": "library/house/house_win_180x140.glb",
+   "bytes": 2168728,
+   "sha256": "32d9d660b4dccbb2c5c6fcc53c5b2aabde97bce01e60e1525279e257049bf6d2",
+   "meshes": 2,
+   "images": 3
+  },
+  {
+   "path": "library/industry/industry_dock.glb",
+   "bytes": 1446204,
+   "sha256": "82397c945f58b52ba7645a287f5e63bd5369794e5c695266312f16d8352e1f53",
+   "meshes": 2,
+   "images": 6
+  },
+  {
+   "path": "library/industry/industry_door_bay.glb",
+   "bytes": 1595672,
+   "sha256": "a2c058ea3794d41ff1104e8856cb07dfe06c2ac7ca84697be21793feb09a5cb0",
+   "meshes": 2,
+   "images": 9
+  },
+  {
+   "path": "library/industry/industry_floodlight.glb",
+   "bytes": 490312,
+   "sha256": "6a03c0412f8edbf75fe8ed671d8a3ad3a86b0b4e297dc7a6df99e07fa75584d8",
+   "meshes": 2,
+   "images": 9
+  },
+  {
+   "path": "library/industry/industry_gate.glb",
+   "bytes": 406860,
+   "sha256": "6a1b1bc8ae8984cbd2de450fd1385b48e3ff9e267a74cb2a87c8c6f805f5e975",
+   "meshes": 2,
+   "images": 6
+  },
+  {
+   "path": "library/industry/industry_gatehouse.glb",
+   "bytes": 500888,
+   "sha256": "10e3e84ced8f549cc4f5011d381afd658ea87272204299c04b51d08da1dc25b6",
+   "meshes": 2,
+   "images": 9
+  },
+  {
+   "path": "library/industry/industry_pallets.glb",
+   "bytes": 193644,
+   "sha256": "0a874696cc9a2d0e7060c9d3c855796cd1f374fdd7e499256f89e55a5427d871",
+   "meshes": 2,
+   "images": 3
+  },
+  {
+   "path": "library/landmark/bulevar_lamp.glb",
+   "bytes": 665524,
+   "sha256": "d14af97b1aeccf02c79a387d3ebd5bd431afd266100ee280f66798b143f708aa",
+   "meshes": 2,
+   "images": 0
+  },
+  {
+   "path": "library/landmark/gradska_uprava.glb",
+   "bytes": 13310196,
+   "sha256": "e7a9a6c64c430d2f121b2add5e8a72b8ba41dccf0aa4a454f0e322c6587c288c",
+   "meshes": 9,
+   "images": 20
+  },
+  {
+   "path": "library/landmark/islamski_centar_v2.glb",
+   "bytes": 15641624,
+   "sha256": "35c0f386100f2f3d1fe3ddd3199f7a60bbfdd98e49a547e56bcc20fe08738ec5",
+   "meshes": 10,
+   "images": 0
+  },
+  {
+   "path": "library/landmark/landmark_autobuska_stanica.glb",
+   "bytes": 6091584,
+   "sha256": "3499c6dd128b5ddafc485afee2c851ea5db44510beb51a90452644af0446ba98",
+   "meshes": 3,
+   "images": 18
+  },
+  {
+   "path": "library/landmark/landmark_bezistan.glb",
+   "bytes": 7911164,
+   "sha256": "7b0df4127a813782e962f5cd18f2271ed2150cad0c023a54b6ac2fd620436cf1",
+   "meshes": 3,
+   "images": 18
+  },
+  {
+   "path": "library/landmark/landmark_gradska_uprava.glb",
+   "bytes": 6701212,
+   "sha256": "19516a7915c540e712edf7338ed38a8570713ee544d9f3b5caf7c9c71ad9662d",
+   "meshes": 3,
+   "images": 15
+  },
+  {
+   "path": "library/landmark/landmark_islamski_centar.glb",
+   "bytes": 11684024,
+   "sha256": "50551fc80b40f6be1428a1a1c3968d7de19cb55b6880a8a592bb5045d8d93e3a",
+   "meshes": 4,
+   "images": 33
+  },
+  {
+   "path": "library/monte/monte_studio.glb",
+   "bytes": 29344168,
+   "sha256": "a4e9a4cc0d293183f1d0403969c54f207df4ec8213c9d76ca79b65830522ea87",
+   "meshes": 105,
+   "images": 37,
+   "requires": [
+    "KHR_lights_punctual"
+   ]
+  },
+  {
+   "path": "library/people/adnan.glb",
+   "bytes": 1554336,
+   "sha256": "a4ba48b30417960308fd6a27bacc52337bae767c632c854e3f4771e43b2c3fe3",
+   "meshes": 1,
+   "images": 3,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/advokat.glb",
+   "bytes": 1472148,
+   "sha256": "16aec6ed51a9f10e102eecee2e83eab0dc4216d56cb6a23164dde27c40f48f42",
+   "meshes": 1,
+   "images": 3,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/aida.glb",
+   "bytes": 1669996,
+   "sha256": "0e75cadc9fbd5b47697350f3ff552988cf6086b4bcda3625f1d70eb7c13546cf",
+   "meshes": 1,
+   "images": 3,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/alma.glb",
+   "bytes": 1537084,
+   "sha256": "e0feb1bbeef67cf20271f1c0f7bb5e9d5e0e54432179b0b4b458857d0275aed7",
+   "meshes": 1,
+   "images": 3,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/amar.glb",
+   "bytes": 1103396,
+   "sha256": "71aba8527749c1f130a26b26d3eb7dda9ac2485d63eecb6d76686673288d9ffe",
+   "meshes": 1,
+   "images": 2,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/amela.glb",
+   "bytes": 2052816,
+   "sha256": "2f53ffee4ff043c4dee3aaf80053531ffc57d4409eae565b8abf608644c8cb8b",
+   "meshes": 1,
+   "images": 3,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/anto.glb",
+   "bytes": 1669532,
+   "sha256": "b7e45e5bc16fda6899dfdf590a18994c6c14f2c1fdb3b0475e792a3dbbb3022a",
+   "meshes": 1,
+   "images": 3,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/azra.glb",
+   "bytes": 1833736,
+   "sha256": "8470e5fb39b4143a34dcd5082685a276714e8149acb485c8a2ba8ecc96ef323d",
+   "meshes": 1,
+   "images": 3,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/bankar.glb",
+   "bytes": 1335736,
+   "sha256": "0415799da25b7a85e00b331e7eed27e79d4364ccc898caa8f28c4f62cbe5bbe1",
+   "meshes": 1,
+   "images": 3,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/cuvar.glb",
+   "bytes": 1224240,
+   "sha256": "c310caabc5d60d85c89597bdbb818b4a97f783f1519a0460273d4a3f5a7d7c25",
+   "meshes": 1,
+   "images": 2,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/cuvarka.glb",
+   "bytes": 1211188,
+   "sha256": "a296d36211385d66369531cf1a382ce8d8b9e28f0f98d898d091276f186876d8",
+   "meshes": 1,
+   "images": 2,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/daris.glb",
+   "bytes": 1060868,
+   "sha256": "c71aaf4538d233a2e12f555fb8ccb9567fa2599829089a08f0354825012d3b19",
+   "meshes": 1,
+   "images": 2,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/david.glb",
+   "bytes": 1281816,
+   "sha256": "9d8f8676b231b569635d58ee0b645d1d0f8902f3af7d03bccdc670b99fef4891",
+   "meshes": 1,
+   "images": 2,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/dina.glb",
+   "bytes": 1876468,
+   "sha256": "edd3370c251914c0d2dfc89f96e90c3112d3f848cfd2ee0a1550501e787f2477",
+   "meshes": 1,
+   "images": 3,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/dino.glb",
+   "bytes": 1648280,
+   "sha256": "2fbe9fa4952b1230d1956fb2fd8d7ec4a3459e246537a13790c2d761299be83a",
+   "meshes": 1,
+   "images": 3,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/direktorica.glb",
+   "bytes": 1548352,
+   "sha256": "9f4b40b8d23b58f19474f36d18b4d36bbff459cb2fec41b2abb08824788b5535",
+   "meshes": 1,
+   "images": 3,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/doktor.glb",
+   "bytes": 1134684,
+   "sha256": "5c8b4472fcb56f72440b5d0acddda0d4b82aec35b7a3704ad10ca9dca00f9996",
+   "meshes": 1,
+   "images": 2,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/doktorica.glb",
+   "bytes": 1594732,
+   "sha256": "882d93a4d66dd5709c558210211b63d86219a55f28547a1cec40e174b634dba5",
+   "meshes": 1,
+   "images": 3,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/dostavljac.glb",
+   "bytes": 1361988,
+   "sha256": "a29a7ca377b542c89281786420f4bbbfb903a4f5f9bc79d216a7b9784477378d",
+   "meshes": 1,
+   "images": 2,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/ema.glb",
+   "bytes": 1684136,
+   "sha256": "7fc2ac17e1ddde7ddc1cc761b9ca2f97b825c911291ef90dc448d12523c879be",
+   "meshes": 1,
+   "images": 3,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/emina.glb",
+   "bytes": 1619428,
+   "sha256": "ab181c0df64efcc15ea61bd87c4257b63f5f59be00cd69e552408f939138f386",
+   "meshes": 1,
+   "images": 3,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/emir.glb",
+   "bytes": 1215352,
+   "sha256": "8be62347b8cc94ec414cd6d65d61f5076f83d9eaf18ac2205814514ce541651b",
+   "meshes": 1,
+   "images": 2,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/fatima.glb",
+   "bytes": 1429832,
+   "sha256": "9c7dab5fe7ec2671a16df0cb75da9fddaff7d3f11060cd290ec952f64e518108",
+   "meshes": 1,
+   "images": 3,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/hana.glb",
+   "bytes": 1117704,
+   "sha256": "b608358bd8945c074fb76cd87563268f0c1fb840c5dab52afdc8a9fe2f78f24e",
+   "meshes": 1,
+   "images": 2,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/haris.glb",
+   "bytes": 1582732,
+   "sha256": "8583f14ad0ada2bcafae689bd01aeffc5be744788a36cd424e07089cc4934353",
+   "meshes": 1,
+   "images": 3,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/hatidza.glb",
+   "bytes": 1575112,
+   "sha256": "5702cb231fe1cf8eca7c5edb828c828093aa761767c934c75d9ef0963d61e3fd",
+   "meshes": 1,
+   "images": 3,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/hirurg.glb",
+   "bytes": 1173172,
+   "sha256": "c72462a3901ca74518d72140cd5912539db080bfc1ef83da7000d908955ce1a5",
+   "meshes": 1,
+   "images": 2,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/hitna1.glb",
+   "bytes": 1704820,
+   "sha256": "4ed60e8ba56127a42e6da7f4bff545d3cd2f906bc87ebea0129bf6cb669d4105",
+   "meshes": 1,
+   "images": 3,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/hitna2.glb",
+   "bytes": 1802344,
+   "sha256": "640ad18ba01aafa0e265f738f231e19a5c3abaabd39c9ef3d3516de8e3b70dcd",
+   "meshes": 1,
+   "images": 3,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/huso.glb",
+   "bytes": 1105184,
+   "sha256": "9bdf21aa26300187032246d2e0f0cc4007a367b4cacf9aa927434a8693c7ced4",
+   "meshes": 1,
+   "images": 2,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/igor.glb",
+   "bytes": 1776680,
+   "sha256": "d5d2ddc8288bcff2333f413c462ff707d8c212c4ef937bc2eaf8aee2c8f3d6eb",
+   "meshes": 1,
+   "images": 3,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/inzenjerka.glb",
+   "bytes": 1313340,
+   "sha256": "64e4f089e732ff788464d1639e621b8bf0b4ca2de83dafdf780721c488332435",
+   "meshes": 1,
+   "images": 2,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/ismet.glb",
+   "bytes": 1903284,
+   "sha256": "23786a10d474ff34314ba88571787a397377b7899189502959f239947cba0203",
+   "meshes": 1,
+   "images": 3,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/ivana.glb",
+   "bytes": 1867748,
+   "sha256": "1faa6b43d4d666a6cf5d32b0a18d36bf034ce970ce20a154ac04f049831dcec5",
+   "meshes": 1,
+   "images": 3,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/jasmin.glb",
+   "bytes": 1050696,
+   "sha256": "ad5a5e65f1007002fc0424a3488977ff9d12de808e4ebcd26ab74bd81b9065e0",
+   "meshes": 1,
+   "images": 2,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/jasna.glb",
+   "bytes": 2168572,
+   "sha256": "33653aa090fd58f3fac4a9b3691287c80ba532cb7b983b9d8faa7fa61ffbc7b3",
+   "meshes": 1,
+   "images": 3,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/kenan.glb",
+   "bytes": 1444144,
+   "sha256": "5483071c9957501da5b887b8b3f22517a6a7e332698e2d738759595bed4c5c41",
+   "meshes": 1,
+   "images": 3,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/konobar.glb",
+   "bytes": 1010368,
+   "sha256": "1e910948797432f4f8800d516a70b93f3665ca18a08e999cba599917c3661938",
+   "meshes": 1,
+   "images": 2,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/kuharica.glb",
+   "bytes": 1131476,
+   "sha256": "752cb6970a13e91bc2d04b56ecae274044b2e161135bcede66b0ed0656b57474",
+   "meshes": 1,
+   "images": 2,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/lana.glb",
+   "bytes": 1758204,
+   "sha256": "e113f1fdd06abd94f1ea0a1b7ded4c6d427c5ac4fd4df689a3ed9d70c0fa4ef1",
+   "meshes": 1,
+   "images": 3,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/lejla.glb",
+   "bytes": 1706464,
+   "sha256": "04fbb1ddfaf08a4ee1b1abb16103d9540f53bf28cb445f97a42f5e7631b37c05",
+   "meshes": 1,
+   "images": 3,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/ljubica.glb",
+   "bytes": 2307272,
+   "sha256": "a67b3693bea9173361fd1e497cf0d9f7708adb3431e9682d32d353cb2f98a999",
+   "meshes": 1,
+   "images": 3,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/luka.glb",
+   "bytes": 1141220,
+   "sha256": "9b66b22debdddc0a2ba5026b92b704e586c7743f861aa072f4d8676858c9f988",
+   "meshes": 1,
+   "images": 2,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/maja.glb",
+   "bytes": 1786364,
+   "sha256": "e93b44ad4216ef6fa921672442a0e778e75074f8293598e9edc4708c56408727",
+   "meshes": 1,
+   "images": 3,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/majstor.glb",
+   "bytes": 1029204,
+   "sha256": "552a311d0e430f5859b16cfa51df7a8c247f15060ca361e2f129f833134b366d",
+   "meshes": 1,
+   "images": 2,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/mara.glb",
+   "bytes": 1586632,
+   "sha256": "e6658beeb5c9ef045bcab5f3fba71d11babe8e7ee769452ff31bc38b24d6a4c6",
+   "meshes": 1,
+   "images": 3,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/merjem.glb",
+   "bytes": 1739116,
+   "sha256": "38656680a9bb1a83c0679806b13078957dc4c953dc22f4456c71df42e8abb43e",
+   "meshes": 1,
+   "images": 3,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/mia.glb",
+   "bytes": 1693164,
+   "sha256": "f30606e77042c4044d20ca2287e66e7531c8dd1285ad19e9670f8ec39c072974",
+   "meshes": 1,
+   "images": 3,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/mirela.glb",
+   "bytes": 1766268,
+   "sha256": "0055331ac45757b784c1000f373bea14242a6f14a8f7744d039a5bc5845390e1",
+   "meshes": 1,
+   "images": 3,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/mirza.glb",
+   "bytes": 1121456,
+   "sha256": "05ffc5f7d0e11be5394df8af6c23ed5ab9ffa66a461be5e7f99893463e4d134e",
+   "meshes": 1,
+   "images": 2,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/mujo.glb",
+   "bytes": 1691140,
+   "sha256": "be829e483b0f3d3fc08e2e58cd6f68cfc3b70cdc5da7eed0c9ec50ffada387c9",
+   "meshes": 1,
+   "images": 3,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/nacelnik.glb",
+   "bytes": 1513916,
+   "sha256": "99aa2cecb1fffe8392b1ccc086adcb9fd4b7337901d9d56be5455007176fab16",
+   "meshes": 1,
+   "images": 3,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/nedim.glb",
+   "bytes": 1106184,
+   "sha256": "e70c7f50464d188ed85ad9924310f31fa3ac9dd3174e5a13e6c4040c7327aae6",
+   "meshes": 1,
+   "images": 2,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/nijaz.glb",
+   "bytes": 1224376,
+   "sha256": "acea10555d404b2f08f2e7a4cf7207100f1b8588a966a81df5eb7a0e0b77cf8b",
+   "meshes": 1,
+   "images": 2,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/nina.glb",
+   "bytes": 1875844,
+   "sha256": "4b3cfd52c8d16a3e2300444dc9af618cf283385fa517278a6f1dff2c1ae61ff2",
+   "meshes": 1,
+   "images": 3,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/nora.glb",
+   "bytes": 1981832,
+   "sha256": "a40a3aaad211186215c9f28864fd79741a62c122e8de9dd8209d5fb99f116761",
+   "meshes": 1,
+   "images": 3,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/player.glb",
+   "bytes": 7187244,
+   "sha256": "10ce085dda1a3e8eec40ed79e855792cd13588cecc4e405fe5b4748f94b80de6",
+   "meshes": 1,
+   "images": 6,
+   "clips": [
+    "Slow",
+    "Walk",
+    "Brisk",
+    "Jog",
+    "Run",
+    "Idle",
+    "IdleB",
+    "IdleC",
+    "Look",
+    "Sit",
+    "SitB",
+    "Table",
+    "TableB",
+    "Drink",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/policajac1.glb",
+   "bytes": 1157588,
+   "sha256": "176c2ede6ec5a80c1f53046c50024e0596ee47cdbd3eac73329e2da868249f19",
+   "meshes": 1,
+   "images": 2,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/policajac2.glb",
+   "bytes": 1314128,
+   "sha256": "6f517e00af56bc4cfeead7dc86372c2695cb6729e6a66172ab4c5b3b79c132ec",
+   "meshes": 1,
+   "images": 2,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/policajac3.glb",
+   "bytes": 1333872,
+   "sha256": "130c4560de7ad858d0344c4445f21de66ce449d2a8df1cc6466744844299ad6d",
+   "meshes": 1,
+   "images": 2,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/profesor.glb",
+   "bytes": 1142872,
+   "sha256": "d07b45a402bf3eb664171ce5a9aa3439d198dbee406f88ae103426708a364a4a",
+   "meshes": 1,
+   "images": 2,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/rade.glb",
+   "bytes": 1218928,
+   "sha256": "9f45eac891bd8c2177b8a540ed1c773810d5aed224a238da0d2c908de3a12858",
+   "meshes": 1,
+   "images": 2,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/radnik1.glb",
+   "bytes": 1153260,
+   "sha256": "5e26c04ac48c6100b31b9eedbdeeabe24f29b6404dfc260d6140375ad9f9239b",
+   "meshes": 1,
+   "images": 2,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/radnik2.glb",
+   "bytes": 1225892,
+   "sha256": "153622bb779ec0e8a7608bdde78345f750cde954937e4356b324eb489cf92afd",
+   "meshes": 1,
+   "images": 2,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/radnik3.glb",
+   "bytes": 1285456,
+   "sha256": "1e29e2ceb84c9bfbc3f97bd7dfb7640a921a77a054181f8a936dcbf562f56667",
+   "meshes": 1,
+   "images": 2,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/radnik4.glb",
+   "bytes": 1157752,
+   "sha256": "a31581f91378cf06ab3d1c90de0f942624751cdecf329f7dcc645dff241ec99c",
+   "meshes": 1,
+   "images": 2,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/radnik5.glb",
+   "bytes": 1224492,
+   "sha256": "804df8c650862484f51117e8957b1f743827d00660ba90e33808b61c905c24f8",
+   "meshes": 1,
+   "images": 2,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/radnik6.glb",
+   "bytes": 1188508,
+   "sha256": "72203e91f6d5a138973c4a8079ee7d38d91205283dba9fe8ad2d7515d341e1b4",
+   "meshes": 1,
+   "images": 2,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/radnik7.glb",
+   "bytes": 1261752,
+   "sha256": "2b9ef20bb52ce6d1bd9c0f72185ccf38d546c69b66644a4883e541aedafbb50d",
+   "meshes": 1,
+   "images": 2,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/samir.glb",
+   "bytes": 1664088,
+   "sha256": "595cb5ed7f82e0c7833e387168942853bdadd42021f233a29dbf2e7113d08006",
+   "meshes": 1,
+   "images": 3,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/sanja.glb",
+   "bytes": 1698944,
+   "sha256": "6e4a2f704ae6306d7fa02526d9d9d5ba575d139c195a0e9f2ffc8e9215b03b31",
+   "meshes": 1,
+   "images": 3,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/sara.glb",
+   "bytes": 1168928,
+   "sha256": "1186cfed655432ae5bbde15c01ca49aef6acc4f52ac24cbbfd3439f5ce7fda54",
+   "meshes": 1,
+   "images": 2,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/senad.glb",
+   "bytes": 1104928,
+   "sha256": "4ee2a0f1a59c8e7132a286d093503fffd94e60b08251b7814783334f0d820856",
+   "meshes": 1,
+   "images": 2,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/sestra.glb",
+   "bytes": 1545948,
+   "sha256": "b6340317076e3e7b60360fe0b3cc2715e8bc8dd52cd34de2724751f7b22ad02f",
+   "meshes": 1,
+   "images": 3,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/stipo.glb",
+   "bytes": 1197732,
+   "sha256": "1917a9433e8ae49c928ecad21b777d6d2995a826aee1a2d96bdd9a8c4e94c7ff",
+   "meshes": 1,
+   "images": 2,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/sulejman.glb",
+   "bytes": 1789040,
+   "sha256": "82f7284e62015cd6e3458b563d7f3af1d209f7ad7ff7e7d3aeb16bab558f9d73",
+   "meshes": 1,
+   "images": 3,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/tarik.glb",
+   "bytes": 1443000,
+   "sha256": "429f1397ed7405c43ddb493f28cea2359f5b9fee1610b4793ef3a41a18e84774",
+   "meshes": 1,
+   "images": 3,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/tea.glb",
+   "bytes": 1657460,
+   "sha256": "131828071ba2dc92f716bd9713f23e2b397ff4cb36d95d673732fabf66ab5e5f",
+   "meshes": 1,
+   "images": 3,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/tehnicar.glb",
+   "bytes": 1581152,
+   "sha256": "8a264ecf684122522be7593fdd3ec885a63661a103e1df3a5588a0db949106e1",
+   "meshes": 1,
+   "images": 3,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/trgovac.glb",
+   "bytes": 1035032,
+   "sha256": "c8a8ce430b68f16fab3391da17706f17a1a6e4735fabe28cae45fa34e7074a93",
+   "meshes": 1,
+   "images": 2,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/trkac.glb",
+   "bytes": 1124676,
+   "sha256": "7c4b0cdd0ba617a88b24cccddaba084a999e11588fe234c0d6899a507759b80f",
+   "meshes": 1,
+   "images": 2,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/trkacica.glb",
+   "bytes": 1478880,
+   "sha256": "a22fcd74c58d6fbc1ff02901378af0d85bec522c5bd7e2cdea5269f1c07f971c",
+   "meshes": 1,
+   "images": 3,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/vedran.glb",
+   "bytes": 1522876,
+   "sha256": "e16276b973e570f6ec45621422a1aeb279f40f49f696324ac87055af9894af5d",
+   "meshes": 1,
+   "images": 3,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/vesna.glb",
+   "bytes": 1529000,
+   "sha256": "9fc9cf36217d9bc481be9c6c3f560c89bac54fbb570d3e5be90c90d76c517080",
+   "meshes": 1,
+   "images": 3,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/vrtlar.glb",
+   "bytes": 1612148,
+   "sha256": "b43e154993aaa3b6ec409c1f9c1c9f5127205a076fc1e37f71aff56898a77fb2",
+   "meshes": 1,
+   "images": 3,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/zehra.glb",
+   "bytes": 1979656,
+   "sha256": "fff3a92f9ccd362fcad405dc386ce3593d09e9834812e06bc1c5598b4e24ee58",
+   "meshes": 1,
+   "images": 3,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/zejna.glb",
+   "bytes": 1472328,
+   "sha256": "2e15560cc07e27c2b1d02765363b664c9f96a6e2e1551b80b95899f4bbfaffca",
+   "meshes": 1,
+   "images": 3,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/people/zoran.glb",
+   "bytes": 1174328,
+   "sha256": "90b760fb886a44e7e0698064344f9c77995a78a96abd76f713ed7bdd6b4a6141",
+   "meshes": 1,
+   "images": 2,
+   "clips": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Sprint",
+    "Talk",
+    "Wave",
+    "SitDown",
+    "StandUp"
+   ]
+  },
+  {
+   "path": "library/plant/plant_flowerbox.glb",
+   "bytes": 728592,
+   "sha256": "eeabcd1d433d4db0ef95b134a4008dcebab643ed8f611a646cc4cb8b3e0e64fe",
+   "meshes": 6,
+   "images": 7
+  },
+  {
+   "path": "library/plant/plant_hedge_1m.glb",
+   "bytes": 439372,
+   "sha256": "19bbca18df22c5adc91c1568f231d804a02aeb6f67b188f76147c92f58dbb7fb",
+   "meshes": 4,
+   "images": 2
+  },
+  {
+   "path": "library/plant/plant_hedge_corner.glb",
+   "bytes": 580836,
+   "sha256": "25cca3f8f905d405bdbf1611a08a6e2ee80315e520c63ac0547b06b5c6c21b85",
+   "meshes": 4,
+   "images": 2
+  },
+  {
+   "path": "library/plant/plant_rose_a.glb",
+   "bytes": 185044,
+   "sha256": "53f6b97b8287097614ad0f68cb657820e1dd7ff8d74afa83a7a77d09c0adcf9c",
+   "meshes": 4,
+   "images": 1
+  },
+  {
+   "path": "library/prop/prop_adboard.glb",
+   "bytes": 1402692,
+   "sha256": "8c28ed04409260e3c6be5f3c935d6d744fc714d87349e9698ee54680e69e69eb",
+   "meshes": 2,
+   "images": 6
+  },
+  {
+   "path": "library/prop/prop_barrier.glb",
+   "bytes": 376172,
+   "sha256": "2611ef6375b1424c6c12292a367b4c9c1e2c7dc14d49b512c7847b9bfbaa14b4",
+   "meshes": 2,
+   "images": 3
+  },
+  {
+   "path": "library/prop/prop_bench.glb",
+   "bytes": 272588,
+   "sha256": "29de44745bcc2b357c92e5340dabbda70493d5193fa6337c122bdd0ea81ac24b",
+   "meshes": 3,
+   "images": 3
+  },
+  {
+   "path": "library/prop/prop_bike_rack.glb",
+   "bytes": 211416,
+   "sha256": "52f520a4016cc9c28e560b621203af63491c43653ccfeadcbf9d1169df318acd",
+   "meshes": 2,
+   "images": 3
+  },
+  {
+   "path": "library/prop/prop_bin.glb",
+   "bytes": 539336,
+   "sha256": "37e810fedaf81b8363dd251c27e883fd6a1f0d00812737150d5906322706d454",
+   "meshes": 3,
+   "images": 6
+  },
+  {
+   "path": "library/prop/prop_bollard.glb",
+   "bytes": 1382856,
+   "sha256": "693a8227ea34a430d487c2f66c9ab0c635aeed14a60c19948c8247e580eb1124",
+   "meshes": 2,
+   "images": 6
+  },
+  {
+   "path": "library/prop/prop_bus_shelter.glb",
+   "bytes": 1660204,
+   "sha256": "fbdc7d8aba25c07890d839b05adfefad02162cf3d4ff043eb333376b5bb387f9",
+   "meshes": 3,
+   "images": 9
+  },
+  {
+   "path": "library/prop/prop_cabinet.glb",
+   "bytes": 1469904,
+   "sha256": "42db5c3389411850df73e6adabb0a9780b50848fed6a240bf1514366d34fb877",
+   "meshes": 2,
+   "images": 6
+  },
+  {
+   "path": "library/prop/prop_cabinet_small.glb",
+   "bytes": 1423092,
+   "sha256": "890612eab0c08331465d218445ec346edcff502c0506d019ce45405cc6e9789c",
+   "meshes": 2,
+   "images": 6
+  },
+  {
+   "path": "library/prop/prop_container_1100.glb",
+   "bytes": 230260,
+   "sha256": "8f661d95fa7007225045556487dc11f5754350ba8e1bb78e40925a2cb533cdfb",
+   "meshes": 2,
+   "images": 0
+  },
+  {
+   "path": "library/prop/prop_drain_grate.glb",
+   "bytes": 1175176,
+   "sha256": "04db82814f8d2de1ccd27aca89d6f7501d6558c2168e2b722d0ca6008547b101",
+   "meshes": 1,
+   "images": 3
+  },
+  {
+   "path": "library/prop/prop_guardrail.glb",
+   "bytes": 387064,
+   "sha256": "ca0366e8cf8c288aa2452230eefa91b971fa49bd3dd7d877d7f7940c1ef462dc",
+   "meshes": 2,
+   "images": 6
+  },
+  {
+   "path": "library/prop/prop_hydrant.glb",
+   "bytes": 258948,
+   "sha256": "178c70809a4f915865219ffb82fe9c4a30ca020548a739047496df0f2af6b908",
+   "meshes": 2,
+   "images": 3
+  },
+  {
+   "path": "library/prop/prop_lamp_arc.glb",
+   "bytes": 332208,
+   "sha256": "a71ff188ed11eece8095f8e73104be1a85cc593a29c2aa8d8ff9dc4d5ed54e6a",
+   "meshes": 3,
+   "images": 3
+  },
+  {
+   "path": "library/prop/prop_lamp_banner.glb",
+   "bytes": 408196,
+   "sha256": "89f0f3a79cffe9d6fd4655d7fc0c40f25e3b00bfc6c8be2cf4d677651b4be8bd",
+   "meshes": 3,
+   "images": 6
+  },
+  {
+   "path": "library/prop/prop_lamp_fan.glb",
+   "bytes": 331488,
+   "sha256": "8aed72ab7f82ae030484469a297fc1f8db91b432827b309145137ae84bf5015b",
+   "meshes": 3,
+   "images": 3
+  },
+  {
+   "path": "library/prop/prop_letterbox.glb",
+   "bytes": 262804,
+   "sha256": "3dd369b59f6ee7bc5b18e7086e7d5cb1799915c0142690f0181378b87ddead15",
+   "meshes": 2,
+   "images": 3
+  },
+  {
+   "path": "library/prop/prop_light_cobra.glb",
+   "bytes": 421968,
+   "sha256": "cc271ebc6516ee1e18a00bd3aa498f24fb56c67109d70d6632afb3e02aa8a093",
+   "meshes": 3,
+   "images": 6
+  },
+  {
+   "path": "library/prop/prop_light_lantern.glb",
+   "bytes": 113912,
+   "sha256": "0e53fe8ae571ff9c88c8b639072783a8c6a63a0f9ad951fca2ad4c4c19bdb9ec",
+   "meshes": 3,
+   "images": 0
+  },
+  {
+   "path": "library/prop/prop_manhole.glb",
+   "bytes": 80964,
+   "sha256": "e052785d86ded6fd1a857559e27ddebfbe0fe2ebc033c186a3776a931771cc23",
+   "meshes": 2,
+   "images": 0
+  },
+  {
+   "path": "library/prop/prop_notice_board.glb",
+   "bytes": 519624,
+   "sha256": "2aab1c38f9607d7a3545c2841b8c4ea28c8f56f44fb0d91c7bbe174c9e1beb15",
+   "meshes": 2,
+   "images": 9
+  },
+  {
+   "path": "library/prop/prop_planter.glb",
+   "bytes": 1623808,
+   "sha256": "aab8a430b49511888e0ea70b7e7079b85399c29666753ab6d984bd3170a176c7",
+   "meshes": 2,
+   "images": 9
+  },
+  {
+   "path": "library/prop/prop_pole_banners.glb",
+   "bytes": 375968,
+   "sha256": "2d3a23a7544cd3c34409ae97f20f12e25904fe7594f2fe97065849d099fad9b3",
+   "meshes": 3,
+   "images": 6
+  },
+  {
+   "path": "library/prop/prop_pole_concrete.glb",
+   "bytes": 1722084,
+   "sha256": "9c36faa1391a02d448368e399486dc5c06b385c93a24108a7bda38abff141325",
+   "meshes": 3,
+   "images": 12
+  },
+  {
+   "path": "library/prop/prop_pole_concrete_mv.glb",
+   "bytes": 1829320,
+   "sha256": "cc1de1cc763d45d2ad1496b5056aa61c0164a499522ebf9e9b21217f0bbe1666",
+   "meshes": 3,
+   "images": 12
+  },
+  {
+   "path": "library/prop/prop_pole_timber.glb",
+   "bytes": 657708,
+   "sha256": "da9f91f1ac1bb55b1fe9d4a506e37f46d1d586c3036782bcc3887bd132c19849",
+   "meshes": 3,
+   "images": 9
+  },
+  {
+   "path": "library/prop/prop_pole_transformer.glb",
+   "bytes": 1973420,
+   "sha256": "a9af89633f86e1ed032d0a610bc89f1688dd0e6ffba2e109d585ed9ca0f52bd2",
+   "meshes": 3,
+   "images": 12
+  },
+  {
+   "path": "library/prop/prop_recycling_glass.glb",
+   "bytes": 271264,
+   "sha256": "4c325c1e7f3abba29f0b171c0a45354d83642aeed8eec5e0ce294de6e084ea2f",
+   "meshes": 2,
+   "images": 3
+  },
+  {
+   "path": "library/prop/prop_recycling_paper.glb",
+   "bytes": 271264,
+   "sha256": "9c0d1a237ef5d3895f381787f636954376486bc80b7c0c6ca252f1653564ce02",
+   "meshes": 2,
+   "images": 3
+  },
+  {
+   "path": "library/prop/prop_recycling_plastic.glb",
+   "bytes": 271268,
+   "sha256": "4dca823b6d27b2b545f897cbe6886169706a536d5c4073b6c34e1c9ee8636540",
+   "meshes": 2,
+   "images": 3
+  },
+  {
+   "path": "library/prop/prop_sign_crossing.glb",
+   "bytes": 379616,
+   "sha256": "d3459d5f3e8fe8a7ec81f59d3fe441f6d84deca3b2e72da98cab151e0051bd4b",
+   "meshes": 2,
+   "images": 6
+  },
+  {
+   "path": "library/prop/prop_sign_direction.glb",
+   "bytes": 367488,
+   "sha256": "0bf2b14f300d0c16300adf0ab3249f70afcb8f8477db785c473feb62edd8ba96",
+   "meshes": 2,
+   "images": 6
+  },
+  {
+   "path": "library/prop/prop_sign_noentry.glb",
+   "bytes": 389824,
+   "sha256": "14d0a461bbe9183b13fe957b6701b25b980a4e7926c686b222648c123e254a1c",
+   "meshes": 2,
+   "images": 6
+  },
+  {
+   "path": "library/prop/prop_sign_parking.glb",
+   "bytes": 392364,
+   "sha256": "943b6c7677f14a461c89f09b423eebad77ebaa2a7217e401721961e900117fa9",
+   "meshes": 2,
+   "images": 6
+  },
+  {
+   "path": "library/prop/prop_sign_priority.glb",
+   "bytes": 367292,
+   "sha256": "378d2ded4c3b0bbd67f4f4abc7d92dc5fc08a3c4768c467ad64c5e5045372457",
+   "meshes": 2,
+   "images": 6
+  },
+  {
+   "path": "library/prop/prop_sign_roundabout.glb",
+   "bytes": 407840,
+   "sha256": "70e47b38a14209293774c2438828ff89f76a44d1849ab6fcf688e5724fdfba72",
+   "meshes": 2,
+   "images": 6
+  },
+  {
+   "path": "library/prop/prop_sign_speed30.glb",
+   "bytes": 492408,
+   "sha256": "b6b3f7f7819293d088c2efb8f2a51d4ee69c2369bdc5b1aa1dc2447e70b59dea",
+   "meshes": 2,
+   "images": 6
+  },
+  {
+   "path": "library/prop/prop_sign_speed40.glb",
+   "bytes": 449876,
+   "sha256": "3a52c91cc7efb28d0bfa045a3fe6e26fbf78ad2bbddb65bbb56e6d8bfc1d2c97",
+   "meshes": 2,
+   "images": 6
+  },
+  {
+   "path": "library/prop/prop_sign_speed50.glb",
+   "bytes": 468044,
+   "sha256": "9db1dc55b3e546d9bc0dcb133b2d4bd3d7e4eda5052caf5d305dd5f79796f52b",
+   "meshes": 2,
+   "images": 6
+  },
+  {
+   "path": "library/prop/prop_sign_speed60.glb",
+   "bytes": 482676,
+   "sha256": "c188ea0fab2b5ff3589548b03f72cff0c6ab5dbc3242cccc83966096168e67a1",
+   "meshes": 2,
+   "images": 6
+  },
+  {
+   "path": "library/prop/prop_sign_speed80.glb",
+   "bytes": 504072,
+   "sha256": "a9054055b9e5e89f19a498af61e0238a3300c3d45d1ee86a1d8a11bb465c237c",
+   "meshes": 2,
+   "images": 6
+  },
+  {
+   "path": "library/prop/prop_sign_stop.glb",
+   "bytes": 467268,
+   "sha256": "542cf2534cd282c9b01ca86ebc93d0bd4174f6e4b2d4953b264f2cc559b6cfa9",
+   "meshes": 2,
+   "images": 6
+  },
+  {
+   "path": "library/prop/prop_sign_yield.glb",
+   "bytes": 364672,
+   "sha256": "937bb074aeff86d565b46dda10281ccb30dacc1b32bd8cbb12d32e7d56e27fe0",
+   "meshes": 2,
+   "images": 6
+  },
+  {
+   "path": "library/prop/prop_signal_mast.glb",
+   "bytes": 576796,
+   "sha256": "9af37464efbb3bfc647b160545908d90b054d902ea7a8052180a0db818594387",
+   "meshes": 2,
+   "images": 6
+  },
+  {
+   "path": "library/prop/prop_signal_pole.glb",
+   "bytes": 412920,
+   "sha256": "f0849bffcaab0f1240faabfb13c65762fe991b4fecf714129756b55942fc0e8e",
+   "meshes": 2,
+   "images": 6
+  },
+  {
+   "path": "library/retail/retail_billboard.glb",
+   "bytes": 208960,
+   "sha256": "24758c62d0744abf70d1b2a3786bd56cd2269223fa3c0c2bb4e22ae2df2b2c74",
+   "meshes": 2,
+   "images": 3
+  },
+  {
+   "path": "library/retail/retail_coffee_bar.glb",
+   "bytes": 432528,
+   "sha256": "dd66559e3d438febdf7f45fff5327fea6956572f9d6721e4585799e01b12608a",
+   "meshes": 2,
+   "images": 6
+  },
+  {
+   "path": "library/retail/retail_counter.glb",
+   "bytes": 537840,
+   "sha256": "f0a90b92eef0eefef0f175049144fb9a0a8292d5bd12794842c26b862255da7d",
+   "meshes": 2,
+   "images": 6
+  },
+  {
+   "path": "library/retail/retail_fridge.glb",
+   "bytes": 651244,
+   "sha256": "7c263fa0f47164070a5e72c983844e7a009a11a13a3ee729f65868a381dd00c3",
+   "meshes": 2,
+   "images": 6
+  },
+  {
+   "path": "library/retail/retail_gondola.glb",
+   "bytes": 415856,
+   "sha256": "a5fbcced521838df6e0c5d2d474bf19c70901b78434af0cbe9833ca2c3b56cbd",
+   "meshes": 2,
+   "images": 3
+  },
+  {
+   "path": "library/retail/retail_lamp_post.glb",
+   "bytes": 499232,
+   "sha256": "b39659d8cda0dea49fb89a092b33a9de4291ee48b035f6d6cc154f29547fb3e3",
+   "meshes": 2,
+   "images": 9
+  },
+  {
+   "path": "library/retail/retail_totem.glb",
+   "bytes": 380248,
+   "sha256": "6e86aad2e2110b05b67c87ce012ff5401c5f7cbba001c22e467ab2560a46c11f",
+   "meshes": 2,
+   "images": 6
+  },
+  {
+   "path": "library/retail/retail_trolley.glb",
+   "bytes": 142668,
+   "sha256": "ea8dfc2e0e4cff7d9ee0f0fbdcdfdfa1c4ecb20032758ca7c23af934cf40b44f",
+   "meshes": 2,
+   "images": 3
+  },
+  {
+   "path": "library/retail/retail_trolley_shelter.glb",
+   "bytes": 464300,
+   "sha256": "589600e69dbef4de565e4c15c2e74572cc418b37114cd6ecff13915e6b7f4bde",
+   "meshes": 2,
+   "images": 6
+  },
+  {
+   "path": "library/shop/shop_ac_unit.glb",
+   "bytes": 49920,
+   "sha256": "99535c70e17bdbe70b5b925761adf520910d7529619cf2de5e0adfccf5652683",
+   "meshes": 6,
+   "images": 0
+  },
+  {
+   "path": "library/shop/shop_awning_arm.glb",
+   "bytes": 10404,
+   "sha256": "10a07d5f9b955e7c9d5f0e76cc3ada26ef5426afcd97b2e6fc29ebdd2c5c2dcd",
+   "meshes": 2,
+   "images": 0
+  },
+  {
+   "path": "library/shop/shop_bay_alu.glb",
+   "bytes": 5267220,
+   "sha256": "be23b65d7a24be474d25c88f4e7fae55cbbb8cac84c44124550ee38e6af10fed",
+   "meshes": 12,
+   "images": 9
+  },
+  {
+   "path": "library/shop/shop_bay_door_alu.glb",
+   "bytes": 5293244,
+   "sha256": "9e81b7dcf1debb30d08d06d0f3d9cad6277d2c4295c84ac48594b2c857233adf",
+   "meshes": 18,
+   "images": 9
+  },
+  {
+   "path": "library/shop/shop_bay_door_pvc.glb",
+   "bytes": 3264488,
+   "sha256": "f7fa020e2336126705af4e793d76db26315992c066f88b3e5e228dd06c0d2b99",
+   "meshes": 16,
+   "images": 6
+  },
+  {
+   "path": "library/shop/shop_bay_glass.glb",
+   "bytes": 5104648,
+   "sha256": "bdfea678540abf2520afcdad62f5f16c55155eb015c5ec14fece55bf69341e0d",
+   "meshes": 10,
+   "images": 6
+  },
+  {
+   "path": "library/shop/shop_bay_hatch.glb",
+   "bytes": 3430472,
+   "sha256": "626b38f6106a1f604fc8052aca56784fce3140a1ce885c3fd24a86f868eaffdb",
+   "meshes": 14,
+   "images": 12
+  },
+  {
+   "path": "library/shop/shop_bay_pvc.glb",
+   "bytes": 3245072,
+   "sha256": "9d628e7b22ef2272e49cc8dd93073475eb054fbbd0613fe4492c4b0bb659ac2c",
+   "meshes": 10,
+   "images": 6
+  },
+  {
+   "path": "library/shop/shop_bay_shutter.glb",
+   "bytes": 5130836,
+   "sha256": "125a053b628a0ef8a11234ae5275c60d14423fa12dbf4aac13cb53e687240be0",
+   "meshes": 10,
+   "images": 9
+  },
+  {
+   "path": "library/shop/shop_blade_bracket.glb",
+   "bytes": 23232,
+   "sha256": "3e6036bbb350f92c57828d5b94de177214da8bbf445fc86eeebc9178f1832e48",
+   "meshes": 1,
+   "images": 0
+  },
+  {
+   "path": "library/shop/shop_clothes_rail.glb",
+   "bytes": 339696,
+   "sha256": "e21166eb18dd645ed822b53bcbb6189cb5bc382f16bbb42e72e30d99e7d1d40a",
+   "meshes": 8,
+   "images": 3
+  },
+  {
+   "path": "library/shop/shop_int_books.glb",
+   "bytes": 851468,
+   "sha256": "5a6ac660de899e2abd551a875c2f97d2d7140033fba0848d5ca8da971f1e06c4",
+   "meshes": 20,
+   "images": 0
+  },
+  {
+   "path": "library/shop/shop_int_cafe.glb",
+   "bytes": 420684,
+   "sha256": "cb22b9baf301e4cb5440841786e5bcf5f7d6b8b60555583c0d970f5e26295dc9",
+   "meshes": 30,
+   "images": 0
+  },
+  {
+   "path": "library/shop/shop_int_clothes.glb",
+   "bytes": 316564,
+   "sha256": "7370a933876ec3cdb7bba08da79c610d954ce16af5b90467dace2536f9b8047d",
+   "meshes": 26,
+   "images": 0
+  },
+  {
+   "path": "library/shop/shop_int_electro.glb",
+   "bytes": 158020,
+   "sha256": "596066362f749eb220a28aa56d1c2f211b3971fe31e97b7bf88359df46d5e31d",
+   "meshes": 28,
+   "images": 0
+  },
+  {
+   "path": "library/shop/shop_int_grocery.glb",
+   "bytes": 388148,
+   "sha256": "6df7b50ddd1b36e41f7645ab6588dd89f34304be1fdd24ab6a8f34b09496df53",
+   "meshes": 30,
+   "images": 0
+  },
+  {
+   "path": "library/shop/shop_int_office.glb",
+   "bytes": 78192,
+   "sha256": "4c753e6303fd9f8e824e3013f8e8cc4f05db5e416df25dbd0afcf68d5e06952c",
+   "meshes": 22,
+   "images": 0
+  },
+  {
+   "path": "library/shop/shop_int_pharmacy.glb",
+   "bytes": 255756,
+   "sha256": "3b614a4809d263cb0eaf1430abaa00ab197eea2742c21ef4e8f10d78de411122",
+   "meshes": 24,
+   "images": 0
+  },
+  {
+   "path": "library/shop/shop_kiosk.glb",
+   "bytes": 562156,
+   "sha256": "81f0399e26cd175c7ddd5d4686c8461c597372c8adb58d3404dad891d1ceb32a",
+   "meshes": 10,
+   "images": 9
+  },
+  {
+   "path": "library/shop/shop_wall_lamp.glb",
+   "bytes": 22732,
+   "sha256": "7b522647caf8c7084272cce4024592307464e281f6fd36e205b5100857d23dd5",
+   "meshes": 2,
+   "images": 0
+  },
+  {
+   "path": "library/train/train_661.glb",
+   "bytes": 4660144,
+   "sha256": "04b757a6abd7cfd6672fef4561047ccbfafca04eb4dd3a027ba8541a6f645783",
+   "meshes": 3,
+   "images": 2
+  },
+  {
+   "path": "library/train/train_crossing_house.glb",
+   "bytes": 1549284,
+   "sha256": "61ba8591f9d1e2ad16d9a0822ca76a41d6ccc93686f8ec03869bb5bb24b8b7a9",
+   "meshes": 3,
+   "images": 9
+  },
+  {
+   "path": "library/train/train_crossing_post.glb",
+   "bytes": 1674276,
+   "sha256": "4a560a99f1508939d3724f41c08246752cb50184f53b44711bde6abbe0e12818",
+   "meshes": 3,
+   "images": 9
+  },
+  {
+   "path": "library/train/train_wagon_a.glb",
+   "bytes": 1963456,
+   "sha256": "dabbb6596e48c64579aadb6b940a07cd9177e572fdad78cf64db979214a3082a",
+   "meshes": 3,
+   "images": 3
+  },
+  {
+   "path": "library/train/train_wagon_b.glb",
+   "bytes": 1549052,
+   "sha256": "96f257d2ef66c9fce4bfc3fd2bee2a0fd2f6d82e0670be2349c0634f02fe15a4",
+   "meshes": 3,
+   "images": 3
+  },
+  {
+   "path": "library/tree/tree_apple_a.glb",
+   "bytes": 1300848,
+   "sha256": "ea0fd54b66fc8b4e4cd571a98cf103f0fd1c4649b2fe7dc3e791012dc2a21d37",
+   "meshes": 1,
+   "images": 4
+  },
+  {
+   "path": "library/tree/tree_apple_b.glb",
+   "bytes": 1263300,
+   "sha256": "53f43bac6dfa18016d02d879509a2f33b3b2b339774942bcb2d67607501c2c33",
+   "meshes": 1,
+   "images": 4
+  },
+  {
+   "path": "library/tree/tree_beech_a.glb",
+   "bytes": 1335704,
+   "sha256": "156142a6cab5fb7ed20554e6ab39495a237187bae27dda0025274edabe07689c",
+   "meshes": 1,
+   "images": 4
+  },
+  {
+   "path": "library/tree/tree_beech_b.glb",
+   "bytes": 1257848,
+   "sha256": "6d8b3e16fc5cd3725dee129518ce88ac2c5ef7ea156f23081e26f47078bfb558",
+   "meshes": 1,
+   "images": 4
+  },
+  {
+   "path": "library/tree/tree_birch_a.glb",
+   "bytes": 1251888,
+   "sha256": "d59c655c5aa1f422a1465870ea9f47b6d4770700f4a469a61beb840f0a7ec152",
+   "meshes": 1,
+   "images": 4
+  },
+  {
+   "path": "library/tree/tree_birch_b.glb",
+   "bytes": 1178128,
+   "sha256": "b26b4e67f484fa6bcfd1b96e8ce5a53af2ba55d25324681f444c46741809312b",
+   "meshes": 1,
+   "images": 4
+  },
+  {
+   "path": "library/tree/tree_birch_c.glb",
+   "bytes": 1274932,
+   "sha256": "a36851e3219df3eddcd3f7738ea197d81eb42a08c906bc63514e44a655f91473",
+   "meshes": 1,
+   "images": 4
+  },
+  {
+   "path": "library/tree/tree_cypress_a.glb",
+   "bytes": 2234176,
+   "sha256": "5d947cc9a34457df2a45af4bdf7b3d9cd08b4d26bedce87b5704af67bbe08ab3",
+   "meshes": 1,
+   "images": 6
+  },
+  {
+   "path": "library/tree/tree_juniper_a.glb",
+   "bytes": 1402136,
+   "sha256": "30164da3f90207924bdc9e56f66e693057650db2341fde974dddbd759331563f",
+   "meshes": 1,
+   "images": 4
+  },
+  {
+   "path": "library/tree/tree_linden_a.glb",
+   "bytes": 1445740,
+   "sha256": "7195725b6c357a03024117f7cbf38bacc602a3d8f7d2ef61e550f8818ff17c03",
+   "meshes": 1,
+   "images": 4
+  },
+  {
+   "path": "library/tree/tree_linden_b.glb",
+   "bytes": 1249532,
+   "sha256": "5ff1621b45d7a381210b9ae7c24037f992e8721f08e51aa94a4ee9458e5111a8",
+   "meshes": 1,
+   "images": 4
+  },
+  {
+   "path": "library/tree/tree_linden_c.glb",
+   "bytes": 1396708,
+   "sha256": "ed297a5347411f85992be642a4e8da51bfeb86c3cb081fc3bd094b6807a9f62e",
+   "meshes": 1,
+   "images": 4
+  },
+  {
+   "path": "library/tree/tree_maple_a.glb",
+   "bytes": 1409704,
+   "sha256": "341a3b9bd2279975976a838848cca99fd2796cc85210ccc1593fc3f9f25aea69",
+   "meshes": 1,
+   "images": 4
+  },
+  {
+   "path": "library/tree/tree_maple_b.glb",
+   "bytes": 1271644,
+   "sha256": "40b223cf4fe337ca3cd896a4ee39c1d1176603b3931ef0addc5102b2f37d7c4a",
+   "meshes": 1,
+   "images": 4
+  },
+  {
+   "path": "library/tree/tree_maple_c.glb",
+   "bytes": 1422896,
+   "sha256": "41936e9549acd53955bda2008032e99b88b4d440ae3560dd397f9f4acf7a7705",
+   "meshes": 1,
+   "images": 4
+  },
+  {
+   "path": "library/tree/tree_oak_a.glb",
+   "bytes": 1865468,
+   "sha256": "65b2e1d50867b5543fa83269d1c515c74f43d3cc9cc3457a982abcad630f93cf",
+   "meshes": 1,
+   "images": 4
+  },
+  {
+   "path": "library/tree/tree_oak_b.glb",
+   "bytes": 1661796,
+   "sha256": "9dbea3496def0258bbcd63c5cabcae2d98c6d7b335a11098849c48aeea6f8a00",
+   "meshes": 1,
+   "images": 4
+  },
+  {
+   "path": "library/tree/tree_oak_c.glb",
+   "bytes": 1834560,
+   "sha256": "42e1c5825fb7c192dc28de77884baa0184761e63ca2c0b04493e420d6846f9a3",
+   "meshes": 1,
+   "images": 4
+  },
+  {
+   "path": "library/tree/tree_parkplane_a.glb",
+   "bytes": 1827620,
+   "sha256": "900e00e8d296eedcfe1a06a3da854cfaeefe91b4904675dda2f8110f6dd761a6",
+   "meshes": 1,
+   "images": 4
+  },
+  {
+   "path": "library/tree/tree_pine_a.glb",
+   "bytes": 1604072,
+   "sha256": "585ba6b4a301e0c17b4db1be04f762cd6b9de5db83769f87007ce92654a0aca4",
+   "meshes": 1,
+   "images": 4
+  },
+  {
+   "path": "library/tree/tree_pine_b.glb",
+   "bytes": 1534916,
+   "sha256": "e50667b148eb0d7bb2ec6728e37f2a980894ca357658f2dd5838d4ea383fe1d3",
+   "meshes": 1,
+   "images": 4
+  },
+  {
+   "path": "library/tree/tree_plane_a.glb",
+   "bytes": 1612352,
+   "sha256": "899eeac2b68543d2301c526c44eb0cd28645f4de5fe5162438fb80f066734bf3",
+   "meshes": 1,
+   "images": 4
+  },
+  {
+   "path": "library/tree/tree_plane_b.glb",
+   "bytes": 1566512,
+   "sha256": "ed11c0906aee5983006a8397a8a756185af541d1d3bca22fe78b198e1d25c2e3",
+   "meshes": 1,
+   "images": 4
+  },
+  {
+   "path": "library/tree/tree_plane_c.glb",
+   "bytes": 1629988,
+   "sha256": "d88248dd09246db70840d13228d6c4c6b5694ec2eb9d8624b127a1f8d1e6fccb",
+   "meshes": 1,
+   "images": 4
+  },
+  {
+   "path": "library/tree/tree_plum_a.glb",
+   "bytes": 1322100,
+   "sha256": "7ff1f976470d1cac8ee0e9bc786f828748a2fd60fba05706d4a803bb8eaa4725",
+   "meshes": 1,
+   "images": 4
+  },
+  {
+   "path": "library/tree/tree_plum_b.glb",
+   "bytes": 1287716,
+   "sha256": "faa8fbe6a3b5316b6bc60d8771977c67c74269432ac707832da4478dac86d12a",
+   "meshes": 1,
+   "images": 4
+  },
+  {
+   "path": "library/tree/tree_poplar_a.glb",
+   "bytes": 1500052,
+   "sha256": "c7feb180e3c1ffa12a9c6dd637fdd85ed5fa59f4c709760859dd027b7c3bce9e",
+   "meshes": 1,
+   "images": 4
+  },
+  {
+   "path": "library/tree/tree_poplar_b.glb",
+   "bytes": 1467248,
+   "sha256": "ea2aa1b9708b6da92e2058496303bcc1681069602e4198e8afaf3370afb1573d",
+   "meshes": 1,
+   "images": 4
+  },
+  {
+   "path": "library/tree/tree_redplum_a.glb",
+   "bytes": 1246956,
+   "sha256": "d7852a38f87e1d2b4493143a4deb64f7b2cfd368a825672502944aa28a2e561f",
+   "meshes": 1,
+   "images": 4
+  },
+  {
+   "path": "library/tree/tree_spruce_a.glb",
+   "bytes": 1977300,
+   "sha256": "3ce9a0084267513ee09f9e7fb0ed907f0755ddaa86a5fbc1e912d616352ff723",
+   "meshes": 1,
+   "images": 4
+  },
+  {
+   "path": "library/tree/tree_spruce_b.glb",
+   "bytes": 1877428,
+   "sha256": "c989afb9e3b687e3edf9a028b82429347894b6928feefa4fc3ee91d64c526de9",
+   "meshes": 1,
+   "images": 4
+  },
+  {
+   "path": "library/tree/tree_spruce_c.glb",
+   "bytes": 2008752,
+   "sha256": "89467c6bc28f273b2cdc2c4b35bc939a4c2e317889896d92079de155e54be943",
+   "meshes": 1,
+   "images": 4
+  },
+  {
+   "path": "library/tree/tree_thuja_a.glb",
+   "bytes": 2195064,
+   "sha256": "466f98f14c7c7d8d5ab4e2dc1065deb623388f1f649842d1e81970d504582abe",
+   "meshes": 1,
+   "images": 6
+  },
+  {
+   "path": "library/tree/tree_thuja_b.glb",
+   "bytes": 2151868,
+   "sha256": "dd19dcf51e20cda92ea5fd94bc450357887947cf2032c357b8adfd3f3a7f3f10",
+   "meshes": 1,
+   "images": 6
+  },
+  {
+   "path": "library/tree/tree_walnut_a.glb",
+   "bytes": 1291372,
+   "sha256": "eac1872fd9c805e935ac30de38fd40b961ea0d8af45f7d82cabf9da27b095832",
+   "meshes": 1,
+   "images": 4
+  },
+  {
+   "path": "library/tree/tree_walnut_b.glb",
+   "bytes": 1142100,
+   "sha256": "89abd4213e80d4b55095575cc9d1204ae07fbba2af5ab9028991c542f5b8761c",
+   "meshes": 1,
+   "images": 4
+  },
+  {
+   "path": "library/tree/tree_willow_a.glb",
+   "bytes": 1721124,
+   "sha256": "dac49ca1f2702cbba4f806348d347a56c9efaed79ad43a94d24fc2072be5f8cc",
+   "meshes": 1,
+   "images": 4
+  },
+  {
+   "path": "library/tree/tree_willow_b.glb",
+   "bytes": 1577320,
+   "sha256": "f4d2736cdbec66e86c5496d62dbf8828595b671516781d712b6a60d84fc965e6",
+   "meshes": 1,
+   "images": 4
+  },
+  {
+   "path": "library/yard/yard_barrel.glb",
+   "bytes": 48032,
+   "sha256": "1d74123ae88dd4ca26d2a05612c46f6949d90e10ce6de184916a84aff4b9a643",
+   "meshes": 2,
+   "images": 0
+  },
+  {
+   "path": "library/yard/yard_bed_soil.glb",
+   "bytes": 269980,
+   "sha256": "f22077262153028e584fe312c1c1178249c9245999c7e9cc8325ee244c118a9b",
+   "meshes": 2,
+   "images": 3
+  },
+  {
+   "path": "library/yard/yard_bench.glb",
+   "bytes": 209800,
+   "sha256": "a8cc1a2ed26c5a2d27a6da36540c5da2da4c01e221e880bd489e82cbaf3aa313",
+   "meshes": 2,
+   "images": 6
+  },
+  {
+   "path": "library/yard/yard_bin.glb",
+   "bytes": 39576,
+   "sha256": "130a823ffe4f1f24ee0fb1e9b04d451bf7ea9494e3b6a18f38087ca1aae6ccd0",
+   "meshes": 2,
+   "images": 0
+  },
+  {
+   "path": "library/yard/yard_clothesline.glb",
+   "bytes": 458940,
+   "sha256": "9d7e6644111885b5176454f185044789833774bfc14324329ff094488913ea88",
+   "meshes": 2,
+   "images": 6
+  },
+  {
+   "path": "library/yard/yard_compost.glb",
+   "bytes": 611880,
+   "sha256": "8cb7a1b94c29f226902f84d3ccfe8a806b71be3ad6398c5663855a6a9f95c754",
+   "meshes": 2,
+   "images": 9
+  },
+  {
+   "path": "library/yard/yard_coop.glb",
+   "bytes": 524140,
+   "sha256": "40a3e355d06200192b40815d729bb35ddeb5f97f2253e5f14ecd851f74482352",
+   "meshes": 2,
+   "images": 12
+  },
+  {
+   "path": "library/yard/yard_crop_beans.glb",
+   "bytes": 367368,
+   "sha256": "31d5d7124550c189519262cd808046828ade5e8ec68952abb2442b40b816b43f",
+   "meshes": 2,
+   "images": 3
+  },
+  {
+   "path": "library/yard/yard_crop_cabbage.glb",
+   "bytes": 143772,
+   "sha256": "aa568b6582c02582187fede5157a5cb616e0db8a1b8602b4ce8456455c33594f",
+   "meshes": 2,
+   "images": 0
+  },
+  {
+   "path": "library/yard/yard_crop_corn.glb",
+   "bytes": 212156,
+   "sha256": "67a60942e304a420f938a598362bc0f07ddf82e004f6f4a5f219bd96988292c5",
+   "meshes": 2,
+   "images": 0
+  },
+  {
+   "path": "library/yard/yard_crop_leek.glb",
+   "bytes": 293952,
+   "sha256": "3cdc6b14808ae9259b8d4aa6db540466cbc052630741c18ef43ff24640c86d77",
+   "meshes": 2,
+   "images": 0
+  },
+  {
+   "path": "library/yard/yard_crop_onion.glb",
+   "bytes": 118828,
+   "sha256": "429dbfe68bfea279aebad3201f0717500b9930d538ebbb6c53cb6f4727ea2279",
+   "meshes": 2,
+   "images": 0
+  },
+  {
+   "path": "library/yard/yard_crop_potato.glb",
+   "bytes": 130476,
+   "sha256": "5a1c055ea21210495d5ee3e252656a4bed7a473a02c7a679c5303b70db7a29d9",
+   "meshes": 2,
+   "images": 0
+  },
+  {
+   "path": "library/yard/yard_crop_sprout.glb",
+   "bytes": 105328,
+   "sha256": "03a8dd7387837bad7ad0b280e662afea1354d4b9824af9a8f0d9551f55697b27",
+   "meshes": 2,
+   "images": 0
+  },
+  {
+   "path": "library/yard/yard_crop_tomato.glb",
+   "bytes": 463368,
+   "sha256": "3a957dbea3bc1b6efdf73f0c8d1955b00fa3a35d04bfb0aa45f69739d3ffb78d",
+   "meshes": 2,
+   "images": 3
+  },
+  {
+   "path": "library/yard/yard_doghouse.glb",
+   "bytes": 350348,
+   "sha256": "54c2aba03272bce5e2c11e85c7da55754afefd8d628ea9dd040d874e75a4d540",
+   "meshes": 2,
+   "images": 9
+  },
+  {
+   "path": "library/yard/yard_firewood.glb",
+   "bytes": 786716,
+   "sha256": "49f2f3440fcb6c7217b33517551c29b152553af764040a6961352a50f4940899",
+   "meshes": 2,
+   "images": 9
+  },
+  {
+   "path": "library/yard/yard_greenhouse.glb",
+   "bytes": 662448,
+   "sha256": "5cf9b918d18d107ec103f532e8fe0963eb95c126bc022e00bcdcbdc429ea28ea",
+   "meshes": 2,
+   "images": 9
+  },
+  {
+   "path": "library/yard/yard_grill.glb",
+   "bytes": 2405872,
+   "sha256": "0d10011a1d6dc1638db73ed848baae769a7db5d7c869a870ee7a62ccc14e288d",
+   "meshes": 2,
+   "images": 12
+  },
+  {
+   "path": "library/yard/yard_pergola.glb",
+   "bytes": 128084,
+   "sha256": "bf5ec842ccad2793de513fd41f5674286f4de514c3804fa478379ff23ebff1ce",
+   "meshes": 2,
+   "images": 3
+  },
+  {
+   "path": "library/yard/yard_pot.glb",
+   "bytes": 1696440,
+   "sha256": "973d2028b8cc11b162bb82f8c75e7611cf9c24a4ea514fe9aee8b3587d356157",
+   "meshes": 2,
+   "images": 9
+  },
+  {
+   "path": "library/yard/yard_shed.glb",
+   "bytes": 2365496,
+   "sha256": "cb07d0752e76200356fe5af1589973569386fdb152bccc68ddc656fdf5dbe3ab",
+   "meshes": 2,
+   "images": 12
+  },
+  {
+   "path": "library/yard/yard_swing.glb",
+   "bytes": 361896,
+   "sha256": "de1f203b1810b656f47b8dfd03fcb45d3b90325dec19c229234c8802ec019e58",
+   "meshes": 2,
+   "images": 6
+  },
+  {
+   "path": "library/yard/yard_table_set.glb",
+   "bytes": 119584,
+   "sha256": "d84f1c7045345c33b4f2b7becdc5243126d00c7367e53b226df46ff1937493d3",
+   "meshes": 2,
+   "images": 0
+  },
+  {
+   "path": "library/yard/yard_trampoline.glb",
+   "bytes": 735308,
+   "sha256": "182c7cfc17c898b6f26eddd2546e05175b4f3b372f7eb80d0e6294125a999448",
+   "meshes": 2,
+   "images": 6
+  },
+  {
+   "path": "library/yard/yard_vine.glb",
+   "bytes": 434564,
+   "sha256": "a527bb04100273d09995b634a729e920521b910705f74aac3ec8667f7af3f628",
+   "meshes": 2,
+   "images": 3
+  },
+  {
+   "path": "library/yard/yard_vine_leaf.glb",
+   "bytes": 369216,
+   "sha256": "5242b1fe67fbc2eeee38e6ff4ee687ca871737c2597338a1e256ed7b04c82e65",
+   "meshes": 2,
+   "images": 0
+  },
+  {
+   "path": "library/yard/yard_well.glb",
+   "bytes": 2577708,
+   "sha256": "779835337872d88a10137ea068fd8e80aaf84ae52b7ce50c01f7226fcc127e7c",
+   "meshes": 2,
+   "images": 21
+  },
+  {
+   "path": "library/yard/yard_wheelbarrow.glb",
+   "bytes": 352572,
+   "sha256": "96d6590fd87a1330a3f494278d4f53baf4fa1d4ca2445be5bfe02c8031e4bf4b",
+   "meshes": 2,
+   "images": 6
+  }
+ ]
+}
