@@ -212,7 +212,9 @@ async function stage(text){
 let timeline=null,storyShown=false
 let turn=performance.now(),early=null
 const breathe=()=>{
- if(performance.now()-turn>(early?.active?3:early?.shown?7:10)){
+ // While the arrival screen covers construction, allow one 60 Hz frame
+ // per work slice. Keep the short interactive slices when play is visible.
+ if(performance.now()-turn>(early?.active?3:early?.shown?7:straight&&!ready?16:10)){
   const t=performance.now()
   return (early?.turn()??yieldMain()).then(()=>{turn=performance.now();if(debugStats)parkedMs+=turn-t})
  }

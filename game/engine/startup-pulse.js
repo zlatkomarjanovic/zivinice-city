@@ -15,7 +15,9 @@ export function startupPulse(host=globalThis){
    for(const f of batch)f(time)
   }
   const id=host.requestAnimationFrame(draw)
-  const timer=host.setTimeout(()=>draw(host.performance.now()),36)
+  // Advance covered warm-up at most one frame per 60 Hz tick even if
+  // the compositor is throttled. The native callback still wins if earlier.
+  const timer=host.setTimeout(()=>draw(host.performance.now()),17)
  }
  return {next,stop(){active=false}}
 }

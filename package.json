@@ -10,7 +10,7 @@
     "test:models": "node scripts/glb/verify.mjs models && node scripts/glb/test-import.mjs",
     "test:signs": "npm run build && cd .build/game && node engine/test-sign-patches.mjs",
     "playground": "npm --prefix playground start",
-    "test:release": "node scripts/build.mjs --verify"
+    "test:release": "node scripts/build.mjs --verify && node scripts/verify-paint.mjs"
   },
   "dependencies": {
     "cannon-es": "^0.20.0",

@@ -56,4 +56,6 @@ node scripts/glb/catalog.mjs
 npm run test:models
 ```
 
-Za izmjene natpisa u web igri pripremi BC7 pakete alatom [sign-patches.mjs](../game/engine/cook/sign-patches.mjs) i pokreni `npm run test:signs`. Provjera simulira spor odziv za nove grafike u punom i kompaktnom prikazu grada. Izvorne grafike su u [game/art/source](../game/art/source/), a gotove mape u [game/art/signs](../game/art/signs/).
+Za izmjene natpisa u web igri pripremi BC7 pakete alatom [sign-patches.mjs](../game/engine/cook/sign-patches.mjs). Izvorne grafike su u [game/art/source](../game/art/source/), a gotove mape u [game/art/signs](../game/art/signs/).
+
+`npm run test:release` spaja natpise s izvornim paketima prije objave i provjerava svaki nivo detalja. Prva izgradnja preuzima izvorne pakete i sprema ih u `.build/atlas-cache`. Igra preuzima gotove teksture bez dodatnog sloja natpisa. Nakon objave pokreni `node scripts/verify-paint.mjs --live` za poređenje javnih datoteka s lokalnim izdanjem. Samostalni GLB modeli već sadrže svoje slike.

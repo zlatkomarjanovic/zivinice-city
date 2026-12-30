@@ -31,8 +31,10 @@ export function pageOrder(x,z,vx=0,vz=0){
 
 export function zoneSource(city,desk,position,count){
  if(!desk?.bring||!globalThis.ZV_HOST||city.v!==zones.city)return null
- const url=name=>globalThis.ZV_HOST+'/w/'+name
+ const packs=typeof __PAINT__==='undefined'?null:__PAINT__?.packs
+ const url=name=>packs?.[name]?.[0]||globalThis.ZV_HOST+'/w/'+name
  async function read([name,bytes],expected){
+  bytes=packs?.[name]?.[1]??bytes
   const raw=await desk.bring(url(name),{bytes})
   const data=new Uint8Array(await inflate(raw))
   if(data.byteLength!==expected)throw Error('Short texture pack '+name)

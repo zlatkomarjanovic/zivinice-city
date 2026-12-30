@@ -27,10 +27,15 @@ async function main(){
  let bytes=0,city,program=''
  const art=[]
  for(const name of files){
-  if(name.endsWith('.js')&&!live&&!html.includes(pins.host+'/w/'+name)){
+  if(name.startsWith('game-')&&!html.includes(pins.host+'/w/'+name)){
    const match=html.match(/integrity="sha256-([^"]+)" src="\/(game-[a-f0-9]+\.js)"/)
    assert(match,'missing local game script')
    const bytesLocal=fs.readFileSync(site+'/'+match[2])
+   if(live){
+    const response=await fetch(base+'/'+match[2])
+    assert.equal(response.status,200)
+    assert(bytesLocal.equals(Buffer.from(await response.arrayBuffer())))
+   }
    assert.equal(hash(bytesLocal),Buffer.from(match[1],'base64').toString('hex'))
    assert.equal('game-'+hash(bytesLocal).slice(0,16)+'.js',match[2])
    program=bytesLocal.toString()

@@ -55,7 +55,7 @@ export const wanted=(source,query,reduced=false)=>!!source&&(query.get('engine')
 const openingPoint=new WeakMap()
 export async function fetchAhead(desk,source,start=[134,-288],lanes=4){
  openingPoint.set(source,start)
- const url=f=>source.files?.[f]||source.base+f+'?v='+source.v,mat=f=>url('mat/'+f),library=mat('materials.json')
+ const url=f=>townFile(source,f),mat=f=>url('mat/'+f),library=mat('materials.json')
  const index=url('city.json')
  const first=desk.ahead([library,index,globalThis.ZV_EXTRA?.[houseFile]||'/'+houseFile],{priority:'high',lanes:3})
  const libraryReady=desk.peek(library),indexReady=desk.peek(index)
@@ -94,9 +94,13 @@ export async function fetchAhead(desk,source,start=[134,-288],lanes=4){
 }
 
 import {startIndex} from './start-index.js'
+function townFile(source,f){
+ if(f==='mat/atlas.tail.bin'&&typeof __PAINT__!=='undefined'&&__PAINT__)return __PAINT__.tailURL
+ return source.files?.[f]||source.base+f+'?v='+source.v
+}
 export async function openTown({T,renderer,scene,source,desk=null,reduced=false,profile=reduced?'phone':'high',night,wet,lamp,ground=null,onProgress=null}){
  const lean=reduced||profile==='phone'
- const url=f=>source.files?.[f]||source.base+f+'?v='+source.v
+ const url=f=>townFile(source,f)
  let total=0
  // Three attempts, then the caller falls back to the classic town.
  const load=async(f,kind='arrayBuffer')=>{

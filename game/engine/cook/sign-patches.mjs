@@ -1,7 +1,7 @@
 // Rebuild the sparse BC7 overlays after changing artwork.
 // node game/engine/cook/sign-patches.mjs <raw> <city> <texpack> [art directory]
 // texpack is compiled from texpack.rs. No compiler or private bake is needed
-// for ordinary builds, which ship the already compressed patches.
+// for ordinary builds, which merge these blocks into the public zone packs.
 import {readFileSync,writeFileSync,readdirSync,mkdirSync,mkdtempSync,rmSync} from 'node:fs'
 import {tmpdir} from 'node:os'
 import {join,resolve} from 'node:path'

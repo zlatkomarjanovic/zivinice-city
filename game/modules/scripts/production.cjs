@@ -32,25 +32,12 @@ const away=text=>text.replace(/(["'`])\/(a|t)\//g,(m,q,d)=>q+HOST+'/'+d+'/')
 // ../Assets is not in Git: its few imported lists come from public-data.
 const data={name:'public-data',setup(b){b.onResolve({filter:/\/Assets\/.*\.json$/},a=>({path:path.resolve('public-data',path.basename(a.path))}))}}
 const beside=[]
-function signArt(){
- const folder='art/atlas'
- if(!fs.existsSync(folder+'/index.json'))return null
- const {library,files,sources}=JSON.parse(read(folder+'/index.json'))
- for(const [file,expected] of Object.entries(sources)){
-  if(hash(fs.readFileSync('art/signs/'+file))!==expected)throw Error('Rebuild sign patches after editing '+file)
- }
- for(const {file} of Object.values(files)){
-  const data=fs.readFileSync(folder+'/'+file)
-  if(file!=='signs-'+hash(data).slice(0,16)+'.dat')throw Error('Invalid sign overlay '+file)
-  beside.push([file,data])
- }
- return {library,files}
-}
 async function game(world){
+ const paint=await require('./merge-atlas.cjs')(JSON.parse(away(world)).city,HOST,beside)
  const esbuild=require('esbuild')
  const worker=esbuild.buildSync({entryPoints:['engine/tile-worker.js'],bundle:true,minify:true,write:false,format:'iife',target:'es2022',legalComments:'none'}).outputFiles[0].text
  let js=away((await esbuild.build({plugins:[data],entryPoints:['app.js'],define:{
-  __SIGN_PATCHES__:JSON.stringify(signArt()),
+  __PAINT__:JSON.stringify(paint),__SIGN_PATCHES__:'null',
   __PRINT_SHADER__:JSON.stringify(read('print.glsl')),__PRIVATE_HOME__:'false',__TILE_WORKER__:JSON.stringify(worker),__POLE_ART__:JSON.stringify(pins.pole),__CITY_VERSION__:JSON.stringify(require('./package.json').version)
  },bundle:true,minify:true,write:false,legalComments:'inline'})).outputFiles[0].text)
  const extra={}
@@ -125,8 +112,8 @@ async function game(world){
  const homes=extra[Object.keys(extra).find(name=>name.startsWith('houses-'))]
  const hinted=[[file('data'),'high'],[tile('city.json'),'high'],[tile('mat/materials.json'),'high'],
   [file('relief'),'high'],[file('geo'),'auto'],[homes,'high'],[tile('trees.json'),'high'],[tile('replaced.json'),'high'],[city.start&&tile('start.json'),'high'],[file('programs'),'auto'],[file('light'),'low'],[file('sky'),'auto'],[file('player'),'low'],[map.protos?.file&&tile(map.protos.file),'auto'],
-  ...['mid.bin','atlas.tail.bin','tail.bin','table.bin'].map(f=>[city.files?.['mat/'+f],'high'])]
-  .filter(([url])=>url?.startsWith(HOST+'/'))
+  ...['mid.bin','atlas.tail.bin','tail.bin','table.bin'].map(f=>[paint&&f==='atlas.tail.bin'?paint.tailURL:city.files?.['mat/'+f],'high'])]
+  .filter(([url])=>url?.startsWith(HOST+'/')||url?.startsWith('/paint-'))
  const hints='<script>window.arrivalCount=0;window.arrivalFiles='+hinted.length+'</script>'+hinted.map(([url,p])=>'<link rel="preload" as="fetch" crossorigin onload="window.arrivalCount++;window.arrive?.(Math.floor(30*window.arrivalCount/window.arrivalFiles))" fetchpriority="'+p+'" href="'+url+'">').join('')
  const views=["islamski-centar","gimnazija","bulevar-noc","kapelica","kugla-grad","monte","druga-osnovna","omega","crkva","bulevar-dan","opstina","prva-osnovna","panorama"].map(id=>{
   const data=fs.readFileSync('web-tour/arrival/'+id+'.webp'),file=id+'-'+hash(data).slice(0,16)+'.webp'
