@@ -1,0 +1,12 @@
+# Western centre, Unreal detail pass
+
+West.inl adds local metre-space geometry to V04Garden through the caller's Box, Ground and Sign helpers. Include the block once during environment setup. The underlying city mesh supplies the existing roofs, storefront textures, mapped roads, trees and historic Konjuh portal.
+
+The 21 frontage segments follow footprint edges from the local [OpenStreetMap](https://www.openstreetmap.org/copyright) recipe. Eleven face the western leg of [Oslobođenja](https://www.openstreetmap.org/way/30755485), ten face [Maršala Tita](https://www.openstreetmap.org/way/30355506). The model groups 73 display bays across these edges. The bay count, colour sequences, windows, balcony positions and commercial uses are illustrative. They do not establish the actual tenant count. There are no guessed business names.
+
+- Local Reference/Zlatko/Drone.mp4 at 02:34 and 03:11 informed the palette of weathered plaster, partially enclosed balconies, short apartment runs and low red-roofed properties. Aerial views cannot resolve the shop inventory.
+- The [city administration photograph](https://enovosti.ba/poziv-za-mlade-poduzetnike-u-zivinicama/) informed the yellow and charcoal kerbs. [RTV Živinice](https://rtvzivinice.tv/zivinice-danas-18-06-2021/) shows mature shade trees and paving. These are visual references for regional detailing. The 27 prop positions use road clearance and footprint data, with a check against existing tree points.
+- [Local reporting](https://zivinice.ba/crna-hronika/stambena-problematika-zgrada-u-centru-grada-postala-opasna-po-zivot-23648.html) documents mixed commercial and residential uses near the police premises. The [old police node](https://www.openstreetmap.org/node/1334645144) and [address listing](https://hr.cybo.com/BA-biz/policijska-stanica-%C5%BEivinice) locate the old station. The lettering is a wayfinding approximation.
+- The [historical Konjuh entrance](https://istinomjer.ba/nema-vlade-za-radnike-konjuh/) guided the orange perimeter railings and green identification plate. The current gate condition is uncertain. The original overhead lettering remains in the Blender mesh.
+
+The packaged Unreal game was inspected looking west from the straight before the gate, and at the gate. The centreline segment test checks building outlines at 25 cm intervals. Small props and awning clearances still need a walk in both directions. The route has illustrative shop bays and simplified vegetation.

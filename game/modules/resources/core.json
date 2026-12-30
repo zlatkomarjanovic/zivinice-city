@@ -1,0 +1,6 @@
+{
+ "render": ["lens.js", "atmosphere.js", "night.js", "fixture-lights.js", "actor-shadow.js", "render-scale.js", "render-audit.js", "near-view.js", "cascade.js", "radiance.js", "optical-resolve.js", "temporal.js"],
+ "raytrace": ["daylight.js"],
+ "materials": ["pbr.js", "surfaces.js", "paving.js"],
+ "shaders": ["sky-render.rs", "radiance.glsl", "diffusion.glsl", "scatter.glsl", "resolve.glsl", "fog.glsl", "ao.glsl", "build-render.cjs", "print.glsl", "fxaa.glsl"]
+}

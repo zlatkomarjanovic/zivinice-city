@@ -1,0 +1,5684 @@
+{
+ "version": 1,
+ "language": "bs",
+ "note": "Lines written for this game. Speakers are invented roles. A clip is played as soon as its file exists beside this list and the build has run. Weather empty means any. Hours are local, [from,to), 24 is midnight and a smaller second number passes midnight. `to` names the line this one answers.",
+ "weatherIds": [
+  "sunny",
+  "rain",
+  "fog",
+  "winter"
+ ],
+ "speakers": [
+  {
+   "id": "s01",
+   "role": "Konobar",
+   "sex": "m",
+   "age": 28,
+   "temper": "vedar i brz",
+   "voice": "svijetao bariton, govori u pokretu, osmijeh se čuje"
+  },
+  {
+   "id": "s02",
+   "role": "Rudar u penziji",
+   "sex": "m",
+   "age": 62,
+   "temper": "spor i šaljiv",
+   "voice": "dubok, malo hrapav, dugi samoglasnici"
+  },
+  {
+   "id": "s03",
+   "role": "Penzioner sa klupe",
+   "sex": "m",
+   "age": 71,
+   "temper": "smiren",
+   "voice": "promukao, tih, pravi pauze"
+  },
+  {
+   "id": "s04",
+   "role": "Prodavačica na pijaci",
+   "sex": "f",
+   "age": 55,
+   "temper": "glasna i srdačna",
+   "voice": "jak prsni glas, naučen da nadglasa pijacu"
+  },
+  {
+   "id": "s05",
+   "role": "Prodavač na pijaci",
+   "sex": "m",
+   "age": 48,
+   "temper": "živ",
+   "voice": "prodoran tenor, ritmičan"
+  },
+  {
+   "id": "s06",
+   "role": "Domaćica u kupovini",
+   "sex": "f",
+   "age": 44,
+   "temper": "praktična",
+   "voice": "srednji glas, odsječno i ljubazno"
+  },
+  {
+   "id": "s07",
+   "role": "Kasirka",
+   "sex": "f",
+   "age": 31,
+   "temper": "ljubazna i brza",
+   "voice": "svijetao glas, uvježbane rečenice bez izvještačenosti"
+  },
+  {
+   "id": "s08",
+   "role": "Otac",
+   "sex": "m",
+   "age": 37,
+   "temper": "strpljiv",
+   "voice": "topao bariton, blago umoran"
+  },
+  {
+   "id": "s09",
+   "role": "Majka",
+   "sex": "f",
+   "age": 34,
+   "temper": "brižna",
+   "voice": "mek alt, brzo pređe u upozorenje"
+  },
+  {
+   "id": "s10",
+   "role": "Momak sa susreta auta",
+   "sex": "m",
+   "age": 22,
+   "temper": "oduševljen",
+   "voice": "mlad tenor, glasan, guta krajeve riječi"
+  },
+  {
+   "id": "s11",
+   "role": "Automehaničar",
+   "sex": "m",
+   "age": 41,
+   "temper": "znalac",
+   "voice": "suh bariton, govori sigurno i kratko"
+  },
+  {
+   "id": "s12",
+   "role": "Djevojka iz društva",
+   "sex": "f",
+   "age": 23,
+   "temper": "duhovita",
+   "voice": "svijetao alt, smijeh na kraju rečenice"
+  },
+  {
+   "id": "s13",
+   "role": "Dječak",
+   "sex": "m",
+   "age": 10,
+   "temper": "nestrpljiv",
+   "voice": "dječiji glas, trčeći, bez daha"
+  },
+  {
+   "id": "s14",
+   "role": "Djevojčica",
+   "sex": "f",
+   "age": 9,
+   "temper": "vesela",
+   "voice": "dječiji glas, jasan i visok"
+  },
+  {
+   "id": "s15",
+   "role": "Srednjoškolac",
+   "sex": "m",
+   "age": 17,
+   "temper": "opušten",
+   "voice": "tek mutirao, lijeno razvlači"
+  },
+  {
+   "id": "s16",
+   "role": "Srednjoškolka",
+   "sex": "f",
+   "age": 16,
+   "temper": "brza",
+   "voice": "svijetao glas, puno melodije"
+  },
+  {
+   "id": "s17",
+   "role": "Nastavnica",
+   "sex": "f",
+   "age": 46,
+   "temper": "odmjerena",
+   "voice": "jasan izgovor, mirno i odlučno"
+  },
+  {
+   "id": "s18",
+   "role": "Vozač autobusa",
+   "sex": "m",
+   "age": 52,
+   "temper": "kratak i korektan",
+   "voice": "nizak glas, malo kroz nos"
+  },
+  {
+   "id": "s19",
+   "role": "Studentica",
+   "sex": "f",
+   "age": 20,
+   "temper": "uljudna",
+   "voice": "mek glas, malo stidljivo"
+  },
+  {
+   "id": "s20",
+   "role": "Stariji čovjek iz džemata",
+   "sex": "m",
+   "age": 67,
+   "temper": "blag",
+   "voice": "tih topao bas, sporo"
+  },
+  {
+   "id": "s21",
+   "role": "Mlađi čovjek poslije namaza",
+   "sex": "m",
+   "age": 30,
+   "temper": "miran",
+   "voice": "tih bariton"
+  },
+  {
+   "id": "s22",
+   "role": "Nana",
+   "sex": "f",
+   "age": 73,
+   "temper": "topla",
+   "voice": "tanak, malo drhtav, vrlo topao glas"
+  },
+  {
+   "id": "s23",
+   "role": "Taksista",
+   "sex": "m",
+   "age": 45,
+   "temper": "nestrpljiv ali pristojan",
+   "voice": "hrapav bariton, govori kroz prozor"
+  },
+  {
+   "id": "s24",
+   "role": "Radnik poslije smjene",
+   "sex": "m",
+   "age": 50,
+   "temper": "umoran i šaljiv",
+   "voice": "nizak, malo promukao"
+  }
+ ],
+ "lines": [
+  {
+   "id": "kafa-01",
+   "text": "Dobar dan, šta ćemo popiti?",
+   "speaker": "s01",
+   "tags": [
+    "cafe"
+   ],
+   "hour": [
+    10,
+    18
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/kafa-01-s01.mp3",
+   "seconds": 1.7,
+   "characters": 27
+  },
+  {
+   "id": "kafa-02",
+   "text": "Jednu bosansku i kiselu, ako može.",
+   "speaker": "s02",
+   "tags": [
+    "cafe"
+   ],
+   "hour": [
+    7,
+    23
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/kafa-02-s02.mp3",
+   "seconds": 3.25,
+   "characters": 34,
+   "to": "kafa-01"
+  },
+  {
+   "id": "kafa-03",
+   "text": "Odmah stiže, samo da spremim ovaj sto.",
+   "speaker": "s01",
+   "tags": [
+    "cafe"
+   ],
+   "hour": [
+    7,
+    23
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/kafa-03-s01.mp3",
+   "seconds": 2.35,
+   "characters": 38
+  },
+  {
+   "id": "kafa-04",
+   "text": "Sjedi, kafa se ne pije s nogu.",
+   "speaker": "s02",
+   "tags": [
+    "cafe"
+   ],
+   "hour": [
+    7,
+    23
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/kafa-04-s02.mp3",
+   "seconds": 2.27,
+   "characters": 30
+  },
+  {
+   "id": "kafa-05",
+   "text": "Meni produženu sa hladnim mlijekom.",
+   "speaker": "s12",
+   "tags": [
+    "cafe"
+   ],
+   "hour": [
+    7,
+    23
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/kafa-05-s12.mp3",
+   "seconds": 2.61,
+   "characters": 35
+  },
+  {
+   "id": "kafa-06",
+   "text": "Ja samo čaj. Srce mi više ne da kafu.",
+   "speaker": "s03",
+   "tags": [
+    "cafe"
+   ],
+   "hour": [
+    7,
+    23
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/kafa-06-s03.mp3",
+   "seconds": 4.3,
+   "characters": 37
+  },
+  {
+   "id": "kafa-07",
+   "text": "Danas ja plaćam, i nemoj mi se raspravljati.",
+   "speaker": "s24",
+   "tags": [
+    "cafe"
+   ],
+   "hour": [
+    7,
+    23
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/kafa-07-s24.mp3",
+   "seconds": 3.46,
+   "characters": 44
+  },
+  {
+   "id": "kafa-08",
+   "text": "Platio si i prošli put, sad je moj red.",
+   "speaker": "s02",
+   "tags": [
+    "cafe"
+   ],
+   "hour": [
+    7,
+    23
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/kafa-08-s02.mp3",
+   "seconds": 2.55,
+   "characters": 39,
+   "to": "kafa-07"
+  },
+  {
+   "id": "kafa-09",
+   "text": "Izvinite, je li slobodna ova stolica?",
+   "speaker": "s19",
+   "tags": [
+    "cafe"
+   ],
+   "hour": [
+    7,
+    23
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/kafa-09-s19.mp3",
+   "seconds": 2.64,
+   "characters": 37
+  },
+  {
+   "id": "kafa-10",
+   "text": "Slobodno je, samo je uzmi.",
+   "speaker": "s01",
+   "tags": [
+    "cafe"
+   ],
+   "hour": [
+    7,
+    23
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/kafa-10-s01.mp3",
+   "seconds": 1.64,
+   "characters": 26,
+   "to": "kafa-09"
+  },
+  {
+   "id": "kafa-11",
+   "text": "Ne znam za tebe, ali ja bih jednu tufahiju.",
+   "speaker": "s12",
+   "tags": [
+    "cafe"
+   ],
+   "hour": [
+    7,
+    23
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/kafa-11-s12.mp3",
+   "seconds": 3.69,
+   "characters": 43
+  },
+  {
+   "id": "pijaca-01",
+   "text": "Izvolite, domaće jabuke, jutros ubrane!",
+   "speaker": "s04",
+   "tags": [
+    "market"
+   ],
+   "hour": [
+    7,
+    15
+   ],
+   "weather": [
+    "sunny",
+    "fog"
+   ],
+   "loudness": "loud",
+   "file": "voices/pijaca-01-s04.mp3",
+   "seconds": 3.32,
+   "characters": 39
+  },
+  {
+   "id": "pijaca-02",
+   "text": "Paprika, paradajz, svježe, navali!",
+   "speaker": "s05",
+   "tags": [
+    "market"
+   ],
+   "hour": [
+    7,
+    15
+   ],
+   "weather": [],
+   "loudness": "loud",
+   "file": "voices/pijaca-02-s05.mp3",
+   "seconds": 3.32,
+   "characters": 34
+  },
+  {
+   "id": "pijaca-03",
+   "text": "Pošto vam je mladi sir?",
+   "speaker": "s06",
+   "tags": [
+    "market"
+   ],
+   "hour": [
+    7,
+    15
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/pijaca-03-s06.mp3",
+   "seconds": 1.46,
+   "characters": 23
+  },
+  {
+   "id": "pijaca-04",
+   "text": "Probaj prvo, pa ćemo o cijeni.",
+   "speaker": "s04",
+   "tags": [
+    "market"
+   ],
+   "hour": [
+    7,
+    15
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/pijaca-04-s04.mp3",
+   "seconds": 2.01,
+   "characters": 30,
+   "to": "pijaca-03"
+  },
+  {
+   "id": "pijaca-05",
+   "text": "Dajte mi dvije kile krompira i malo luka.",
+   "speaker": "s06",
+   "tags": [
+    "market"
+   ],
+   "hour": [
+    7,
+    15
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/pijaca-05-s06.mp3",
+   "seconds": 3.15,
+   "characters": 41
+  },
+  {
+   "id": "pijaca-06",
+   "text": "Evo, stavio sam ti i koju više.",
+   "speaker": "s05",
+   "tags": [
+    "market"
+   ],
+   "hour": [
+    7,
+    15
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/pijaca-06-s05.mp3",
+   "seconds": 2.42,
+   "characters": 31,
+   "to": "pijaca-05"
+  },
+  {
+   "id": "pijaca-07",
+   "text": "Imaš li, dijete, onog domaćeg kajmaka?",
+   "speaker": "s22",
+   "tags": [
+    "market"
+   ],
+   "hour": [
+    7,
+    15
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/pijaca-07-s22.mp3",
+   "seconds": 3.36,
+   "characters": 38
+  },
+  {
+   "id": "pijaca-08",
+   "text": "Za vas uvijek ima, sad ću ja.",
+   "speaker": "s04",
+   "tags": [
+    "market"
+   ],
+   "hour": [
+    7,
+    15
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/pijaca-08-s04.mp3",
+   "seconds": 2.16,
+   "characters": 29,
+   "to": "pijaca-07"
+  },
+  {
+   "id": "pijaca-09",
+   "text": "Zadnja gajba, dajem jeftinije!",
+   "speaker": "s05",
+   "tags": [
+    "market"
+   ],
+   "hour": [
+    12,
+    15
+   ],
+   "weather": [],
+   "loudness": "loud",
+   "file": "voices/pijaca-09-s05.mp3",
+   "seconds": 2.28,
+   "characters": 30
+  },
+  {
+   "id": "pijaca-10",
+   "text": "Jesu li jaja od domaćih koka?",
+   "speaker": "s08",
+   "tags": [
+    "market"
+   ],
+   "hour": [
+    7,
+    15
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/pijaca-10-s08.mp3",
+   "seconds": 2.74,
+   "characters": 29
+  },
+  {
+   "id": "bingo-01",
+   "text": "Dobar dan. Imate li karticu?",
+   "speaker": "s07",
+   "tags": [
+    "bingo",
+    "shop"
+   ],
+   "hour": [
+    8,
+    22
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/bingo-01-s07.mp3",
+   "seconds": 1.95,
+   "characters": 28
+  },
+  {
+   "id": "bingo-02",
+   "text": "Imam negdje, samo da nađem.",
+   "speaker": "s06",
+   "tags": [
+    "bingo",
+    "shop"
+   ],
+   "hour": [
+    8,
+    22
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/bingo-02-s06.mp3",
+   "seconds": 2.44,
+   "characters": 27,
+   "to": "bingo-01"
+  },
+  {
+   "id": "bingo-03",
+   "text": "Treba li vam kesa?",
+   "speaker": "s07",
+   "tags": [
+    "bingo",
+    "shop"
+   ],
+   "hour": [
+    8,
+    22
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/bingo-03-s07.mp3",
+   "seconds": 1.16,
+   "characters": 18
+  },
+  {
+   "id": "bingo-04",
+   "text": "Kolica ne ostavljaj nasred puta, molim te.",
+   "speaker": "s09",
+   "tags": [
+    "bingo",
+    "shop"
+   ],
+   "hour": [
+    8,
+    22
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/bingo-04-s09.mp3",
+   "seconds": 3.03,
+   "characters": 42
+  },
+  {
+   "id": "bingo-05",
+   "text": "Mama, možemo li uzeti sladoled?",
+   "speaker": "s14",
+   "tags": [
+    "bingo",
+    "shop"
+   ],
+   "hour": [
+    8,
+    22
+   ],
+   "weather": [
+    "sunny"
+   ],
+   "loudness": "normal",
+   "file": "voices/bingo-05-s14.mp3",
+   "seconds": 2.44,
+   "characters": 31
+  },
+  {
+   "id": "bingo-06",
+   "text": "Može jedan, ali tek poslije ručka.",
+   "speaker": "s09",
+   "tags": [
+    "bingo",
+    "shop"
+   ],
+   "hour": [
+    8,
+    22
+   ],
+   "weather": [
+    "sunny"
+   ],
+   "loudness": "normal",
+   "file": "voices/bingo-06-s09.mp3",
+   "seconds": 2.83,
+   "characters": 34,
+   "to": "bingo-05"
+  },
+  {
+   "id": "bingo-07",
+   "text": "Jesmo li uzeli hljeb? Uvijek ga zaboravimo.",
+   "speaker": "s08",
+   "tags": [
+    "bingo",
+    "shop"
+   ],
+   "hour": [
+    8,
+    22
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/bingo-07-s08.mp3",
+   "seconds": 2.76,
+   "characters": 43
+  },
+  {
+   "id": "bingo-08",
+   "text": "Došao po mlijeko, izašao s punim kolicima.",
+   "speaker": "s24",
+   "tags": [
+    "bingo",
+    "shop"
+   ],
+   "hour": [
+    8,
+    22
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/bingo-08-s24.mp3",
+   "seconds": 3.21,
+   "characters": 42
+  },
+  {
+   "id": "bingo-09",
+   "text": "Hvala, prijatno, dođite nam opet.",
+   "speaker": "s07",
+   "tags": [
+    "bingo",
+    "shop"
+   ],
+   "hour": [
+    8,
+    22
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/bingo-09-s07.mp3",
+   "seconds": 2.48,
+   "characters": 33
+  },
+  {
+   "id": "susret-01",
+   "text": "Čuj ovo kad upali! Čuj ga samo!",
+   "speaker": "s10",
+   "tags": [
+    "carmeet"
+   ],
+   "hour": [
+    20,
+    1
+   ],
+   "weather": [],
+   "loudness": "loud",
+   "file": "voices/susret-01-s10.mp3",
+   "seconds": 2.66,
+   "characters": 31
+  },
+  {
+   "id": "susret-02",
+   "text": "Dvojka, a lak ko iz fabrike. Svaka čast.",
+   "speaker": "s11",
+   "tags": [
+    "carmeet"
+   ],
+   "hour": [
+    20,
+    1
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/susret-02-s11.mp3",
+   "seconds": 4.07,
+   "characters": 40
+  },
+  {
+   "id": "susret-03",
+   "text": "Ej, odmakni se malo, sad će on!",
+   "speaker": "s10",
+   "tags": [
+    "carmeet"
+   ],
+   "hour": [
+    20,
+    1
+   ],
+   "weather": [],
+   "loudness": "loud",
+   "file": "voices/susret-03-s10.mp3",
+   "seconds": 2.25,
+   "characters": 31
+  },
+  {
+   "id": "susret-04",
+   "text": "Opet guma? Pa neki dan si kupio nove!",
+   "speaker": "s12",
+   "tags": [
+    "carmeet"
+   ],
+   "hour": [
+    20,
+    1
+   ],
+   "weather": [],
+   "loudness": "loud",
+   "file": "voices/susret-04-s12.mp3",
+   "seconds": 3.25,
+   "characters": 37
+  },
+  {
+   "id": "susret-05",
+   "text": "To, majstore! Još jednom!",
+   "speaker": "s10",
+   "tags": [
+    "carmeet"
+   ],
+   "hour": [
+    20,
+    1
+   ],
+   "weather": [],
+   "loudness": "loud",
+   "file": "voices/susret-05-s10.mp3",
+   "seconds": 2.02,
+   "characters": 25
+  },
+  {
+   "id": "susret-06",
+   "text": "Spustio ga je taman koliko treba.",
+   "speaker": "s11",
+   "tags": [
+    "carmeet"
+   ],
+   "hour": [
+    20,
+    1
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/susret-06-s11.mp3",
+   "seconds": 2.33,
+   "characters": 33
+  },
+  {
+   "id": "susret-07",
+   "text": "Kad položim, i ja ću ovakvog.",
+   "speaker": "s15",
+   "tags": [
+    "carmeet"
+   ],
+   "hour": [
+    20,
+    1
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/susret-07-s15.mp3",
+   "seconds": 2.7,
+   "characters": 29
+  },
+  {
+   "id": "susret-08",
+   "text": "Prvo kočnice, pa onda snaga. Zapamti.",
+   "speaker": "s11",
+   "tags": [
+    "carmeet"
+   ],
+   "hour": [
+    20,
+    1
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/susret-08-s11.mp3",
+   "seconds": 3.05,
+   "characters": 37,
+   "to": "susret-07"
+  },
+  {
+   "id": "susret-09",
+   "text": "Snimaj, snimaj, šta gledaš u mene!",
+   "speaker": "s12",
+   "tags": [
+    "carmeet"
+   ],
+   "hour": [
+    20,
+    1
+   ],
+   "weather": [],
+   "loudness": "loud",
+   "file": "voices/susret-09-s12.mp3",
+   "seconds": 2.3,
+   "characters": 34
+  },
+  {
+   "id": "skola-01",
+   "text": "Dodaj, dodaj, sam sam!",
+   "speaker": "s13",
+   "tags": [
+    "school"
+   ],
+   "hour": [
+    8,
+    17
+   ],
+   "weather": [],
+   "loudness": "loud",
+   "file": "voices/skola-01-s13.mp3",
+   "seconds": 2.19,
+   "characters": 22
+  },
+  {
+   "id": "skola-02",
+   "text": "Ko zadnji do vrata, taj juri!",
+   "speaker": "s14",
+   "tags": [
+    "school"
+   ],
+   "hour": [
+    7,
+    18
+   ],
+   "weather": [],
+   "loudness": "loud",
+   "file": "voices/skola-02-s14.mp3",
+   "seconds": 2.36,
+   "characters": 29
+  },
+  {
+   "id": "skola-03",
+   "text": "Polako, bez trčanja po stepenicama.",
+   "speaker": "s17",
+   "tags": [
+    "school"
+   ],
+   "hour": [
+    7,
+    18
+   ],
+   "weather": [],
+   "loudness": "loud",
+   "file": "voices/skola-03-s17.mp3",
+   "seconds": 2.67,
+   "characters": 35
+  },
+  {
+   "id": "skola-04",
+   "text": "Jesi li uradila matematiku? Daj da vidim.",
+   "speaker": "s16",
+   "tags": [
+    "school"
+   ],
+   "hour": [
+    7,
+    18
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/skola-04-s16.mp3",
+   "seconds": 2.36,
+   "characters": 41
+  },
+  {
+   "id": "skola-05",
+   "text": "Imamo test treći čas, a ja ništa.",
+   "speaker": "s15",
+   "tags": [
+    "school"
+   ],
+   "hour": [
+    7,
+    12
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/skola-05-s15.mp3",
+   "seconds": 3.48,
+   "characters": 33
+  },
+  {
+   "id": "skola-06",
+   "text": "Pa dobro, preletit ćeš na velikom odmoru.",
+   "speaker": "s16",
+   "tags": [
+    "school"
+   ],
+   "hour": [
+    7,
+    12
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/skola-06-s16.mp3",
+   "seconds": 2.72,
+   "characters": 41,
+   "to": "skola-05"
+  },
+  {
+   "id": "skola-07",
+   "text": "Nije bio gol! Pogodio si stativu!",
+   "speaker": "s13",
+   "tags": [
+    "school"
+   ],
+   "hour": [
+    7,
+    18
+   ],
+   "weather": [],
+   "loudness": "loud",
+   "file": "voices/skola-07-s13.mp3",
+   "seconds": 2.96,
+   "characters": 33
+  },
+  {
+   "id": "skola-08",
+   "text": "Zvonilo je, ulazimo svi u učionicu.",
+   "speaker": "s17",
+   "tags": [
+    "school"
+   ],
+   "hour": [
+    7,
+    18
+   ],
+   "weather": [],
+   "loudness": "loud",
+   "file": "voices/skola-08-s17.mp3",
+   "seconds": 2.75,
+   "characters": 35
+  },
+  {
+   "id": "skola-09",
+   "text": "Hoćeš pola moje kifle sa sirom?",
+   "speaker": "s14",
+   "tags": [
+    "school"
+   ],
+   "hour": [
+    7,
+    18
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/skola-09-s14.mp3",
+   "seconds": 2,
+   "characters": 31
+  },
+  {
+   "id": "bus-01",
+   "text": "Izvinite, ide li ovaj za Tuzlu?",
+   "speaker": "s19",
+   "tags": [
+    "bus"
+   ],
+   "hour": [
+    5,
+    22
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/bus-01-s19.mp3",
+   "seconds": 2.17,
+   "characters": 31
+  },
+  {
+   "id": "bus-02",
+   "text": "Ide, polazak za pet minuta.",
+   "speaker": "s18",
+   "tags": [
+    "bus"
+   ],
+   "hour": [
+    5,
+    22
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/bus-02-s18.mp3",
+   "seconds": 2.23,
+   "characters": 27,
+   "to": "bus-01"
+  },
+  {
+   "id": "bus-03",
+   "text": "Kartu pripremite, molim vas.",
+   "speaker": "s18",
+   "tags": [
+    "bus"
+   ],
+   "hour": [
+    5,
+    22
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/bus-03-s18.mp3",
+   "seconds": 1.68,
+   "characters": 28
+  },
+  {
+   "id": "bus-04",
+   "text": "Pomozi mi, sine, s ovom torbom.",
+   "speaker": "s22",
+   "tags": [
+    "bus"
+   ],
+   "hour": [
+    5,
+    22
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/bus-04-s22.mp3",
+   "seconds": 2.22,
+   "characters": 31
+  },
+  {
+   "id": "bus-05",
+   "text": "Daj, nano, ja ću. Samo se vi držite.",
+   "speaker": "s15",
+   "tags": [
+    "bus"
+   ],
+   "hour": [
+    5,
+    22
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/bus-05-s15.mp3",
+   "seconds": 2.63,
+   "characters": 36,
+   "to": "bus-04"
+  },
+  {
+   "id": "bus-06",
+   "text": "Opet kasni. Ko i svaki dan.",
+   "speaker": "s24",
+   "tags": [
+    "bus"
+   ],
+   "hour": [
+    5,
+    22
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/bus-06-s24.mp3",
+   "seconds": 2.48,
+   "characters": 27
+  },
+  {
+   "id": "bus-07",
+   "text": "Ako pobjegne ovaj, sljedeći je tek za sat.",
+   "speaker": "s19",
+   "tags": [
+    "bus"
+   ],
+   "hour": [
+    5,
+    22
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/bus-07-s19.mp3",
+   "seconds": 2.85,
+   "characters": 42
+  },
+  {
+   "id": "bus-08",
+   "text": "Zadnja vrata su slobodna, pomjerite se malo.",
+   "speaker": "s18",
+   "tags": [
+    "bus"
+   ],
+   "hour": [
+    5,
+    22
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/bus-08-s18.mp3",
+   "seconds": 2.63,
+   "characters": 44
+  },
+  {
+   "id": "dzemat-01",
+   "text": "Selam alejkum. Kako je zdravlje?",
+   "speaker": "s20",
+   "tags": [
+    "mosque"
+   ],
+   "hour": [
+    5,
+    23
+   ],
+   "weather": [],
+   "loudness": "quiet",
+   "file": "voices/dzemat-01-s20.mp3",
+   "seconds": 2.71,
+   "characters": 32
+  },
+  {
+   "id": "dzemat-02",
+   "text": "Alejkumusselam. Hvala Bogu, dobro je.",
+   "speaker": "s21",
+   "tags": [
+    "mosque"
+   ],
+   "hour": [
+    5,
+    23
+   ],
+   "weather": [],
+   "loudness": "quiet",
+   "file": "voices/dzemat-02-s21.mp3",
+   "seconds": 4.01,
+   "characters": 37,
+   "to": "dzemat-01"
+  },
+  {
+   "id": "dzemat-03",
+   "text": "Bujrum kod nas na kafu, tu smo blizu.",
+   "speaker": "s20",
+   "tags": [
+    "mosque"
+   ],
+   "hour": [
+    5,
+    23
+   ],
+   "weather": [],
+   "loudness": "quiet",
+   "file": "voices/dzemat-03-s20.mp3",
+   "seconds": 2.53,
+   "characters": 37
+  },
+  {
+   "id": "dzemat-04",
+   "text": "Hoću, samo da majku prvo odvezem kući.",
+   "speaker": "s21",
+   "tags": [
+    "mosque"
+   ],
+   "hour": [
+    5,
+    23
+   ],
+   "weather": [],
+   "loudness": "quiet",
+   "file": "voices/dzemat-04-s21.mp3",
+   "seconds": 2.72,
+   "characters": 38,
+   "to": "dzemat-03"
+  },
+  {
+   "id": "dzemat-05",
+   "text": "Polako, stepenice su klizave.",
+   "speaker": "s20",
+   "tags": [
+    "mosque"
+   ],
+   "hour": [
+    5,
+    23
+   ],
+   "weather": [
+    "rain",
+    "winter"
+   ],
+   "loudness": "quiet",
+   "file": "voices/dzemat-05-s20.mp3",
+   "seconds": 2.3,
+   "characters": 29
+  },
+  {
+   "id": "dzemat-06",
+   "text": "Lijepo je kad se ovako sretnemo.",
+   "speaker": "s03",
+   "tags": [
+    "mosque"
+   ],
+   "hour": [
+    5,
+    23
+   ],
+   "weather": [],
+   "loudness": "quiet",
+   "file": "voices/dzemat-06-s03.mp3",
+   "seconds": 2.34,
+   "characters": 32
+  },
+  {
+   "id": "dzemat-07",
+   "text": "Pozdravite kod kuće, vidimo se sutra.",
+   "speaker": "s21",
+   "tags": [
+    "mosque"
+   ],
+   "hour": [
+    5,
+    23
+   ],
+   "weather": [],
+   "loudness": "quiet",
+   "file": "voices/dzemat-07-s21.mp3",
+   "seconds": 2.23,
+   "characters": 37
+  },
+  {
+   "id": "dzemat-08",
+   "text": "Dragi Bog ti dao zdravlja, sine.",
+   "speaker": "s22",
+   "tags": [
+    "mosque"
+   ],
+   "hour": [
+    5,
+    23
+   ],
+   "weather": [],
+   "loudness": "quiet",
+   "file": "voices/dzemat-08-s22.mp3",
+   "seconds": 2.81,
+   "characters": 32
+  },
+  {
+   "id": "trg-01",
+   "text": "Hoćemo još jedan krug do Bulevara?",
+   "speaker": "s12",
+   "tags": [
+    "square"
+   ],
+   "hour": [
+    17,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/trg-01-s12.mp3",
+   "seconds": 2.17,
+   "characters": 34
+  },
+  {
+   "id": "trg-02",
+   "text": "Hoćemo, ali prvo po kokice.",
+   "speaker": "s16",
+   "tags": [
+    "square"
+   ],
+   "hour": [
+    17,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/trg-02-s16.mp3",
+   "seconds": 2.11,
+   "characters": 27,
+   "to": "trg-01"
+  },
+  {
+   "id": "trg-03",
+   "text": "Dođi ovamo, ne idi mi na cestu.",
+   "speaker": "s09",
+   "tags": [
+    "square"
+   ],
+   "hour": [
+    17,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/trg-03-s09.mp3",
+   "seconds": 2.43,
+   "characters": 31
+  },
+  {
+   "id": "trg-04",
+   "text": "Mogu li još jednom oko fontane?",
+   "speaker": "s13",
+   "tags": [
+    "square"
+   ],
+   "hour": [
+    17,
+    24
+   ],
+   "weather": [
+    "sunny"
+   ],
+   "loudness": "normal",
+   "file": "voices/trg-04-s13.mp3",
+   "seconds": 1.92,
+   "characters": 31
+  },
+  {
+   "id": "trg-05",
+   "text": "Još jednom, pa idemo kući.",
+   "speaker": "s08",
+   "tags": [
+    "square"
+   ],
+   "hour": [
+    17,
+    24
+   ],
+   "weather": [
+    "sunny"
+   ],
+   "loudness": "normal",
+   "file": "voices/trg-05-s08.mp3",
+   "seconds": 1.86,
+   "characters": 26,
+   "to": "trg-04"
+  },
+  {
+   "id": "trg-06",
+   "text": "Nekad smo se ovdje svi znali po imenu.",
+   "speaker": "s03",
+   "tags": [
+    "square"
+   ],
+   "hour": [
+    17,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/trg-06-s03.mp3",
+   "seconds": 2.79,
+   "characters": 38
+  },
+  {
+   "id": "trg-07",
+   "text": "Znamo se i sad, samo si ti zaboravio.",
+   "speaker": "s02",
+   "tags": [
+    "square"
+   ],
+   "hour": [
+    17,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/trg-07-s02.mp3",
+   "seconds": 2.67,
+   "characters": 37,
+   "to": "trg-06"
+  },
+  {
+   "id": "trg-08",
+   "text": "Čekam te kod sata. Ne, kod onog drugog.",
+   "speaker": "s15",
+   "tags": [
+    "square"
+   ],
+   "hour": [
+    17,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/trg-08-s15.mp3",
+   "seconds": 2.78,
+   "characters": 39
+  },
+  {
+   "id": "trg-09",
+   "text": "Baš je lijepo kad se upale svjetla.",
+   "speaker": "s19",
+   "tags": [
+    "square"
+   ],
+   "hour": [
+    17,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/trg-09-s19.mp3",
+   "seconds": 2.13,
+   "characters": 35
+  },
+  {
+   "id": "trg-10",
+   "text": "Gdje ćemo sjesti? Svugdje je puno.",
+   "speaker": "s10",
+   "tags": [
+    "square"
+   ],
+   "hour": [
+    17,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/trg-10-s10.mp3",
+   "seconds": 2.22,
+   "characters": 34
+  },
+  {
+   "id": "trg-11",
+   "text": "Društvo, zatvaramo za petnaest minuta.",
+   "speaker": "s01",
+   "tags": [
+    "square",
+    "cafe"
+   ],
+   "hour": [
+    22,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/trg-11-s01.mp3",
+   "seconds": 2.56,
+   "characters": 38
+  },
+  {
+   "id": "kisa-01",
+   "text": "A baš sam danas oprala prozore.",
+   "speaker": "s06",
+   "tags": [
+    "rain"
+   ],
+   "hour": [
+    6,
+    23
+   ],
+   "weather": [
+    "rain"
+   ],
+   "loudness": "normal",
+   "file": "voices/kisa-01-s06.mp3",
+   "seconds": 2.43,
+   "characters": 31
+  },
+  {
+   "id": "kisa-02",
+   "text": "Navuci kapuljaču, pokisnut ćeš.",
+   "speaker": "s09",
+   "tags": [
+    "rain"
+   ],
+   "hour": [
+    6,
+    23
+   ],
+   "weather": [
+    "rain"
+   ],
+   "loudness": "normal",
+   "file": "voices/kisa-02-s09.mp3",
+   "seconds": 2.56,
+   "characters": 31
+  },
+  {
+   "id": "kisa-03",
+   "text": "Samo lije. Bašta će bar biti zadovoljna.",
+   "speaker": "s24",
+   "tags": [
+    "rain"
+   ],
+   "hour": [
+    6,
+    23
+   ],
+   "weather": [
+    "rain"
+   ],
+   "loudness": "normal",
+   "file": "voices/kisa-03-s24.mp3",
+   "seconds": 3.25,
+   "characters": 40
+  },
+  {
+   "id": "kisa-04",
+   "text": "Kišobran mi je, naravno, ostao u autu.",
+   "speaker": "s12",
+   "tags": [
+    "rain"
+   ],
+   "hour": [
+    6,
+    23
+   ],
+   "weather": [
+    "rain"
+   ],
+   "loudness": "normal",
+   "file": "voices/kisa-04-s12.mp3",
+   "seconds": 2.89,
+   "characters": 38
+  },
+  {
+   "id": "kisa-05",
+   "text": "Gledaj koja lokva! Mogu li preskočiti?",
+   "speaker": "s13",
+   "tags": [
+    "rain"
+   ],
+   "hour": [
+    6,
+    23
+   ],
+   "weather": [
+    "rain"
+   ],
+   "loudness": "normal",
+   "file": "voices/kisa-05-s13.mp3",
+   "seconds": 3.07,
+   "characters": 38
+  },
+  {
+   "id": "kisa-06",
+   "text": "Sklonite se ovdje, ima mjesta pod tendom.",
+   "speaker": "s02",
+   "tags": [
+    "rain"
+   ],
+   "hour": [
+    6,
+    23
+   ],
+   "weather": [
+    "rain"
+   ],
+   "loudness": "normal",
+   "file": "voices/kisa-06-s02.mp3",
+   "seconds": 2.49,
+   "characters": 41
+  },
+  {
+   "id": "kisa-07",
+   "text": "Trčimo do pasaža, na tri. Jedan, dva, tri!",
+   "speaker": "s19",
+   "tags": [
+    "rain"
+   ],
+   "hour": [
+    6,
+    23
+   ],
+   "weather": [
+    "rain"
+   ],
+   "loudness": "loud",
+   "file": "voices/kisa-07-s19.mp3",
+   "seconds": 3.64,
+   "characters": 42
+  },
+  {
+   "id": "kisa-08",
+   "text": "Osjetim ja kišu u koljenu dan ranije.",
+   "speaker": "s03",
+   "tags": [
+    "rain"
+   ],
+   "hour": [
+    6,
+    23
+   ],
+   "weather": [
+    "rain"
+   ],
+   "loudness": "normal",
+   "file": "voices/kisa-08-s03.mp3",
+   "seconds": 2.85,
+   "characters": 37
+  },
+  {
+   "id": "snijeg-01",
+   "text": "Pada! Vidi kolike su pahulje!",
+   "speaker": "s14",
+   "tags": [
+    "snow"
+   ],
+   "hour": [
+    6,
+    23
+   ],
+   "weather": [
+    "winter"
+   ],
+   "loudness": "loud",
+   "file": "voices/snijeg-01-s14.mp3",
+   "seconds": 2.53,
+   "characters": 29
+  },
+  {
+   "id": "snijeg-02",
+   "text": "Lopata je u garaži, eto ti posla.",
+   "speaker": "s08",
+   "tags": [
+    "snow"
+   ],
+   "hour": [
+    6,
+    23
+   ],
+   "weather": [
+    "winter"
+   ],
+   "loudness": "normal",
+   "file": "voices/snijeg-02-s08.mp3",
+   "seconds": 2.29,
+   "characters": 33
+  },
+  {
+   "id": "snijeg-03",
+   "text": "Obuj čizme, dijete, klizavo je.",
+   "speaker": "s22",
+   "tags": [
+    "snow"
+   ],
+   "hour": [
+    6,
+    23
+   ],
+   "weather": [
+    "winter"
+   ],
+   "loudness": "normal",
+   "file": "voices/snijeg-03-s22.mp3",
+   "seconds": 2.33,
+   "characters": 31
+  },
+  {
+   "id": "snijeg-04",
+   "text": "Bez zimskih guma danas ni metra.",
+   "speaker": "s11",
+   "tags": [
+    "snow"
+   ],
+   "hour": [
+    6,
+    23
+   ],
+   "weather": [
+    "winter"
+   ],
+   "loudness": "normal",
+   "file": "voices/snijeg-04-s11.mp3",
+   "seconds": 2.55,
+   "characters": 32
+  },
+  {
+   "id": "snijeg-05",
+   "text": "Hajmo praviti Snješka iza škole!",
+   "speaker": "s13",
+   "tags": [
+    "snow"
+   ],
+   "hour": [
+    6,
+    23
+   ],
+   "weather": [
+    "winter"
+   ],
+   "loudness": "loud",
+   "file": "voices/snijeg-05-s13.mp3",
+   "seconds": 2.07,
+   "characters": 32
+  },
+  {
+   "id": "snijeg-06",
+   "text": "Polako uzbrdo, vuče u stranu.",
+   "speaker": "s23",
+   "tags": [
+    "snow"
+   ],
+   "hour": [
+    6,
+    23
+   ],
+   "weather": [
+    "winter"
+   ],
+   "loudness": "normal",
+   "file": "voices/snijeg-06-s23.mp3",
+   "seconds": 2.63,
+   "characters": 29
+  },
+  {
+   "id": "snijeg-07",
+   "text": "Ovo je snijeg? Nekad je bio do prozora.",
+   "speaker": "s02",
+   "tags": [
+    "snow"
+   ],
+   "hour": [
+    6,
+    23
+   ],
+   "weather": [
+    "winter"
+   ],
+   "loudness": "normal",
+   "file": "voices/snijeg-07-s02.mp3",
+   "seconds": 2.89,
+   "characters": 39
+  },
+  {
+   "id": "snijeg-08",
+   "text": "Gdje ti je druga rukavica?",
+   "speaker": "s09",
+   "tags": [
+    "snow"
+   ],
+   "hour": [
+    6,
+    23
+   ],
+   "weather": [
+    "winter"
+   ],
+   "loudness": "normal",
+   "file": "voices/snijeg-08-s09.mp3",
+   "seconds": 1.68,
+   "characters": 26
+  },
+  {
+   "id": "vrucina-01",
+   "text": "Ko u pećnici. Ni ptice ne pjevaju.",
+   "speaker": "s24",
+   "tags": [
+    "heat"
+   ],
+   "hour": [
+    11,
+    20
+   ],
+   "weather": [
+    "sunny"
+   ],
+   "loudness": "normal",
+   "file": "voices/vrucina-01-s24.mp3",
+   "seconds": 2.64,
+   "characters": 34
+  },
+  {
+   "id": "vrucina-02",
+   "text": "Dođi u hlad, izgorjet ćeš na tom suncu.",
+   "speaker": "s03",
+   "tags": [
+    "heat"
+   ],
+   "hour": [
+    11,
+    20
+   ],
+   "weather": [
+    "sunny"
+   ],
+   "loudness": "normal",
+   "file": "voices/vrucina-02-s03.mp3",
+   "seconds": 2.78,
+   "characters": 39
+  },
+  {
+   "id": "vrucina-03",
+   "text": "Idemo na Modrac, ovdje se ne može disati.",
+   "speaker": "s12",
+   "tags": [
+    "heat"
+   ],
+   "hour": [
+    11,
+    20
+   ],
+   "weather": [
+    "sunny"
+   ],
+   "loudness": "normal",
+   "file": "voices/vrucina-03-s12.mp3",
+   "seconds": 2.78,
+   "characters": 41
+  },
+  {
+   "id": "vrucina-04",
+   "text": "Uzmi vode, sine, nemoj po vrućini.",
+   "speaker": "s22",
+   "tags": [
+    "heat"
+   ],
+   "hour": [
+    11,
+    20
+   ],
+   "weather": [
+    "sunny"
+   ],
+   "loudness": "normal",
+   "file": "voices/vrucina-04-s22.mp3",
+   "seconds": 2.45,
+   "characters": 34
+  },
+  {
+   "id": "vrucina-05",
+   "text": "Lubenice, hladne lubenice!",
+   "speaker": "s05",
+   "tags": [
+    "heat",
+    "market"
+   ],
+   "hour": [
+    11,
+    15
+   ],
+   "weather": [
+    "sunny"
+   ],
+   "loudness": "loud",
+   "file": "voices/vrucina-05-s05.mp3",
+   "seconds": 2.41,
+   "characters": 26
+  },
+  {
+   "id": "vrucina-06",
+   "text": "Asfalt se lijepi za patike, ozbiljno.",
+   "speaker": "s16",
+   "tags": [
+    "heat"
+   ],
+   "hour": [
+    11,
+    20
+   ],
+   "weather": [
+    "sunny"
+   ],
+   "loudness": "normal",
+   "file": "voices/vrucina-06-s16.mp3",
+   "seconds": 2.39,
+   "characters": 37
+  },
+  {
+   "id": "vrucina-07",
+   "text": "Limunada, puno leda, je li tako?",
+   "speaker": "s01",
+   "tags": [
+    "heat",
+    "cafe"
+   ],
+   "hour": [
+    11,
+    20
+   ],
+   "weather": [
+    "sunny"
+   ],
+   "loudness": "normal",
+   "file": "voices/vrucina-07-s01.mp3",
+   "seconds": 2.18,
+   "characters": 32
+  },
+  {
+   "id": "magla-01",
+   "text": "Ne vidi se prst pred okom.",
+   "speaker": "s23",
+   "tags": [
+    "fog"
+   ],
+   "hour": [
+    6,
+    23
+   ],
+   "weather": [
+    "fog"
+   ],
+   "loudness": "normal",
+   "file": "voices/magla-01-s23.mp3",
+   "seconds": 2.13,
+   "characters": 26
+  },
+  {
+   "id": "magla-02",
+   "text": "Držite se zajedno i hodajte uz zid.",
+   "speaker": "s17",
+   "tags": [
+    "fog"
+   ],
+   "hour": [
+    6,
+    23
+   ],
+   "weather": [
+    "fog"
+   ],
+   "loudness": "normal",
+   "file": "voices/magla-02-s17.mp3",
+   "seconds": 2.67,
+   "characters": 35
+  },
+  {
+   "id": "magla-03",
+   "text": "Podići će se to do podne, vidjet ćeš.",
+   "speaker": "s02",
+   "tags": [
+    "fog"
+   ],
+   "hour": [
+    6,
+    11
+   ],
+   "weather": [
+    "fog"
+   ],
+   "loudness": "normal",
+   "file": "voices/magla-03-s02.mp3",
+   "seconds": 2.33,
+   "characters": 37
+  },
+  {
+   "id": "magla-04",
+   "text": "Upali svjetla, pa tek onda kreni.",
+   "speaker": "s09",
+   "tags": [
+    "fog"
+   ],
+   "hour": [
+    6,
+    23
+   ],
+   "weather": [
+    "fog"
+   ],
+   "loudness": "normal",
+   "file": "voices/magla-04-s09.mp3",
+   "seconds": 2.43,
+   "characters": 33
+  },
+  {
+   "id": "jutro-01",
+   "text": "Dobro jutro, komšija. Poranio si.",
+   "speaker": "s20",
+   "tags": [
+    "morning"
+   ],
+   "hour": [
+    5,
+    10
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/jutro-01-s20.mp3",
+   "seconds": 2.63,
+   "characters": 33
+  },
+  {
+   "id": "jutro-02",
+   "text": "Moram, smjena ne čeka.",
+   "speaker": "s24",
+   "tags": [
+    "morning"
+   ],
+   "hour": [
+    5,
+    10
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/jutro-02-s24.mp3",
+   "seconds": 1.78,
+   "characters": 22,
+   "to": "jutro-01"
+  },
+  {
+   "id": "jutro-03",
+   "text": "Dobro jutro. Jesu li stigle novine?",
+   "speaker": "s06",
+   "tags": [
+    "morning"
+   ],
+   "hour": [
+    5,
+    10
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/jutro-03-s06.mp3",
+   "seconds": 2.34,
+   "characters": 35
+  },
+  {
+   "id": "jutro-04",
+   "text": "Jutro! Ono vaše, kao i uvijek?",
+   "speaker": "s01",
+   "tags": [
+    "morning",
+    "cafe"
+   ],
+   "hour": [
+    5,
+    10
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/jutro-04-s01.mp3",
+   "seconds": 2.45,
+   "characters": 30
+  },
+  {
+   "id": "jutro-05",
+   "text": "Sabah hajrosum, sine. Jesi li doručkovao?",
+   "speaker": "s22",
+   "tags": [
+    "morning"
+   ],
+   "hour": [
+    5,
+    10
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/jutro-05-s22.mp3",
+   "seconds": 3.13,
+   "characters": 41
+  },
+  {
+   "id": "jutro-06",
+   "text": "Brže malo, zakasnit ćemo u školu.",
+   "speaker": "s08",
+   "tags": [
+    "morning"
+   ],
+   "hour": [
+    5,
+    10
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/jutro-06-s08.mp3",
+   "seconds": 2.3,
+   "characters": 33
+  },
+  {
+   "id": "jutro-07",
+   "text": "Evo me, samo da zavežem patike!",
+   "speaker": "s14",
+   "tags": [
+    "morning"
+   ],
+   "hour": [
+    5,
+    10
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/jutro-07-s14.mp3",
+   "seconds": 2.22,
+   "characters": 31,
+   "to": "jutro-06"
+  },
+  {
+   "id": "jutro-08",
+   "text": "Tek raspremam, dođi za pola sata.",
+   "speaker": "s04",
+   "tags": [
+    "morning",
+    "market"
+   ],
+   "hour": [
+    6,
+    8
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/jutro-08-s04.mp3",
+   "seconds": 2.34,
+   "characters": 33
+  },
+  {
+   "id": "igrac-01",
+   "text": "Dobar dan. Jesi li ti od ovih naših?",
+   "speaker": "s02",
+   "tags": [
+    "player"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/igrac-01-s02.mp3",
+   "seconds": 2.72,
+   "characters": 36
+  },
+  {
+   "id": "igrac-02",
+   "text": "Zdravo, zdravo. Samo ti prošetaj.",
+   "speaker": "s03",
+   "tags": [
+    "player"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/igrac-02-s03.mp3",
+   "seconds": 2.46,
+   "characters": 33
+  },
+  {
+   "id": "igrac-03",
+   "text": "Tražite nešto? Pijaca vam je tamo dolje.",
+   "speaker": "s06",
+   "tags": [
+    "player"
+   ],
+   "hour": [
+    8,
+    16
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/igrac-03-s06.mp3",
+   "seconds": 2.74,
+   "characters": 40
+  },
+  {
+   "id": "igrac-04",
+   "text": "Ej, zdravo! Jesmo li se mi negdje sreli?",
+   "speaker": "s12",
+   "tags": [
+    "player"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/igrac-04-s12.mp3",
+   "seconds": 2.91,
+   "characters": 40
+  },
+  {
+   "id": "igrac-05",
+   "text": "Izvinite, samo da prođem.",
+   "speaker": "s19",
+   "tags": [
+    "player"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/igrac-05-s19.mp3",
+   "seconds": 1.93,
+   "characters": 25
+  },
+  {
+   "id": "igrac-06",
+   "text": "Dobar dan. Mogu li vam pomoći?",
+   "speaker": "s17",
+   "tags": [
+    "player"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/igrac-06-s17.mp3",
+   "seconds": 2.05,
+   "characters": 30
+  },
+  {
+   "id": "igrac-07",
+   "text": "Hej, hoćeš s nama na loptu?",
+   "speaker": "s13",
+   "tags": [
+    "player"
+   ],
+   "hour": [
+    9,
+    19
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/igrac-07-s13.mp3",
+   "seconds": 1.87,
+   "characters": 27
+  },
+  {
+   "id": "igrac-08",
+   "text": "Hajde, sine, sretno ti bilo.",
+   "speaker": "s22",
+   "tags": [
+    "player"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/igrac-08-s22.mp3",
+   "seconds": 2.06,
+   "characters": 28
+  },
+  {
+   "id": "igrac-09",
+   "text": "Šta ima? Evo, blejimo malo.",
+   "speaker": "s15",
+   "tags": [
+    "player"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/igrac-09-s15.mp3",
+   "seconds": 2.16,
+   "characters": 27
+  },
+  {
+   "id": "igrac-10",
+   "text": "Treba prevoz? Tu sam, iza ćoška.",
+   "speaker": "s23",
+   "tags": [
+    "player"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/igrac-10-s23.mp3",
+   "seconds": 2.48,
+   "characters": 32
+  },
+  {
+   "id": "igrac-11",
+   "text": "Bujrum, samo naprijed, nema gužve.",
+   "speaker": "s20",
+   "tags": [
+    "player"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/igrac-11-s20.mp3",
+   "seconds": 2.47,
+   "characters": 34
+  },
+  {
+   "id": "igrac-12",
+   "text": "Je l' ono tvoj auto? Dobar je, vala.",
+   "speaker": "s10",
+   "tags": [
+    "player",
+    "carmeet"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/igrac-12-s10.mp3",
+   "seconds": 2.42,
+   "characters": 36
+  },
+  {
+   "id": "igrac-13",
+   "text": "Zdravo! Navrati na kafu kad stigneš.",
+   "speaker": "s01",
+   "tags": [
+    "player"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/igrac-13-s01.mp3",
+   "seconds": 2.41,
+   "characters": 36
+  },
+  {
+   "id": "igrac-14",
+   "text": "Zdravo, srećo moja! Kako si mi danas?",
+   "speaker": "s04",
+   "tags": [
+    "player"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/igrac-14-s04.mp3",
+   "seconds": 3.39,
+   "characters": 37
+  },
+  {
+   "id": "igrac-15",
+   "text": "O, zdravo! Ima li šta novo?",
+   "speaker": "s05",
+   "tags": [
+    "player"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/igrac-15-s05.mp3",
+   "seconds": 2.16,
+   "characters": 27
+  },
+  {
+   "id": "igrac-16",
+   "text": "Zdravo! Kako ste mi?",
+   "speaker": "s07",
+   "tags": [
+    "player"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/igrac-16-s07.mp3",
+   "seconds": 1.48,
+   "characters": 20
+  },
+  {
+   "id": "igrac-17",
+   "text": "Zdravo! Kako je, šta radiš?",
+   "speaker": "s08",
+   "tags": [
+    "player"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/igrac-17-s08.mp3",
+   "seconds": 2.43,
+   "characters": 27
+  },
+  {
+   "id": "igrac-18",
+   "text": "Zdravo! Samo kratko, žurim po djecu.",
+   "speaker": "s09",
+   "tags": [
+    "player"
+   ],
+   "hour": [
+    7,
+    20
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/igrac-18-s09.mp3",
+   "seconds": 3.03,
+   "characters": 36
+  },
+  {
+   "id": "igrac-19",
+   "text": "Zdravo, zdravo. Kako auto, sluša li te?",
+   "speaker": "s11",
+   "tags": [
+    "player"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/igrac-19-s11.mp3",
+   "seconds": 2.9,
+   "characters": 39
+  },
+  {
+   "id": "igrac-20",
+   "text": "Zdravo! Ja idem u treći razred.",
+   "speaker": "s14",
+   "tags": [
+    "player"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/igrac-20-s14.mp3",
+   "seconds": 2.57,
+   "characters": 31
+  },
+  {
+   "id": "igrac-21",
+   "text": "Hej, ćao! Šta se radi?",
+   "speaker": "s16",
+   "tags": [
+    "player"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/igrac-21-s16.mp3",
+   "seconds": 1.66,
+   "characters": 22
+  },
+  {
+   "id": "igrac-22",
+   "text": "Izvolite, recite. Slušam vas.",
+   "speaker": "s18",
+   "tags": [
+    "player"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/igrac-22-s18.mp3",
+   "seconds": 2.36,
+   "characters": 29
+  },
+  {
+   "id": "igrac-23",
+   "text": "Selam. Kako si, jesi li dobro?",
+   "speaker": "s21",
+   "tags": [
+    "player"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/igrac-23-s21.mp3",
+   "seconds": 2.76,
+   "characters": 30
+  },
+  {
+   "id": "igrac-24",
+   "text": "Zdravo, legendo. Evo, guram nekako.",
+   "speaker": "s24",
+   "tags": [
+    "player"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/igrac-24-s24.mp3",
+   "seconds": 3.41,
+   "characters": 35
+  },
+  {
+   "id": "truba-01",
+   "text": "Čujemo te, čujemo. Polako.",
+   "speaker": "s02",
+   "tags": [
+    "horn"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/truba-01-s02.mp3",
+   "seconds": 2.17,
+   "characters": 26
+  },
+  {
+   "id": "truba-02",
+   "text": "Šta trubiš, vidiš da je kolona!",
+   "speaker": "s23",
+   "tags": [
+    "horn"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "loud",
+   "file": "voices/truba-02-s23.mp3",
+   "seconds": 3.06,
+   "characters": 31
+  },
+  {
+   "id": "truba-03",
+   "text": "Ijao, prepade mi dijete!",
+   "speaker": "s09",
+   "tags": [
+    "horn"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "loud",
+   "file": "voices/truba-03-s09.mp3",
+   "seconds": 2.3,
+   "characters": 24
+  },
+  {
+   "id": "truba-04",
+   "text": "Dobro, dobro, evo se sklanjam!",
+   "speaker": "s12",
+   "tags": [
+    "horn"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "loud",
+   "file": "voices/truba-04-s12.mp3",
+   "seconds": 2.63,
+   "characters": 30
+  },
+  {
+   "id": "truba-05",
+   "text": "Eh, svi se danas negdje žure.",
+   "speaker": "s03",
+   "tags": [
+    "horn"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/truba-05-s03.mp3",
+   "seconds": 2.56,
+   "characters": 29
+  },
+  {
+   "id": "truba-06",
+   "text": "Pozdravlja nas čovjek, mahni mu!",
+   "speaker": "s10",
+   "tags": [
+    "horn"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "loud",
+   "file": "voices/truba-06-s10.mp3",
+   "seconds": 1.91,
+   "characters": 32
+  },
+  {
+   "id": "truba-07",
+   "text": "Nećeš stići prije zbog te sirene.",
+   "speaker": "s24",
+   "tags": [
+    "horn"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/truba-07-s24.mp3",
+   "seconds": 2.14,
+   "characters": 33
+  },
+  {
+   "id": "truba-08",
+   "text": "Imam i ja trubu, pa ne sviram.",
+   "speaker": "s18",
+   "tags": [
+    "horn"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/truba-08-s18.mp3",
+   "seconds": 2.01,
+   "characters": 30
+  },
+  {
+   "id": "zamalo-01",
+   "text": "Uspori! Ovdje ima djece!",
+   "speaker": "s08",
+   "tags": [
+    "nearmiss"
+   ],
+   "hour": [
+    0,
+    24
+   ],
+   "weather": [],
+   "loudness": "loud",
+   "file": "voices/zamalo-01-s08.mp3",
+   "seconds": 2.07,
+   "characters": 24
+  },
+  {
+   "id": "zamalo-02",
+   "text": "Pazi malo, čovječe!",
+   "speaker": "s06",
+   "tags": [
+    "nearmiss"
+   ],
+   "hour": [
+    0,
+    24
+   ],
+   "weather": [],
+   "loudness": "loud",
+   "file": "voices/zamalo-02-s06.mp3",
+   "seconds": 1.57,
+   "characters": 19
+  },
+  {
+   "id": "zamalo-03",
+   "text": "Ovo je bilo za dlaku!",
+   "speaker": "s02",
+   "tags": [
+    "nearmiss"
+   ],
+   "hour": [
+    0,
+    24
+   ],
+   "weather": [],
+   "loudness": "loud",
+   "file": "voices/zamalo-03-s02.mp3",
+   "seconds": 2.89,
+   "characters": 21
+  },
+  {
+   "id": "zamalo-04",
+   "text": "Stani, stani! Jeste li dobro?",
+   "speaker": "s09",
+   "tags": [
+    "nearmiss"
+   ],
+   "hour": [
+    0,
+    24
+   ],
+   "weather": [],
+   "loudness": "loud",
+   "file": "voices/zamalo-04-s09.mp3",
+   "seconds": 2.44,
+   "characters": 29
+  },
+  {
+   "id": "zamalo-05",
+   "text": "Ej, polako, nije ovo staza!",
+   "speaker": "s15",
+   "tags": [
+    "nearmiss"
+   ],
+   "hour": [
+    0,
+    24
+   ],
+   "weather": [],
+   "loudness": "loud",
+   "file": "voices/zamalo-05-s15.mp3",
+   "seconds": 2.44,
+   "characters": 27
+  },
+  {
+   "id": "zamalo-06",
+   "text": "Pješaci imaju prednost, gospodine!",
+   "speaker": "s17",
+   "tags": [
+    "nearmiss"
+   ],
+   "hour": [
+    0,
+    24
+   ],
+   "weather": [],
+   "loudness": "loud",
+   "file": "voices/zamalo-06-s17.mp3",
+   "seconds": 2.47,
+   "characters": 34
+  },
+  {
+   "id": "zamalo-07",
+   "text": "Uh, noge mi se odsjekoše.",
+   "speaker": "s24",
+   "tags": [
+    "nearmiss"
+   ],
+   "hour": [
+    0,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/zamalo-07-s24.mp3",
+   "seconds": 2.16,
+   "characters": 25
+  },
+  {
+   "id": "zamalo-08",
+   "text": "Polako, prijatelju. Stići ćeš.",
+   "speaker": "s21",
+   "tags": [
+    "nearmiss"
+   ],
+   "hour": [
+    0,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/zamalo-08-s21.mp3",
+   "seconds": 2.26,
+   "characters": 30
+  },
+  {
+   "id": "fudbal-01",
+   "text": "Jesi li gledao sinoć? Kakva utakmica!",
+   "speaker": "s24",
+   "tags": [
+    "football"
+   ],
+   "hour": [
+    9,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/fudbal-01-s24.mp3",
+   "seconds": 2.71,
+   "characters": 37
+  },
+  {
+   "id": "fudbal-02",
+   "text": "Gledao do poluvremena, pa zaspao.",
+   "speaker": "s02",
+   "tags": [
+    "football"
+   ],
+   "hour": [
+    9,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/fudbal-02-s02.mp3",
+   "seconds": 3.52,
+   "characters": 33,
+   "to": "fudbal-01"
+  },
+  {
+   "id": "fudbal-03",
+   "text": "Onaj penal nije bio, života mi!",
+   "speaker": "s10",
+   "tags": [
+    "football"
+   ],
+   "hour": [
+    9,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/fudbal-03-s10.mp3",
+   "seconds": 2.65,
+   "characters": 31
+  },
+  {
+   "id": "fudbal-04",
+   "text": "Dok ne nađu lijevog beka, badava im sve.",
+   "speaker": "s11",
+   "tags": [
+    "football"
+   ],
+   "hour": [
+    9,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/fudbal-04-s11.mp3",
+   "seconds": 2.79,
+   "characters": 40
+  },
+  {
+   "id": "fudbal-05",
+   "text": "U nedjelju vodim malog na Slaven.",
+   "speaker": "s08",
+   "tags": [
+    "football"
+   ],
+   "hour": [
+    9,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/fudbal-05-s08.mp3",
+   "seconds": 1.91,
+   "characters": 33
+  },
+  {
+   "id": "fudbal-06",
+   "text": "Ja ću biti golman kad porastem!",
+   "speaker": "s13",
+   "tags": [
+    "football"
+   ],
+   "hour": [
+    9,
+    24
+   ],
+   "weather": [],
+   "loudness": "loud",
+   "file": "voices/fudbal-06-s13.mp3",
+   "seconds": 2.11,
+   "characters": 31
+  },
+  {
+   "id": "fudbal-07",
+   "text": "Igralo se nekad na livadi, bez kopački.",
+   "speaker": "s03",
+   "tags": [
+    "football"
+   ],
+   "hour": [
+    9,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/fudbal-07-s03.mp3",
+   "seconds": 2.69,
+   "characters": 39
+  },
+  {
+   "id": "fudbal-08",
+   "text": "Upali radio, sad će drugo poluvrijeme.",
+   "speaker": "s23",
+   "tags": [
+    "football"
+   ],
+   "hour": [
+    15,
+    23
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/fudbal-08-s23.mp3",
+   "seconds": 2.29,
+   "characters": 38
+  },
+  {
+   "id": "posao-01",
+   "text": "Još dvije smjene, pa slobodan vikend.",
+   "speaker": "s24",
+   "tags": [
+    "work"
+   ],
+   "hour": [
+    6,
+    23
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/posao-01-s24.mp3",
+   "seconds": 2.56,
+   "characters": 37
+  },
+  {
+   "id": "posao-02",
+   "text": "Dovezi ga sutra ujutro, pogledat ću.",
+   "speaker": "s11",
+   "tags": [
+    "work"
+   ],
+   "hour": [
+    6,
+    23
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/posao-02-s11.mp3",
+   "seconds": 2.26,
+   "characters": 36
+  },
+  {
+   "id": "posao-03",
+   "text": "Zvali su me na razgovor u četvrtak!",
+   "speaker": "s19",
+   "tags": [
+    "work"
+   ],
+   "hour": [
+    6,
+    23
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/posao-03-s19.mp3",
+   "seconds": 2.01,
+   "characters": 35
+  },
+  {
+   "id": "posao-04",
+   "text": "Ma super! To moramo proslaviti.",
+   "speaker": "s12",
+   "tags": [
+    "work"
+   ],
+   "hour": [
+    6,
+    23
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/posao-04-s12.mp3",
+   "seconds": 2.72,
+   "characters": 31,
+   "to": "posao-03"
+  },
+  {
+   "id": "posao-05",
+   "text": "Majstor rekao dva dana, prošle dvije sedmice.",
+   "speaker": "s08",
+   "tags": [
+    "work"
+   ],
+   "hour": [
+    6,
+    23
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/posao-05-s08.mp3",
+   "seconds": 3.35,
+   "characters": 45
+  },
+  {
+   "id": "posao-06",
+   "text": "Trideset godina pod zemljom, a sad mi fali.",
+   "speaker": "s02",
+   "tags": [
+    "work"
+   ],
+   "hour": [
+    6,
+    23
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/posao-06-s02.mp3",
+   "seconds": 3.03,
+   "characters": 43
+  },
+  {
+   "id": "posao-07",
+   "text": "Danas slabo, možda krene pred veče.",
+   "speaker": "s23",
+   "tags": [
+    "work"
+   ],
+   "hour": [
+    6,
+    23
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/posao-07-s23.mp3",
+   "seconds": 2.69,
+   "characters": 35
+  },
+  {
+   "id": "vrijeme-01",
+   "text": "Kakvo se ovo vrijeme okrenulo, pa ti vidi.",
+   "speaker": "s03",
+   "tags": [
+    "weather"
+   ],
+   "hour": [
+    6,
+    23
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/vrijeme-01-s03.mp3",
+   "seconds": 3.14,
+   "characters": 42
+  },
+  {
+   "id": "vrijeme-02",
+   "text": "Lijep dan, hvala Bogu. Taman za šetnju.",
+   "speaker": "s22",
+   "tags": [
+    "weather"
+   ],
+   "hour": [
+    6,
+    23
+   ],
+   "weather": [
+    "sunny"
+   ],
+   "loudness": "normal",
+   "file": "voices/vrijeme-02-s22.mp3",
+   "seconds": 2.91,
+   "characters": 39
+  },
+  {
+   "id": "vrijeme-03",
+   "text": "Kažu da će od petka zahladiti.",
+   "speaker": "s06",
+   "tags": [
+    "weather"
+   ],
+   "hour": [
+    6,
+    23
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/vrijeme-03-s06.mp3",
+   "seconds": 2.12,
+   "characters": 30
+  },
+  {
+   "id": "vrijeme-04",
+   "text": "Uskoro će i behar, još malo.",
+   "speaker": "s20",
+   "tags": [
+    "weather"
+   ],
+   "hour": [
+    6,
+    23
+   ],
+   "weather": [
+    "sunny",
+    "rain"
+   ],
+   "months": [
+    2,
+    3
+   ],
+   "loudness": "normal",
+   "file": "voices/vrijeme-04-s20.mp3",
+   "seconds": 2.03,
+   "characters": 28
+  },
+  {
+   "id": "vrijeme-05",
+   "text": "Ako padne grad, ode mi cijeli plastenik.",
+   "speaker": "s04",
+   "tags": [
+    "weather"
+   ],
+   "hour": [
+    6,
+    23
+   ],
+   "weather": [
+    "rain"
+   ],
+   "loudness": "normal",
+   "file": "voices/vrijeme-05-s04.mp3",
+   "seconds": 3.03,
+   "characters": 40
+  },
+  {
+   "id": "vrijeme-06",
+   "text": "Na Konjuhu je već bijelo, vidio sam jutros.",
+   "speaker": "s18",
+   "tags": [
+    "weather"
+   ],
+   "hour": [
+    6,
+    23
+   ],
+   "weather": [],
+   "months": [
+    11,
+    12,
+    1
+   ],
+   "loudness": "normal",
+   "file": "voices/vrijeme-06-s18.mp3",
+   "seconds": 2.79,
+   "characters": 43
+  },
+  {
+   "id": "vrijeme-07",
+   "text": "Ujutro jakna, popodne kratki rukavi.",
+   "speaker": "s16",
+   "tags": [
+    "weather"
+   ],
+   "hour": [
+    6,
+    23
+   ],
+   "weather": [
+    "sunny"
+   ],
+   "loudness": "normal",
+   "file": "voices/vrijeme-07-s16.mp3",
+   "seconds": 2.64,
+   "characters": 36
+  },
+  {
+   "id": "razgovor-01",
+   "text": "Skuham ti ja dnevno valjda sto kafa.",
+   "speaker": "s01",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-01-s01.mp3",
+   "seconds": 2.59,
+   "characters": 36
+  },
+  {
+   "id": "razgovor-02",
+   "text": "Noge me bole, ali društvo je dobro.",
+   "speaker": "s01",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-02-s01.mp3",
+   "seconds": 2.67,
+   "characters": 35
+  },
+  {
+   "id": "razgovor-03",
+   "text": "Šef kaže da ćemo proširiti baštu.",
+   "speaker": "s01",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-03-s01.mp3",
+   "seconds": 2.14,
+   "characters": 33
+  },
+  {
+   "id": "razgovor-04",
+   "text": "Kod nas ti je kafa najbolja, pitaj koga hoćeš.",
+   "speaker": "s01",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-04-s01.mp3",
+   "seconds": 3.01,
+   "characters": 46
+  },
+  {
+   "id": "razgovor-05",
+   "text": "Ma lako ćemo, samo nek je zdravlja.",
+   "speaker": "s02",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-05-s02.mp3",
+   "seconds": 3.61,
+   "characters": 35
+  },
+  {
+   "id": "razgovor-06",
+   "text": "Unuk mi namjestio telefon, sad ga ne znam ugasiti.",
+   "speaker": "s02",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-06-s02.mp3",
+   "seconds": 3.55,
+   "characters": 50
+  },
+  {
+   "id": "razgovor-07",
+   "text": "Šah igramo svaki dan, a niko ne priznaje poraz.",
+   "speaker": "s02",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-07-s02.mp3",
+   "seconds": 3.57,
+   "characters": 47
+  },
+  {
+   "id": "razgovor-08",
+   "text": "Nekad se išlo pješke, a ne autom do ćoška.",
+   "speaker": "s02",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-08-s02.mp3",
+   "seconds": 2.94,
+   "characters": 42
+  },
+  {
+   "id": "razgovor-09",
+   "text": "Meni je moja klupa najljepša na svijetu.",
+   "speaker": "s03",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-09-s03.mp3",
+   "seconds": 3.48,
+   "characters": 40
+  },
+  {
+   "id": "razgovor-10",
+   "text": "Sjednem pa gledam narod. Bolje nego televizija.",
+   "speaker": "s03",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-10-s03.mp3",
+   "seconds": 4.08,
+   "characters": 47
+  },
+  {
+   "id": "razgovor-11",
+   "text": "Doktor kaže da hodam, a ja sjednem čim stignem.",
+   "speaker": "s03",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-11-s03.mp3",
+   "seconds": 3.69,
+   "characters": 47
+  },
+  {
+   "id": "razgovor-12",
+   "text": "Djeca mi u Austriji, čujemo se svako veče.",
+   "speaker": "s03",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-12-s03.mp3",
+   "seconds": 3.02,
+   "characters": 42
+  },
+  {
+   "id": "razgovor-13",
+   "text": "Cijeli dan na nogama, ali nek se radi.",
+   "speaker": "s04",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-13-s04.mp3",
+   "seconds": 3.09,
+   "characters": 38
+  },
+  {
+   "id": "razgovor-14",
+   "text": "Ustajem u četiri, zato nikad ne kasnim.",
+   "speaker": "s04",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-14-s04.mp3",
+   "seconds": 2.7,
+   "characters": 39
+  },
+  {
+   "id": "razgovor-15",
+   "text": "Kćerka mi upisala fakultet, ponosna sam.",
+   "speaker": "s04",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-15-s04.mp3",
+   "seconds": 2.9,
+   "characters": 40
+  },
+  {
+   "id": "razgovor-16",
+   "text": "Uzmi domaće, pa ćeš vidjeti razliku.",
+   "speaker": "s04",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-16-s04.mp3",
+   "seconds": 2.3,
+   "characters": 36
+  },
+  {
+   "id": "razgovor-17",
+   "text": "Muž mi čuva plastenik, a ja pričam s narodom.",
+   "speaker": "s04",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-17-s04.mp3",
+   "seconds": 3.16,
+   "characters": 45
+  },
+  {
+   "id": "razgovor-18",
+   "text": "Dođi ti meni na pijacu subotom, tad je najveći izbor.",
+   "speaker": "s04",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-18-s04.mp3",
+   "seconds": 3.44,
+   "characters": 53
+  },
+  {
+   "id": "razgovor-19",
+   "text": "Ko rano rani, taj proda sve.",
+   "speaker": "s05",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-19-s05.mp3",
+   "seconds": 2.59,
+   "characters": 28
+  },
+  {
+   "id": "razgovor-20",
+   "text": "Kupe kilu luka, a pričaju pola sata!",
+   "speaker": "s05",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-20-s05.mp3",
+   "seconds": 3.17,
+   "characters": 36
+  },
+  {
+   "id": "razgovor-21",
+   "text": "Cjenkaj se slobodno, bez toga nema pijace.",
+   "speaker": "s05",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-21-s05.mp3",
+   "seconds": 2.81,
+   "characters": 42
+  },
+  {
+   "id": "razgovor-22",
+   "text": "Brat mi vozi robu iz Semberije.",
+   "speaker": "s05",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-22-s05.mp3",
+   "seconds": 2.1,
+   "characters": 31
+  },
+  {
+   "id": "razgovor-23",
+   "text": "Dobar je dan kad se vratim s praznim gajbama.",
+   "speaker": "s05",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-23-s05.mp3",
+   "seconds": 2.73,
+   "characters": 45
+  },
+  {
+   "id": "razgovor-24",
+   "text": "Vaga mi je tačna, a duša široka.",
+   "speaker": "s05",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-24-s05.mp3",
+   "seconds": 3.09,
+   "characters": 32
+  },
+  {
+   "id": "razgovor-25",
+   "text": "Krenula po hljeb, a vratila se s tri kese.",
+   "speaker": "s06",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-25-s06.mp3",
+   "seconds": 2.95,
+   "characters": 42
+  },
+  {
+   "id": "razgovor-26",
+   "text": "Sve je poskupjelo, samo plata stoji.",
+   "speaker": "s06",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-26-s06.mp3",
+   "seconds": 2.94,
+   "characters": 36
+  },
+  {
+   "id": "razgovor-27",
+   "text": "Moram još do pošte, pa kući na ručak.",
+   "speaker": "s06",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    8,
+    15
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-27-s06.mp3",
+   "seconds": 2.76,
+   "characters": 37
+  },
+  {
+   "id": "razgovor-28",
+   "text": "Zaboravila sam spisak, sad kupujem napamet.",
+   "speaker": "s06",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-28-s06.mp3",
+   "seconds": 3.03,
+   "characters": 43
+  },
+  {
+   "id": "razgovor-29",
+   "text": "Večeras pravim krompirušu.",
+   "speaker": "s06",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    8,
+    19
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-29-s06.mp3",
+   "seconds": 1.93,
+   "characters": 26
+  },
+  {
+   "id": "razgovor-30",
+   "text": "Cijeli dan isto pitanje: treba li vam kesa?",
+   "speaker": "s07",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-30-s07.mp3",
+   "seconds": 3.38,
+   "characters": 43
+  },
+  {
+   "id": "razgovor-31",
+   "text": "Meni smjena prođe dok trepnem.",
+   "speaker": "s07",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-31-s07.mp3",
+   "seconds": 1.99,
+   "characters": 30
+  },
+  {
+   "id": "razgovor-32",
+   "text": "Subotom je gužva do vrata.",
+   "speaker": "s07",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-32-s07.mp3",
+   "seconds": 2.13,
+   "characters": 26
+  },
+  {
+   "id": "razgovor-33",
+   "text": "Kolegica je na odmoru, pa radim za dvije.",
+   "speaker": "s07",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-33-s07.mp3",
+   "seconds": 2.39,
+   "characters": 41
+  },
+  {
+   "id": "razgovor-34",
+   "text": "Ja ljude pamtim po onome što kupuju.",
+   "speaker": "s07",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-34-s07.mp3",
+   "seconds": 2.28,
+   "characters": 36
+  },
+  {
+   "id": "razgovor-35",
+   "text": "Poslije posla samo čaj i noge uvis.",
+   "speaker": "s07",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-35-s07.mp3",
+   "seconds": 2.88,
+   "characters": 35
+  },
+  {
+   "id": "razgovor-36",
+   "text": "Sitno mi uvijek fali, svi plaćaju krupnim.",
+   "speaker": "s07",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-36-s07.mp3",
+   "seconds": 2.97,
+   "characters": 42
+  },
+  {
+   "id": "razgovor-37",
+   "text": "Mali trenira, a ja vozim. Tako svaki dan.",
+   "speaker": "s08",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-37-s08.mp3",
+   "seconds": 3.54,
+   "characters": 41
+  },
+  {
+   "id": "razgovor-38",
+   "text": "Obećao sam malom bicikl, sad nema nazad.",
+   "speaker": "s08",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-38-s08.mp3",
+   "seconds": 2.9,
+   "characters": 40
+  },
+  {
+   "id": "razgovor-39",
+   "text": "Kad djeca zaspu, tek onda sjednem.",
+   "speaker": "s08",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-39-s08.mp3",
+   "seconds": 2.59,
+   "characters": 34
+  },
+  {
+   "id": "razgovor-40",
+   "text": "Meni ti treba odmor od odmora.",
+   "speaker": "s08",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-40-s08.mp3",
+   "seconds": 2.2,
+   "characters": 30
+  },
+  {
+   "id": "razgovor-41",
+   "text": "Imam dvoje djece i nijednu slobodnu minutu.",
+   "speaker": "s09",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-41-s09.mp3",
+   "seconds": 3.42,
+   "characters": 43
+  },
+  {
+   "id": "razgovor-42",
+   "text": "Starija mi crta, pa su svi zidovi išarani.",
+   "speaker": "s09",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-42-s09.mp3",
+   "seconds": 3.07,
+   "characters": 42
+  },
+  {
+   "id": "razgovor-43",
+   "text": "Ako djeca nisu kod kuće, kod nane su.",
+   "speaker": "s09",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-43-s09.mp3",
+   "seconds": 2.58,
+   "characters": 37
+  },
+  {
+   "id": "razgovor-44",
+   "text": "Samo da mi je popiti kafu dok je vruća.",
+   "speaker": "s09",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-44-s09.mp3",
+   "seconds": 2.45,
+   "characters": 39
+  },
+  {
+   "id": "razgovor-45",
+   "text": "Kad je tiho u sobi, tad se zabrinem.",
+   "speaker": "s09",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-45-s09.mp3",
+   "seconds": 2.78,
+   "characters": 36
+  },
+  {
+   "id": "razgovor-46",
+   "text": "Sutra imamo rođendan, a torta još nije gotova.",
+   "speaker": "s09",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-46-s09.mp3",
+   "seconds": 3.41,
+   "characters": 46
+  },
+  {
+   "id": "razgovor-47",
+   "text": "Spustio sam auto tri centimetra, sad je taman.",
+   "speaker": "s10",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-47-s10.mp3",
+   "seconds": 3.19,
+   "characters": 46
+  },
+  {
+   "id": "razgovor-48",
+   "text": "Subotom perem auto dva sata, minimum.",
+   "speaker": "s10",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-48-s10.mp3",
+   "seconds": 3.01,
+   "characters": 37
+  },
+  {
+   "id": "razgovor-49",
+   "text": "Stari ne zna koliko sam dao za felge.",
+   "speaker": "s10",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-49-s10.mp3",
+   "seconds": 2.49,
+   "characters": 37
+  },
+  {
+   "id": "razgovor-50",
+   "text": "Šest cilindara, brate, to je muzika.",
+   "speaker": "s10",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-50-s10.mp3",
+   "seconds": 2.85,
+   "characters": 36
+  },
+  {
+   "id": "razgovor-51",
+   "text": "Ako škripi, ne pojačavaj radio, nego dođi.",
+   "speaker": "s11",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-51-s11.mp3",
+   "seconds": 3.23,
+   "characters": 42
+  },
+  {
+   "id": "razgovor-52",
+   "text": "Ulje na vrijeme, i auto ti traje.",
+   "speaker": "s11",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-52-s11.mp3",
+   "seconds": 2.39,
+   "characters": 33
+  },
+  {
+   "id": "razgovor-53",
+   "text": "Svi dođu kad već stane, niko prije.",
+   "speaker": "s11",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-53-s11.mp3",
+   "seconds": 2.67,
+   "characters": 35
+  },
+  {
+   "id": "razgovor-54",
+   "text": "Ruke su mi crne, ali je račun čist.",
+   "speaker": "s11",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-54-s11.mp3",
+   "seconds": 2.79,
+   "characters": 35
+  },
+  {
+   "id": "razgovor-55",
+   "text": "Dizel ti voli dugu cestu, a ne do prodavnice.",
+   "speaker": "s11",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-55-s11.mp3",
+   "seconds": 3.23,
+   "characters": 45
+  },
+  {
+   "id": "razgovor-56",
+   "text": "Rekla sam pet minuta, znači pola sata.",
+   "speaker": "s12",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-56-s12.mp3",
+   "seconds": 3.46,
+   "characters": 38
+  },
+  {
+   "id": "razgovor-57",
+   "text": "Kupila sam cipele, a nemam kud u njima.",
+   "speaker": "s12",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-57-s12.mp3",
+   "seconds": 3.04,
+   "characters": 39
+  },
+  {
+   "id": "razgovor-58",
+   "text": "Nemoj me nasmijavati, šminka mi je nova.",
+   "speaker": "s12",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-58-s12.mp3",
+   "seconds": 2.86,
+   "characters": 40
+  },
+  {
+   "id": "razgovor-59",
+   "text": "Ja sam došla samo na kafu, i evo me još tu.",
+   "speaker": "s12",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-59-s12.mp3",
+   "seconds": 3.23,
+   "characters": 43
+  },
+  {
+   "id": "razgovor-60",
+   "text": "Imam deset godina, skoro jedanaest!",
+   "speaker": "s13",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-60-s13.mp3",
+   "seconds": 2.99,
+   "characters": 35
+  },
+  {
+   "id": "razgovor-61",
+   "text": "Znaš li ti voziti bicikl bez ruku?",
+   "speaker": "s13",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-61-s13.mp3",
+   "seconds": 2.45,
+   "characters": 34
+  },
+  {
+   "id": "razgovor-62",
+   "text": "Odletjela mi lopta preko ograde. Opet!",
+   "speaker": "s13",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-62-s13.mp3",
+   "seconds": 3.16,
+   "characters": 38
+  },
+  {
+   "id": "razgovor-63",
+   "text": "Moj tata ima najbrži auto u ulici.",
+   "speaker": "s13",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-63-s13.mp3",
+   "seconds": 2.93,
+   "characters": 34
+  },
+  {
+   "id": "razgovor-64",
+   "text": "Skupljam sličice, fale mi samo tri.",
+   "speaker": "s13",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-64-s13.mp3",
+   "seconds": 2.65,
+   "characters": 35
+  },
+  {
+   "id": "razgovor-65",
+   "text": "Golman ili pilot, još nisam odlučio.",
+   "speaker": "s13",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-65-s13.mp3",
+   "seconds": 3,
+   "characters": 36
+  },
+  {
+   "id": "razgovor-66",
+   "text": "Hoćemo se trkati? Ja uvijek pobijedim!",
+   "speaker": "s13",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-66-s13.mp3",
+   "seconds": 2.84,
+   "characters": 38
+  },
+  {
+   "id": "razgovor-67",
+   "text": "Neću kući, još je rano!",
+   "speaker": "s13",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    14,
+    20
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-67-s13.mp3",
+   "seconds": 2.06,
+   "characters": 23
+  },
+  {
+   "id": "razgovor-68",
+   "text": "Imam mačku, zove se Mrvica.",
+   "speaker": "s14",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-68-s14.mp3",
+   "seconds": 2.23,
+   "characters": 27
+  },
+  {
+   "id": "razgovor-69",
+   "text": "Znam pjevati, ali samo kad niko ne sluša.",
+   "speaker": "s14",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-69-s14.mp3",
+   "seconds": 3.09,
+   "characters": 41
+  },
+  {
+   "id": "razgovor-70",
+   "text": "Nacrtala sam našu kuću i dimnjak s dimom.",
+   "speaker": "s14",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-70-s14.mp3",
+   "seconds": 2.92,
+   "characters": 41
+  },
+  {
+   "id": "razgovor-71",
+   "text": "Moja nana pravi najbolje palačinke.",
+   "speaker": "s14",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-71-s14.mp3",
+   "seconds": 2.61,
+   "characters": 35
+  },
+  {
+   "id": "razgovor-72",
+   "text": "Brojim korake. Zasad sto dvanaest!",
+   "speaker": "s14",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-72-s14.mp3",
+   "seconds": 3.02,
+   "characters": 34
+  },
+  {
+   "id": "razgovor-73",
+   "text": "Ispao mi je zub, vidi ovdje!",
+   "speaker": "s14",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-73-s14.mp3",
+   "seconds": 2.06,
+   "characters": 28
+  },
+  {
+   "id": "razgovor-74",
+   "text": "Hoćeš da ti pokažem kako se preskače vijača?",
+   "speaker": "s14",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-74-s14.mp3",
+   "seconds": 2.58,
+   "characters": 44
+  },
+  {
+   "id": "razgovor-75",
+   "text": "Dobila sam peticu iz likovnog!",
+   "speaker": "s14",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-75-s14.mp3",
+   "seconds": 2.14,
+   "characters": 30
+  },
+  {
+   "id": "razgovor-76",
+   "text": "Baterija mi je na dva posto, kao i ja.",
+   "speaker": "s15",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-76-s15.mp3",
+   "seconds": 3.15,
+   "characters": 38
+  },
+  {
+   "id": "razgovor-77",
+   "text": "Učit ću sutra. Majke mi, sutra.",
+   "speaker": "s15",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-77-s15.mp3",
+   "seconds": 2.58,
+   "characters": 31
+  },
+  {
+   "id": "razgovor-78",
+   "text": "Profesor kaže da imam potencijala. Negdje.",
+   "speaker": "s15",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-78-s15.mp3",
+   "seconds": 3.12,
+   "characters": 42
+  },
+  {
+   "id": "razgovor-79",
+   "text": "Daj da sjednemo, ne stoji mi se.",
+   "speaker": "s15",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-79-s15.mp3",
+   "seconds": 2.07,
+   "characters": 32
+  },
+  {
+   "id": "razgovor-80",
+   "text": "Treniram košarku, ali najviše klupu.",
+   "speaker": "s15",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-80-s15.mp3",
+   "seconds": 2.75,
+   "characters": 36
+  },
+  {
+   "id": "razgovor-81",
+   "text": "Nemoj nikom reći, ali dobila sam keca.",
+   "speaker": "s16",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-81-s16.mp3",
+   "seconds": 3.17,
+   "characters": 38
+  },
+  {
+   "id": "razgovor-82",
+   "text": "Tri poruke, i nijedna nije od njega!",
+   "speaker": "s16",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-82-s16.mp3",
+   "seconds": 2.65,
+   "characters": 36
+  },
+  {
+   "id": "razgovor-83",
+   "text": "Idemo se slikati, treba mi nova profilna!",
+   "speaker": "s16",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    8,
+    19
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-83-s16.mp3",
+   "seconds": 2.4,
+   "characters": 41
+  },
+  {
+   "id": "razgovor-84",
+   "text": "Sestra mi je opet uzela jaknu, možeš li vjerovati?",
+   "speaker": "s16",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-84-s16.mp3",
+   "seconds": 3.26,
+   "characters": 50
+  },
+  {
+   "id": "razgovor-85",
+   "text": "Čekaj, moram ti nešto ispričati, nećeš vjerovati!",
+   "speaker": "s16",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-85-s16.mp3",
+   "seconds": 3.29,
+   "characters": 49
+  },
+  {
+   "id": "razgovor-86",
+   "text": "Imam kontrolni iz hemije, gotova sam.",
+   "speaker": "s16",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-86-s16.mp3",
+   "seconds": 2.55,
+   "characters": 37
+  },
+  {
+   "id": "razgovor-87",
+   "text": "Bez brige, ja uvijek nešto smislim.",
+   "speaker": "s16",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-87-s16.mp3",
+   "seconds": 2.37,
+   "characters": 35
+  },
+  {
+   "id": "razgovor-88",
+   "text": "Sama sam ofarbala kosu. Vidi se, je li da?",
+   "speaker": "s16",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-88-s16.mp3",
+   "seconds": 2.96,
+   "characters": 42
+  },
+  {
+   "id": "razgovor-89",
+   "text": "Čekaju me trideset i dvije zadaće.",
+   "speaker": "s17",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-89-s17.mp3",
+   "seconds": 2.63,
+   "characters": 34
+  },
+  {
+   "id": "razgovor-90",
+   "text": "Dvadeset godina predajem, i još učim od đaka.",
+   "speaker": "s17",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-90-s17.mp3",
+   "seconds": 3.5,
+   "characters": 45
+  },
+  {
+   "id": "razgovor-91",
+   "text": "Čitajte djeci naglas, makar deset minuta.",
+   "speaker": "s17",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-91-s17.mp3",
+   "seconds": 3.38,
+   "characters": 41
+  },
+  {
+   "id": "razgovor-92",
+   "text": "Odlikaši i nemirni, sve su to moji đaci.",
+   "speaker": "s17",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-92-s17.mp3",
+   "seconds": 3.58,
+   "characters": 40
+  },
+  {
+   "id": "razgovor-93",
+   "text": "Uvijek mi ostane kreda na rukavu.",
+   "speaker": "s17",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-93-s17.mp3",
+   "seconds": 2.09,
+   "characters": 33
+  },
+  {
+   "id": "razgovor-94",
+   "text": "Bivši đaci mi se jave na ulici, to mi je najdraže.",
+   "speaker": "s17",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-94-s17.mp3",
+   "seconds": 4.11,
+   "characters": 50
+  },
+  {
+   "id": "razgovor-95",
+   "text": "Đacima je raspust kratak, a meni još kraći.",
+   "speaker": "s17",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-95-s17.mp3",
+   "seconds": 3.68,
+   "characters": 43
+  },
+  {
+   "id": "razgovor-96",
+   "text": "Svako dijete je u nečemu dobro, samo to treba naći.",
+   "speaker": "s17",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-96-s17.mp3",
+   "seconds": 3.38,
+   "characters": 51
+  },
+  {
+   "id": "razgovor-97",
+   "text": "Istu liniju vozim petnaest godina.",
+   "speaker": "s18",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-97-s18.mp3",
+   "seconds": 2.51,
+   "characters": 34
+  },
+  {
+   "id": "razgovor-98",
+   "text": "Svaku rupu na putu znam po imenu.",
+   "speaker": "s18",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-98-s18.mp3",
+   "seconds": 2.39,
+   "characters": 33
+  },
+  {
+   "id": "razgovor-99",
+   "text": "Red vožnje je red vožnje.",
+   "speaker": "s18",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-99-s18.mp3",
+   "seconds": 2.25,
+   "characters": 25
+  },
+  {
+   "id": "razgovor-100",
+   "text": "Zadnji stignem kući, prvi ustajem.",
+   "speaker": "s18",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-100-s18.mp3",
+   "seconds": 2.43,
+   "characters": 34
+  },
+  {
+   "id": "razgovor-101",
+   "text": "Putnici su mi dobri, samo svi hoće naprijed.",
+   "speaker": "s18",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-101-s18.mp3",
+   "seconds": 2.92,
+   "characters": 44
+  },
+  {
+   "id": "razgovor-102",
+   "text": "Autobus ne žuri. Zato i stigne.",
+   "speaker": "s18",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-102-s18.mp3",
+   "seconds": 2.47,
+   "characters": 31
+  },
+  {
+   "id": "razgovor-103",
+   "text": "Pauza mi je deset minuta, taman za kafu.",
+   "speaker": "s18",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-103-s18.mp3",
+   "seconds": 2.74,
+   "characters": 40
+  },
+  {
+   "id": "razgovor-104",
+   "text": "Studiram u Tuzli, putujem svaki dan.",
+   "speaker": "s19",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-104-s19.mp3",
+   "seconds": 3.09,
+   "characters": 36
+  },
+  {
+   "id": "razgovor-105",
+   "text": "Imam ispit u petak, ne spavam već dva dana.",
+   "speaker": "s19",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-105-s19.mp3",
+   "seconds": 3.06,
+   "characters": 43
+  },
+  {
+   "id": "razgovor-106",
+   "text": "Čitam u autobusu, tamo mi najbolje ide.",
+   "speaker": "s19",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-106-s19.mp3",
+   "seconds": 2.63,
+   "characters": 39
+  },
+  {
+   "id": "razgovor-107",
+   "text": "Radim vikendom, da imam za knjige.",
+   "speaker": "s19",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-107-s19.mp3",
+   "seconds": 2.44,
+   "characters": 34
+  },
+  {
+   "id": "razgovor-108",
+   "text": "Mama mi svako jutro spakuje ručak.",
+   "speaker": "s19",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-108-s19.mp3",
+   "seconds": 2.25,
+   "characters": 34
+  },
+  {
+   "id": "razgovor-109",
+   "text": "Još dvije godine, pa diploma, ako Bog da.",
+   "speaker": "s19",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-109-s19.mp3",
+   "seconds": 2.96,
+   "characters": 41
+  },
+  {
+   "id": "razgovor-110",
+   "text": "Izvinite, malo sam se zamislila.",
+   "speaker": "s19",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-110-s19.mp3",
+   "seconds": 2.22,
+   "characters": 32
+  },
+  {
+   "id": "razgovor-111",
+   "text": "Polako, sve u svoje vrijeme.",
+   "speaker": "s20",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-111-s20.mp3",
+   "seconds": 2.63,
+   "characters": 28
+  },
+  {
+   "id": "razgovor-112",
+   "text": "Zdravlje i mir u kući, više ne treba.",
+   "speaker": "s20",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-112-s20.mp3",
+   "seconds": 2.88,
+   "characters": 37
+  },
+  {
+   "id": "razgovor-113",
+   "text": "Komšija je preči od rodbine, tako su nas učili.",
+   "speaker": "s20",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-113-s20.mp3",
+   "seconds": 3.18,
+   "characters": 47
+  },
+  {
+   "id": "razgovor-114",
+   "text": "Četrdeset godina idem istim putem.",
+   "speaker": "s20",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-114-s20.mp3",
+   "seconds": 2.91,
+   "characters": 34
+  },
+  {
+   "id": "razgovor-115",
+   "text": "Unuka mi čita novine, oči me izdale.",
+   "speaker": "s20",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-115-s20.mp3",
+   "seconds": 2.78,
+   "characters": 36
+  },
+  {
+   "id": "razgovor-116",
+   "text": "Posadio sam dvije jabuke, nek ostane djeci.",
+   "speaker": "s20",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-116-s20.mp3",
+   "seconds": 3.04,
+   "characters": 43
+  },
+  {
+   "id": "razgovor-117",
+   "text": "Lijepa riječ ništa ne košta.",
+   "speaker": "s20",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-117-s20.mp3",
+   "seconds": 2.27,
+   "characters": 28
+  },
+  {
+   "id": "razgovor-118",
+   "text": "Tek smo se uselili, još su kutije svuda.",
+   "speaker": "s21",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-118-s21.mp3",
+   "seconds": 2.73,
+   "characters": 40
+  },
+  {
+   "id": "razgovor-119",
+   "text": "Radim u smjenama, pa ovako uhvatim predah.",
+   "speaker": "s21",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-119-s21.mp3",
+   "seconds": 3.62,
+   "characters": 42
+  },
+  {
+   "id": "razgovor-120",
+   "text": "Pomažem ocu oko kuće, on voli da je sve pod konac.",
+   "speaker": "s21",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-120-s21.mp3",
+   "seconds": 3.29,
+   "characters": 50
+  },
+  {
+   "id": "razgovor-121",
+   "text": "Nema žurbe, sve se stigne kad se hoće.",
+   "speaker": "s21",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-121-s21.mp3",
+   "seconds": 2.47,
+   "characters": 38
+  },
+  {
+   "id": "razgovor-122",
+   "text": "Rodila mi se kćerka, spavamo kako stignemo.",
+   "speaker": "s21",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-122-s21.mp3",
+   "seconds": 3.15,
+   "characters": 43
+  },
+  {
+   "id": "razgovor-123",
+   "text": "Ako šta zatreba, tu smo, slobodno reci.",
+   "speaker": "s21",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-123-s21.mp3",
+   "seconds": 2.83,
+   "characters": 39
+  },
+  {
+   "id": "razgovor-124",
+   "text": "Ne žalim se, kod kuće su svi zdravi.",
+   "speaker": "s21",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-124-s21.mp3",
+   "seconds": 2.32,
+   "characters": 36
+  },
+  {
+   "id": "razgovor-125",
+   "text": "Ima pite, sine, samo ti svrati.",
+   "speaker": "s22",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-125-s22.mp3",
+   "seconds": 2.87,
+   "characters": 31
+  },
+  {
+   "id": "razgovor-126",
+   "text": "A čije si ti dijete, da mi je znati?",
+   "speaker": "s22",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-126-s22.mp3",
+   "seconds": 2.58,
+   "characters": 36
+  },
+  {
+   "id": "razgovor-127",
+   "text": "Imam šestero unučadi, hvala Bogu.",
+   "speaker": "s22",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-127-s22.mp3",
+   "seconds": 2.78,
+   "characters": 33
+  },
+  {
+   "id": "razgovor-128",
+   "text": "Koljena me bole, ali srce me služi.",
+   "speaker": "s22",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-128-s22.mp3",
+   "seconds": 3.03,
+   "characters": 35
+  },
+  {
+   "id": "razgovor-129",
+   "text": "Čuvaj se propuha, sine, od njega sve zaboli.",
+   "speaker": "s22",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-129-s22.mp3",
+   "seconds": 3.22,
+   "characters": 44
+  },
+  {
+   "id": "razgovor-130",
+   "text": "Ne razumijem ti se ja u telefon, samo zeleno dugme.",
+   "speaker": "s22",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-130-s22.mp3",
+   "seconds": 3.32,
+   "characters": 51
+  },
+  {
+   "id": "razgovor-131",
+   "text": "Štrikam čarape, kome god zatrebaju.",
+   "speaker": "s22",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-131-s22.mp3",
+   "seconds": 2.61,
+   "characters": 35
+  },
+  {
+   "id": "razgovor-132",
+   "text": "Dobro je, sine, dok se ima s kim popričati.",
+   "speaker": "s22",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-132-s22.mp3",
+   "seconds": 2.9,
+   "characters": 43
+  },
+  {
+   "id": "razgovor-133",
+   "text": "Moj rahmetli je volio predveče prošetati.",
+   "speaker": "s22",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-133-s22.mp3",
+   "seconds": 2.8,
+   "characters": 41
+  },
+  {
+   "id": "razgovor-134",
+   "text": "Vozim od pet ujutro, kafa me drži.",
+   "speaker": "s23",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-134-s23.mp3",
+   "seconds": 2.85,
+   "characters": 34
+  },
+  {
+   "id": "razgovor-135",
+   "text": "Do Tuzle ti je dvadesetak minuta, ako nema kolone.",
+   "speaker": "s23",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-135-s23.mp3",
+   "seconds": 3.9,
+   "characters": 50
+  },
+  {
+   "id": "razgovor-136",
+   "text": "Svaki putnik zna bolji put od mene.",
+   "speaker": "s23",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-136-s23.mp3",
+   "seconds": 2.5,
+   "characters": 35
+  },
+  {
+   "id": "razgovor-137",
+   "text": "Semafor me mrzi, to ti je sigurno.",
+   "speaker": "s23",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-137-s23.mp3",
+   "seconds": 2.58,
+   "characters": 34
+  },
+  {
+   "id": "razgovor-138",
+   "text": "Naslušam se ja priča više od psihologa.",
+   "speaker": "s23",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-138-s23.mp3",
+   "seconds": 2.63,
+   "characters": 39
+  },
+  {
+   "id": "razgovor-139",
+   "text": "Gorivo gore, a cijena vožnje ista.",
+   "speaker": "s23",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-139-s23.mp3",
+   "seconds": 2.73,
+   "characters": 34
+  },
+  {
+   "id": "razgovor-140",
+   "text": "Sanjam krevet čim dođem na posao.",
+   "speaker": "s24",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-140-s24.mp3",
+   "seconds": 2.69,
+   "characters": 33
+  },
+  {
+   "id": "razgovor-141",
+   "text": "Žena kaže da hrčem, a ja spavam, pa ne znam.",
+   "speaker": "s24",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-141-s24.mp3",
+   "seconds": 3.56,
+   "characters": 44
+  },
+  {
+   "id": "razgovor-142",
+   "text": "Leđa mi znaju kad je ponedjeljak.",
+   "speaker": "s24",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-142-s24.mp3",
+   "seconds": 2.09,
+   "characters": 33
+  },
+  {
+   "id": "razgovor-143",
+   "text": "Samo da se kući izujem, i sretan sam čovjek.",
+   "speaker": "s24",
+   "tags": [
+    "talk"
+   ],
+   "hour": [
+    6,
+    24
+   ],
+   "weather": [],
+   "loudness": "normal",
+   "file": "voices/razgovor-143-s24.mp3",
+   "seconds": 3.21,
+   "characters": 44
+  }
+ ]
+}

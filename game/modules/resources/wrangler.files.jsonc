@@ -1,0 +1,8 @@
+{
+ // The files of the public game, laid out by "node pack.cjs --world". No program, only files.
+ "name": "zivinice-3d-files",
+ "compatibility_date": "2026-01-01",
+ "workers_dev": true,
+ "preview_urls": false,
+ "assets": {"directory": "../Deliverables/Files"}
+}

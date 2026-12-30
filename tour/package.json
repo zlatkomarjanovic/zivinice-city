@@ -1,0 +1,9 @@
+{
+  "name": "zivinice-tour",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "node test.cjs"
+  }
+}

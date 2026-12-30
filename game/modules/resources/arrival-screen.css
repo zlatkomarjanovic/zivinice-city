@@ -1,0 +1,43 @@
+#arrival{position:fixed;inset:0;isolation:isolate;z-index:50;color:white;background:#648994;font:500 15px Geist,system-ui,sans-serif;text-align:center}
+#arrival img,#arrival:before{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;opacity:0;transition:opacity .8s}
+#arrival img:first-child{transition-duration:.35s}
+#arrival:before{content:"";opacity:1;z-index:-1;background:linear-gradient(180deg,#16374710,#122d3c40 48%,#0b232934 65%,#082335bd),radial-gradient(ellipse 55% 31% at 50% 45%,#17313f66,transparent)}
+#slowStart{position:absolute;top:58%;left:0;right:0}
+#slowStart span{display:block;max-width:90vw;margin:0 auto 6px;font-size:14px;text-wrap:balance}
+#slowStart button{font:500 14px system-ui,sans-serif;color:#123249;background:white;border:0;border-radius:22px;padding:11px 16px;margin:4px;cursor:pointer}
+@media(max-height:480px){#arrival:has(#slowStart:not([hidden])) p{display:none}}
+#arrival div{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:min(28rem,73vw)}
+#arrival h1{position:absolute;bottom:100%;width:100%;margin:0 0 clamp(18px,4vh,38px);font:500 clamp(52px,min(15vw,11vh),116px)/1.16 'Playfair Display',Georgia,serif;letter-spacing:-.055em}
+#arrival progress{display:block;width:100%;height:4px;appearance:none;border:0;background:#ffffff59;border-radius:4px;overflow:hidden;color:white}
+#arrival progress::-webkit-progress-bar{background:none}
+#arrival progress::-webkit-progress-value{background:white;transition:width var(--finish,.18s)}
+#arrival progress::-moz-progress-bar{background:white}
+#arrival output{position:absolute;top:100%;left:0;width:100%;margin-top:14px;font-variant-numeric:tabular-nums;letter-spacing:.03em}
+#arrival p{position:absolute;bottom:max(6vh,env(safe-area-inset-bottom));margin:0 auto;left:0;right:0;width:min(35rem,85vw);font-size:clamp(15px,1.2vw,19px);line-height:1.46;text-wrap:balance}
+body.arriving:not(.primed)>:not(#arrival):not(#fileDesk):not(script):not(style):not(svg){visibility:hidden!important;pointer-events:none!important}
+body.arriving.primed #arrival{z-index:2147483646}
+body.arriving #fileDesk{z-index:2147483647}
+body.arriving #boot,body.early #boot:not(:has(button:not([hidden]))){display:none}
+body.early #boot:before{display:none}
+#travelDock{--cell:105px;--gap:1px;--shift:0px;position:fixed;display:flex;gap:var(--gap);left:50%;top:max(env(safe-area-inset-top),18px);transform:translateX(-50%);z-index:6;isolation:isolate;background:var(--chrome);border:1px solid var(--rim);backdrop-filter:var(--lens);border-radius:99px;padding:4px;font:530 12.5px/1 Geist,system-ui,sans-serif;color:#fff}
+#travelDock[data-active=fly]{--shift:calc(var(--cell) + var(--gap))}
+#travelDock[data-active=drive]{--shift:calc(2 * (var(--cell) + var(--gap)))}
+#travelDock :is(button,a,.dockLabel){background:transparent;font:inherit;display:flex;align-items:center;justify-content:center;gap:5px;height:37px;box-sizing:border-box;flex:none;width:var(--cell);border:0;border-radius:99px;color:inherit;cursor:pointer;padding:0;letter-spacing:-.015em}
+#travelDock #localHistory{width:38px}
+#travelDock .i{width:18px;height:18px;stroke:currentColor;stroke-width:1.65;fill:none;stroke-linecap:round;stroke-linejoin:round}
+#travelDock :is(button,a){transition:transform .16s}
+#travelDock :is(button,a):hover{transform:translateY(-1px)}
+#travelDock :is(button,a):active{transform:scale(.96)}
+#travelDock .dockSelection{position:absolute;top:4px;left:4px;width:var(--cell);height:37px;overflow:hidden;border-radius:99px;background:#fff;color:var(--blue);pointer-events:none;z-index:1;transform:translateX(var(--shift))}
+#travelDock .dockInk{display:flex;gap:var(--gap);width:max-content;transform:translateX(calc(-1 * var(--shift)))}
+#travelDock :is(.dockSelection,.dockInk){transition:transform .34s cubic-bezier(.22,.8,.24,1)}
+#travelDock :focus-visible{outline:2px solid white;outline-offset:1px}
+#travelDock[hidden],body:is(.joining,.historyView,.menuOpen,.cinema,.compare,.studio,.yard) #travelDock,body:has(dialog[open]) #travelDock{display:none!important}
+#travelDock kbd{font:550 10px/16px Geist,system-ui;min-width:16px;border-radius:5px;color:inherit;background:#ffffff21;letter-spacing:0}#travelDock .dockInk kbd{background:#007aff12}
+#travelDock #localHistory{color:inherit}
+#travelDock #localHistory:hover{background:#ffffff26}
+@media(pointer:coarse){#travelDock kbd{display:none}#travelDock :is(button,.dockLabel,.dockSelection){height:44px}}
+@media(max-width:600px){#travelDock{--cell:clamp(81px,26vw,102px);font-size:12px;top:max(10px,env(safe-area-inset-top))}#travelDock .i{width:16px;height:16px}}
+@media(max-width:400px){#travelDock{--cell:calc((100vw - 76px)/3)}#travelDock :is(button,.dockLabel){gap:3px;font-size:11px}#travelDock .i{width:15px;height:15px}}
+@media(max-width:370px){#travelDock{--cell:clamp(44px,19vw,65px)}#travelDock :is(button,.dockLabel){font-size:0;gap:0}#travelDock :is(button,.dockLabel) .i{width:20px;height:20px}}
+@media(prefers-reduced-motion:reduce){#arrival img,#arrival progress::-webkit-progress-value,#travelDock :is(button,a,.dockSelection,.dockInk){transition:none}}

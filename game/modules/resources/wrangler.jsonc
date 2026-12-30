@@ -1,0 +1,8 @@
+{
+ "name": "zivinice-3d",
+ "main": "worker.mjs",
+ "compatibility_date": "2026-01-01",
+ "assets": {"directory":"./dist","binding":"ASSETS","run_worker_first":["/meet/*"]},
+ "durable_objects":{"bindings":[{"name":"ROOMS","class_name":"WalkRoom"}]},
+ "migrations":[{"tag":"v1","new_sqlite_classes":["WalkRoom"]}]
+}

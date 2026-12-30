@@ -1,0 +1,44 @@
+// The controller only operates the pedals and steering. All vehicle movement,
+// traffic, collision detection, shadows and streaming are the actual game.
+const trial={start:0,previous:0,done:false,frames:[],high:[],peak:0,maxOffset:0,active:0,hidden:false}
+function laneAt(z){
+ for(let i=1;i<roadLine.length;i++){
+  const a=roadLine[i-1],b=roadLine[i]
+  if(a[1]>=z&&b[1]<=z)return a[0]+(b[0]-a[0])*(z-a[1])/(b[1]-a[1])+1.75
+ }
+ return NaN
+}
+function pilot(c){
+ if(!trial.start||trial.done)return [c.speed>1?-1:0,0]
+ const ahead=Math.max(9,c.speed*.77),offset=laneAt(c.z-ahead)-c.x
+ const err=Math.atan2(offset,ahead)-c.yaw
+ const turn=Math.max(-1,Math.min(1,4.2*Math.atan2(Math.sin(err),Math.cos(err))-.52*c.r))
+ return [Math.min(1,Math.max(-.4,(36-c.speed)*.55)),turn]
+}
+function measure(now,c,renderer,view,meter,town){
+ if(trial.done)return
+ if(!trial.start){trial.start=now;trial.previous=now;return}
+ const ms=now-trial.previous
+ trial.previous=now
+ const t=now-trial.start,kmh=3.6*c.speed,offset=Math.abs(laneAt(c.z)-c.x)
+ trial.peak=Math.max(trial.peak,kmh)
+ trial.maxOffset=Math.max(trial.maxOffset,offset)
+ trial.frames.push(ms)
+ if(kmh>=90&&offset<2.5){trial.high.push(ms);trial.active+=ms}
+ if(c.z>455&&t<35000&&offset<6)return
+ trial.done=true
+ function result(samples){
+  const n=samples.length,sec=samples.reduce((s,x)=>s+x,0)/1000
+  if(!n)return null
+  samples.sort((a,b)=>a-b)
+  const p=f=>+samples[Math.ceil(n*f)-1].toFixed(1)
+  return {fps:+(n/sec).toFixed(1),n,sec:+sec.toFixed(2),median:p(.5),p95:p(.95),p99:p(.99),worst:p(1),over50:samples.filter(d=>d>50).length}
+ }
+ const summary={startMs:Math.round(trial.start),m:Math.round(1165-c.z),maxKmh:Math.round(trial.peak),maxOffset:+trial.maxOffset.toFixed(2),crashes:c.crashes,visible:!trial.hidden,renderer:meter.title.split('\n')[0],width:view.status.width,height:view.status.height,canvas:[renderer.domElement.width,renderer.domElement.height],stream:!!town,all:result(trial.frames),fast:result(trial.high)}
+ const out=document.createElement('pre')
+ out.id='m18result';out.style.cssText='position:fixed;inset:10px auto auto 8px;max-width:90vw;white-space:pre-wrap;background:#111b;color:white;z-index:100000;padding:8px'
+ out.textContent=JSON.stringify(summary)
+ document.body.appendChild(out)
+ fetch('/report',{method:'POST',body:out.textContent}).catch(()=>{})
+}
+document.addEventListener('visibilitychange',()=>{if(trial.start&&document.hidden)trial.hidden=true})

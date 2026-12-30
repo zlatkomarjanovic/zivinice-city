@@ -1,0 +1,30 @@
+*{box-sizing:border-box}
+body{margin:0;font:500 14px system-ui;color:#14334b;background:#c9e6f8;touch-action:none;user-select:none}
+canvas{display:block;width:100vw;height:100dvh}
+header,footer{position:fixed;inset:20px 3vw auto;display:flex;align-items:center;justify-content:space-between;gap:8px}
+header>div,button,footer>div,aside{display:flex;align-items:center;gap:9px}
+header>div:first-child,button,footer>div:not(.touch),aside{background:#f8fcffed;border-radius:30px;padding:10px 16px;border:1px solid #fff9}
+button{font:inherit;color:inherit;cursor:pointer;touch-action:none}
+kbd,output{background:#0861ba;color:white;border-radius:5px;min-width:21px;padding:3px;text-align:center;font:600 12px system-ui}
+small{letter-spacing:.12em;font-size:10px}
+strong{font:italic bold 20px Georgia}
+footer{inset:auto 3vw 22px;font-variant-numeric:tabular-nums}
+b{font-size:24px;min-width:3ch;text-align:right}
+button:active,button:hover{background:#d9edff}
+.touch{display:none}
+@media(pointer:coarse),(max-width:640px){
+ .touch{display:flex}.touch button{height:54px;min-width:55px;justify-content:center;font-size:17px}
+ aside,small,kbd{display:none}
+ footer>div:first-child{position:absolute;bottom:64px}
+ header>div:first-child,button{padding:10px;font-size:12px}
+}
+nav{position:fixed;top:20px;left:50%;transform:translateX(-50%);display:flex;background:#f8fcffed;padding:3px;border-radius:40px}
+nav button{background:none;border:none;padding:8px 12px}
+nav button[aria-pressed=true]{background:#0861ba;color:white}
+nav kbd{background:#e6edf6;color:#14334b}
+body:not([data-mode=drive]) #camera,body[data-mode=drive] .extra,
+body[data-mode=walk] :is([data-key=KeyQ],[data-key=KeyE]),
+body[data-mode=fly] :is([data-key=Space],[data-key=ShiftLeft]){display:none}
+.touch.extra{position:absolute;right:0;bottom:64px}
+@media(max-width:985px){nav{top:80px}aside{font-size:12px}}
+@media(max-height:480px){header>div:first-child{display:none}header{justify-content:flex-end}nav{top:20px;left:3vw;transform:none}kbd{display:none}}

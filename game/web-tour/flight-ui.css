@@ -1,0 +1,42 @@
+body{height:1970vh;--button:#f5fcfbea;--ink:#14665e;--action:550 15px/1 Geist,system-ui,sans-serif}
+#stage #intro,#stage #sync,#stage #loader:not(:has(button)),#stage #places strong,#timeJump:after{display:none}
+#stage #loader:has(button){z-index:15;background:#13191f;border-radius:9px}
+#stage header{inset:max(14px,env(safe-area-inset-top)) 16px auto;display:flex;gap:8px}
+#stage header nav,#stage #places{gap:6px;align-items:center;display:flex;width:auto;margin:0;padding:0;border:none;background:none}
+#stage header nav :is(#walk,#timelines,#screen,#fly,#routeMap),#stage #places :is(button,select,a),#stage #routeMap,#specialBar button{
+ border-radius:10px;min-height:44px;height:44px;min-width:44px;padding:0 15px;border:1px solid #ffffffad;color:#1d4246;backdrop-filter:blur(14px);background:var(--button);font:var(--action);white-space:nowrap;cursor:pointer;align-items:center;justify-content:center
+}
+#stage header #places select{max-width:min(29vw,275px);appearance:none;padding-right:36px;background:var(--button) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23203c42' stroke-width='1.6'%3E%3Cpath d='m5 8 5 5 5-5'/%3E%3C/svg%3E") right 10px center/16px no-repeat}
+#stage header #places button{padding:0;font:400 28px/1 Arial}
+#stage #places #timeJump{display:none}
+#stage header nav #screen{padding:0;order:4}
+#stage #routeMap{width:auto;bottom:18px;right:16px;top:auto;overflow:visible}
+#stage #routeMap canvas{display:none}
+#stage #routeMap span{padding:0}
+#stage header :is(button,select):hover,#stage #routeMap:hover,#specialBar button:hover{color:var(--ink);border-color:#ffffff70}
+#stage header :is(button,select):focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+#stage #description{font:400 clamp(16px,1.32vw,22px)/1.43 'Segoe UI',sans-serif;text-wrap:pretty}
+#stage #title #region{color:#ebfffb;font:600 14px Geist,sans-serif;letter-spacing:.075em}
+#stage main{position:absolute;inset:auto auto max(9%,54px) 4.4%;width:min(495px,44vw);max-width:none;display:block;margin:0;pointer-events:none}
+#stage main #title,#stage main #description{position:static;max-width:100%;width:100%;margin:0}
+#stage main h1{max-width:100%;margin:8px 0 15px;font:550 clamp(36px,4.4vw,78px)/1.04 'Playfair Display',Georgia,serif;letter-spacing:-.04em;overflow-wrap:break-word}
+#stage::after,.away:not(.exploring) #stage::after,body.works #stage::after{background:linear-gradient(23deg,#090d15ca,transparent 47%)}
+#stage #panel,#stage dialog{background:#f7fbf9fa;border-radius:20px;color:#1d4246}
+#stage dialog :is(a,button,h2){color:#1d4246}
+#stage dialog h2{font:550 32px 'Playfair Display',serif}
+#stage dialog nav :is(a,button){font:var(--action)}
+#stage #timeList button{justify-content:flex-start;text-align:left;padding:12px;border-radius:9px;background:#ffffff0d;color:var(--ink)}
+#specialBar{position:absolute;display:flex;align-items:center;justify-content:center;gap:14px;bottom:14px;left:50%;transform:translateX(-50%);max-width:95vw;z-index:6;font:var(--action);white-space:nowrap}
+#specialBar input{width:min(45vw,420px);accent-color:var(--ink);cursor:ew-resize}
+#specialBar div{display:flex;color:#1d4246;gap:14px;align-items:center;background:var(--button);padding:0 14px;min-height:44px;border-radius:10px}
+body:is(.flying,.mill) #stage :is(header,#routeMap,footer),.flying #stage main,.flying #stage::after{display:none}
+.flying #stage{cursor:grab;touch-action:none}
+.flying #stage:active{cursor:grabbing}
+body.mill #stage main{bottom:100px;width:min(460px,44vw)}
+#stage #flyPad{position:absolute;bottom:72px;right:16px;display:grid;grid-template-columns:repeat(3,46px);gap:4px;z-index:7}
+#flyPad button{color:#1d4246;background:var(--button);width:46px;height:46px;border-radius:10px;touch-action:none;font:var(--action)}
+#stage #flyPad button:active{color:var(--ink)}
+@media(pointer:fine){#stage #flyPad{display:none}}
+@media(max-width:960px){#stage header{inset:10px 10px auto;flex-wrap:wrap}#stage header nav{margin-left:auto}#stage #routeMap{position:absolute;right:10px;bottom:10px}#stage header nav :is(#walk,#fly,#timelines,#screen,#routeMap),#stage header #places select{font-size:15px;padding-inline:10px}#stage header #places select{padding-right:29px;max-width:min(67vw,250px)}#stage main,body.mill #stage main{width:min(590px,89vw);bottom:85px}#stage #description{font-size:16px}#stage main h1{font-size:clamp(30px,7vw,50px)}#stage::after,.away:not(.exploring) #stage::after,body.works #stage::after{background:linear-gradient(0deg,#090d15de,transparent 55%)}}
+@media(max-width:715px){#stage header nav{margin:0;width:100%;justify-content:flex-start;gap:4px}#stage header nav #screen{position:absolute;top:0;right:0}#stage header #places select{max-width:calc(100vw - 175px)}#specialBar{gap:6px}#specialBar div{gap:6px;padding:0 10px}#specialBar button{padding:0 10px}#specialBar span{white-space:normal;font-size:14px}#stage #specialBar input{width:39vw}}
+@media(max-height:500px){#stage #description{font-size:14px}#stage main h1{font-size:30px}#stage #region{display:none}#stage main{bottom:22px;width:68vw}body.mill #stage main{bottom:70px}}

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="bs"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Živinice | BKC i Dvorana</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#121519;color:#f6f6f2;font:15px system-ui}main{margin:3vh auto;width:min(1120px,94vw)}
+h1{font:normal clamp(26px,4vw,46px) Georgia;margin:.4em 0}small{letter-spacing:.15em;color:#bec6cc}
+nav,.controls{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:14px 0}
+button,select,a{font:inherit;padding:.52em .95em;color:inherit;background:#23282e;border:1px solid #414950;border-radius:22px;cursor:pointer;text-decoration:none}
+button[aria-pressed=true]{color:#101718;background:#e6efef}input{flex:auto;accent-color:#f0e4d7}#scene{position:relative;aspect-ratio:16/9;overflow:hidden;background:#000;border-radius:12px;touch-action:none;cursor:ew-resize}
+img,video{width:100%;display:block}#scene img{position:absolute;inset:0;pointer-events:none;height:100%}
+#scene.compare img{width:200%;object-fit:fill}
+#scene.compare #b{left:-100%}#line{position:absolute;top:0;bottom:0;width:2px;background:white}
+p,output{color:#bdc6cc}output{min-width:72px;font-variant-numeric:tabular-nums}
+[hidden]{display:none!important}</style>
+<main><small>ŽIVINICE / 3D GAUSSIAN SPLATTING</small><h1>BKC i Gradska dvorana</h1>
+<nav id="nav"></nav>
+<video controls muted playsinline src="BKC-3DGS.mp4" poster="result/drone/render/0040.jpg"></video>
+<section id="scene" hidden><img id="a" alt="Referenca"><img id="b" alt="Render"><div id="line" hidden></div></section>
+<div class="controls" hidden><select id="choice" aria-label="Prikaz"></select><input type="range" min="0" value="0" id="seek" aria-label="Pomjeranje"><output></output></div>
+<p id="info"></p></main>
+<script>
+const $=id=>document.querySelector(id),video=$('video'),box=$('#scene'),choice=$('#choice'),slider=$('#seek'),info=$('#info')
+const sets=['drone','walk','flats'],names=['Dron','II ulica','Stambeni blok'],checks=[[25,43,57],[12,27,39],[2,5,8]]
+const sites=['Dvorana','BKC','Scena','II-ulica','Stanovi']
+const buttons=['Film','Putanja','Provjera','Blender','Splat iz Blendera']
+let mode
+buttons.forEach((v,i)=>{let b=document.createElement('button');b.textContent=v;b.onclick=()=>openMode(i);$('#nav').append(b)})
+function openMode(m){
+ mode=m;video.pause();video.hidden=m!==0;box.hidden=$('.controls').hidden=m===0
+ box.classList.toggle('compare',m===2);$('#a').hidden=$('#line').hidden=m!==2
+ Array.from($('#nav').children).forEach((b,i)=>b.setAttribute('aria-pressed',String(i===mode)))
+ choice.replaceChildren()
+ const labels=m===1?names:m===2?checks.flatMap((row,i)=>row.map(id=>names[i]+' / '+id)):sites
+ labels.forEach((s,i)=>choice.add(new Option(s,i)))
+ slider.max=m===1?239:m===2?100:23
+ slider.value=m===2?50:0
+ info.textContent=['Tri odvojene putanje iz stvarnih snimaka. Video bez zvuka, 20 sekundi.','Povuci za kretanje po renderovanoj putanji.','Povuci liniju. Lijevo je stvarni kadar izostavljen iz treninga. Desno je rekonstrukcija.','Sintetički prikaz modela u Blenderu. Položaji su procjene.','Zaseban 3DGS iz Blender rendera. Ovi uglovi nisu dokaz stvarnog izgleda.'][m]
+ if(m)draw()
+}
+function draw(){
+ const k=+choice.value,n=+slider.value,pad=(i,l=4)=>String(i).padStart(l,'0')
+ let url
+ if(mode===2){
+  url='result/'+sets[Math.floor(k/3)]+'/check-'+checks.flat()[k]+'.jpg'
+  $('#a').src=url;$('#b').style.clipPath='inset(0 0 0 '+(50+n/2)+'%)';$('#line').style.left=n+'%'
+ }else{
+  $('#b').style.clipPath='none'
+  url=mode===1?'result/'+sets[k]+'/render/'+pad(n)+'.jpg':mode===3?'synthetic/'+sites[k]+'/'+pad(n,2)+'.jpg':'result/synthetic/render/'+pad(24*k+n)+'.jpg'
+ }
+ $('#b').src=url;$('output').textContent=mode===2?n+'%':mode===1?(n+1)+' / 240':n*15+'°'
+}
+function drag(e){let r=box.getBoundingClientRect();slider.value=Math.round(slider.max*(e.clientX-r.left)/r.width);draw()}
+box.onpointerdown=e=>{box.setPointerCapture(e.pointerId);drag(e)}
+box.onpointermove=e=>{if(box.hasPointerCapture(e.pointerId))drag(e)}
+choice.onchange=slider.oninput=draw
+openMode(0)
+</script></html>

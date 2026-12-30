@@ -1,0 +1,88 @@
+#places{display:flex;align-items:center;background:rgba(13,27,42,.84);border:1px solid #ffffff26;border-radius:18px;color:white;font:14px system-ui}
+#places{padding:4px 8px 4px 16px;gap:6px}
+#places strong{font-weight:500;color:#ffd589;border-right:1px solid #ffffff36;padding-right:12px}
+#places select{appearance:auto;background:transparent;color:white;border:none;font:18px Georgia,serif;max-width:24vw;cursor:pointer}
+#places option{background:#142334;color:white;font:15px system-ui}
+#places button{background:none;color:inherit;min-width:40px;min-height:40px;border:none;cursor:pointer;padding:0}
+#places button{font:26px Georgia}
+#places button:hover{color:#ffd589}
+header #brand{display:none}
+#stage header{z-index:5}
+@media(max-width:760px){#places{background:rgba(13,27,42,.94)}#places select{min-width:0}#places strong{display:none}#places{padding:2px 4px;gap:0}#places select{font-size:15px;max-width:calc(90vw - 236px)}#places button{min-width:32px}#stage header{inset:16px 3% auto}}
+@media(max-width:480px){#stage header{flex-wrap:wrap;gap:6px}#places{width:100%}#places select{flex:1;max-width:calc(100% - 68px)}header nav{margin-left:auto}}
+
+#stage #loader:not(:empty){z-index:6}
+#loader button{background:transparent;border:0;color:white;cursor:pointer;min-height:40px}
+#routeMap{position:absolute;right:4.5%;bottom:6%;z-index:3;flex-direction:column;overflow:hidden;width:clamp(128px,12vw,184px);border:1px solid #ffffff50;background:#10262bd9;border-radius:20px;font:300 14px "DM Sans",sans-serif}
+#routeMap canvas{width:100%;height:auto;display:block}
+#routeMap span{padding:9px 0}
+:not(.ready)>#stage #routeMap,.exploring #routeMap,.comparison #routeMap{display:none}
+.returning #routeMap{top:16%;bottom:auto}
+#places{background:#132628b8;border-color:#ffffff38}
+#stage #description{font-family:"DM Sans",sans-serif;font-weight:300;line-height:1.48}
+body:not(.away) h1{font-size:clamp(48px,7.5vw,160px)}
+/* The opening globe reaches 26% of the viewport height to either side of centre. */
+@media(min-width:761px) and (min-aspect-ratio:1/1){
+ body:not(.away) #title{max-width:calc(42vw - 26vh)}
+ body:not(.away) h1{font-size:min(7.5vw,calc(8vw - 5vh),160px)}
+}
+body:not(.ready) #loader:not(:empty){font:300 15px "DM Sans",sans-serif;background:#10262bd9;border:1px solid #ffffff40;bottom:max(2.5%,env(safe-area-inset-bottom))}
+#stage #walk{font:300 16px "DM Sans",sans-serif;background:#102b2b66;border:1px solid #ffffff42}
+@media(max-width:960px){
+ #routeMap,.returning #routeMap{position:static;width:auto;font-size:14px;min-height:40px;padding:0 14px;border-radius:40px;pointer-events:auto}
+ #routeMap canvas{display:none}
+ #stage header{flex-wrap:wrap;gap:6px}
+ #stage #walk{font-size:14px;padding:0 16px;min-height:40px}
+ #places{width:100%;box-sizing:border-box}
+ #places select{flex:1;max-width:none}
+ #stage header nav{margin-left:auto}
+}
+@media(max-width:760px){body:not(.away) h1{font-size:13vw}}
+@media(max-height:520px){.away #stage h1{font-size:28px}.away #stage #description{font-size:14px;margin-top:4px}#stage header{inset:4px 2% auto}#stage #places{width:auto;max-width:50vw}#stage #places strong{display:none}}
+
+/* One direct link for the current place, plus the full index in the tour dialog. */
+#timelines,#timeJump,#timeList{font:300 15px/1.35 "DM Sans",system-ui,sans-serif}
+#timelines{min-height:46px;padding:0 20px;border:1px solid #ffffff42;background:#13262899;border-radius:40px}
+.exploring #timelines{display:none}
+#routeMap em{font-style:normal}
+#timeJump{position:relative;flex:none;gap:5px;min-width:58px;min-height:42px;color:#ffdfa9;font-size:13px;border-radius:14px}
+#timeJump svg{width:20px;height:20px;stroke:currentColor;stroke-width:1.7;fill:none;stroke-linecap:round;stroke-linejoin:round}
+#timeJump:after{content:"";position:absolute;right:3px;top:7px;width:5px;height:5px;border-radius:50%;background:#ffdfa9}
+#timeList{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px 12px}
+#timeList a{justify-content:flex-start;padding:10px 12px;gap:11px;min-height:46px;color:#fff;border-radius:14px}
+#timeList a:before{content:"";width:7px;height:7px;flex:none;border-radius:50%;background:#ffdfa9}
+#timeList a[aria-current]{background:#ffffff1c}
+#timeList a:focus-visible{outline-offset:0}
+@media(hover:hover){#timeList a:hover,#timeJump:hover{background:#ffffff21}#timelines:hover{background:#132628ce}}
+@media(max-width:960px){
+ #timelines{font-size:14px;padding:0 14px;min-height:42px}
+ #stage header nav{gap:7px}
+ #places select{min-width:0}
+ #places button{min-width:40px;min-height:44px}
+}
+@media(max-width:560px){
+ #timeList{grid-template-columns:1fr;gap:2px}
+ #timeList a{padding-inline:8px}
+ #panel:has(#timeList) h2{padding-right:30px;font-size:24px}
+ #timeJump{min-width:44px;min-height:44px}
+ #timeJump span,#routeMap em{display:none}
+ #stage header nav{width:100%;gap:5px;justify-content:flex-end}
+ #stage header nav :is(#walk,#routeMap,#timelines){font-size:13px;padding:0 12px;min-height:44px}
+}
+@media(max-height:520px) and (max-width:850px){
+ #stage #places{max-width:none;flex:1;min-width:0}
+ #stage header nav{width:auto}
+ #routeMap em,#timeJump span{display:none}
+ #timeJump{min-width:44px}
+}
+@media(max-height:520px) and (max-width:560px){#stage #places{flex-basis:100%}}
+.exploring #places{display:none}
+.away #stage main{color:white}
+body.works #stage::after{background:linear-gradient(90deg,#14191991,transparent 38%,transparent 64%,#11191991)}
+body.works #stage #description{opacity:1}
+body.works #stage h1{font-size:clamp(39px,5.1vw,95px);max-width:35vw;text-wrap:balance}
+@media(max-width:760px){
+ body.works #stage::after{background:linear-gradient(#12181c87,transparent 46%,#12181cac)}
+ body.works #stage h1{max-width:88vw;font-size:clamp(32px,8vw,49px)}
+ body.works #stage #description{font-size:clamp(14px,3.8vw,17px);top:49vh;width:95%;line-height:1.35}
+}

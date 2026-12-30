@@ -1,0 +1,92 @@
+@font-face{font-family:"DM Sans";src:url(DM-Sans-Light.ttf) format('truetype');font-weight:300;font-display:swap}
+@font-face{font-family:"Playfair Display";src:url(Playfair.ttf) format('truetype');font-display:swap}
+*{box-sizing:border-box}
+:root{--display:"Playfair Display",Georgia,serif;scrollbar-width:none}
+::-webkit-scrollbar{display:none}
+body{margin:0;color:#fff;background:#26373d;font:15px Arial,sans-serif;height:2650vh}
+#stage,#intro,#city{position:fixed;inset:0;width:100%;height:100%;border:0}
+#stage{background:linear-gradient(175deg,#397cb3,#8aa9d4 30%,#efb8b1 48%,#ffb46d 59%,#9d6550)}
+#city,#intro{pointer-events:none}#intro{transition:opacity .78s ease-out}
+#city,.ready #intro{opacity:0}
+.ready #city{opacity:1}
+[hidden]{display:none!important}
+button,a{color:inherit;background:none;cursor:pointer;border:0;font:inherit;text-decoration:none;padding:0;display:flex;align-items:center;justify-content:center}
+button:hover,a:hover{color:#fff}
+header{position:absolute;inset:4% 4.5% auto;display:flex;justify-content:space-between;align-items:center;pointer-events:none;z-index:2}
+header>*{pointer-events:auto}
+#brand{padding:2px 5px}
+header nav{display:flex;gap:12px;align-items:center}
+nav svg{width:19px;height:19px;stroke:currentColor;stroke-width:1.52;stroke-linecap:round;stroke-linejoin:round;fill:none}
+#walk,#switch,#loader:not(:empty),#guide:not(:empty),footer nav button{
+ font:normal 16px/1.15 var(--display);letter-spacing:.005em;border:0;border-radius:99px;
+ min-height:48px;padding:0 23px;color:#fff;gap:15px;background:transparent;
+}
+@media(max-width:435px){header nav #walk{font-size:13px;padding:0 11px;min-height:38px}}
+button:focus-visible,a:focus-visible{outline:1.5px solid currentColor;outline-offset:4px}
+#walk,footer nav button{text-decoration:none}
+
+#sync{position:absolute;bottom:10%;left:50%;opacity:0;transform:translateX(-50%);font:500 11px -apple-system,"Segoe UI",Arial,sans-serif;letter-spacing:.28em;text-transform:uppercase;pointer-events:none}
+#sync.done{animation:confirm 2.9s ease both}
+.exploring #sync,.away #sync{display:none}
+@keyframes confirm{
+ 0%{opacity:0;letter-spacing:.49em}
+ 23%,70%{opacity:1;filter:none;letter-spacing:.28em}
+ 100%{opacity:0;}
+}
+#stage::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#21132624,transparent 39%,transparent 60%,#291c3626);z-index:0}
+main,footer,#sync,#controls,#loader{z-index:1}
+.exploring #stage::after{display:none}
+#loader:not(:empty),#controls{position:absolute;bottom:6%;left:50%;transform:translateX(-50%);display:flex;gap:12px;align-items:center;white-space:nowrap}
+dialog{max-height:88dvh;overflow:auto;width:min(720px,92vw);padding:32px;color:#fffcf1;border:0;border-radius:26px;background:rgba(14,34,38,.96);}
+dialog::backdrop{background:#08171651}
+#close{position:absolute;right:20px;top:15px;font:28px var(--display);width:36px;height:36px}
+#panel button:hover,#panel button[aria-current],#close:hover{color:#ffda9c}
+#panel button{display:block;text-align:left;padding:7px 0;font:16px/1.22 var(--display);width:100%}
+#panel p{line-height:1.65}
+.atlas{display:grid;grid-template-columns:1.13fr 1fr;align-items:center;gap:27px}
+.atlas canvas{width:100%;border-radius:15px}
+h2{font:34px var(--display);margin:0 0 15px}
+main{color:#fff;position:absolute;left:5.3%;right:5.3%;display:flex;justify-content:space-between;align-items:center;top:40%;transform:translateY(-50%);pointer-events:none;opacity:0;transition:opacity .35s}
+small{font:500 10px Arial;letter-spacing:.19em;text-transform:uppercase}
+h1{font:normal clamp(62px,8.8vw,200px)/1 var(--display);letter-spacing:-.052em;margin:.13em 0 0 -.035em}
+#description{width:21%;font:normal clamp(17px,1.55vw,27px)/1.42 var(--display);max-width:340px;text-wrap:balance}
+.away main{top:auto;bottom:7%;transform:none;flex-direction:column;align-items:flex-start;max-width:620px}
+.away #description{margin:1em 0 0;position:static;width:100%;max-width:48ch;font:normal clamp(16px,1.2vw,21px)/1.53 var(--display);text-wrap:pretty}
+.away:not(.exploring) #stage::after{background:linear-gradient(25deg,#091112bb,transparent 48%),linear-gradient(#0817283b,transparent 24%)}
+footer p{margin:.8em 0 0;font:17px/1.44 var(--display);max-width:38ch}
+footer h2{margin-bottom:0}
+small{font-family:"Segoe UI",sans-serif}
+
+.away h1{font-size:clamp(42px,5vw,92px);max-width:53vw}
+.away #region{font-size:10px;letter-spacing:.19em}
+footer{position:absolute;bottom:0;left:0;width:100%;background:linear-gradient(transparent,#10233472 30%,#0a1928cc);color:#f6efe4;padding:clamp(55px,11vh,110px) 5.3% 28px;transform:translateY(100%)}
+.footGrid,.credits{display:flex;align-items:flex-start;justify-content:space-between;gap:24px}
+footer h2{margin-top:8px;font-size:clamp(40px,5vw,76px);letter-spacing:-.045em;line-height:1}
+footer nav{display:flex;gap:10px;align-self:end;margin-bottom:18px;font-size:14px}
+.credits{margin-top:3vh;font-size:12px;color:#fff}
+.exploring{overflow:hidden}
+.exploring main,.exploring footer{display:none}
+.playing #city{pointer-events:auto;touch-action:none}
+#guide:empty{display:none}
+#description,.away #description,footer p,#panel p{font-family:"DM Sans","Segoe UI",sans-serif;font-weight:300;opacity:.7;line-height:1.5}
+.away #description{max-width:45ch}
+@media(min-width:761px) and (max-aspect-ratio:5/4){h1{font-size:7.7vw}#description{width:24%}}
+@media(max-width:760px){
+ main{display:block;top:21%}h1{font-size:16vw}.away h1{max-width:100%}
+ #description{width:85%;font-size:17px;position:absolute;top:54vh}
+ .footGrid{display:block}footer nav{justify-content:space-between;font-size:13px}
+ .footGrid>div{grid-column:1/-1}
+ footer nav button{padding:10px 12px;font-size:12px}.credits{font-size:10px;gap:10px}
+ #guide{display:none}#walk{font-size:14px;padding:0 16px;gap:9px}
+ header nav{gap:7px}#brand svg{width:36px}
+ .away main{bottom:7%;max-width:90vw;top:auto}
+ .away h1{font-size:clamp(34px,8vw,51px)}
+ .away #description{width:100%;font-size:16px;position:static}
+ .atlas{grid-template-columns:1fr;gap:12px}.atlas canvas{max-height:205px;width:auto;max-width:100%;margin:auto}
+ dialog{padding:25px}footer p{font-size:15px}
+ footer nav button{min-height:40px}
+
+}
+@media(max-height:500px){footer{padding-block:14px}.credits{margin-top:16px}.footGrid{display:flex}footer nav{gap:8px}}
+
+@media(prefers-reduced-motion:reduce){#sync.done{animation:none}#intro{transition:none}}

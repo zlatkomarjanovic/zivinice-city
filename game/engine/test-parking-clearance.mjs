@@ -1,0 +1,25 @@
+import assert from 'node:assert/strict'
+import {parkingClearance} from './parking-clearance.mjs'
+const test=parkingClearance([{x:12.1,z:-8.5}]),van={x:2,z:5},compact={x:1.7,z:3.8}
+assert(!test(9.7,-8.5,Math.PI/2,van))
+assert(test(9.7,-8.5,Math.PI/2,compact))
+assert(test(9.7,-8.5,0,van))
+assert(!test(12,-8.5,0,compact))
+assert(test(0,0,0,van))
+const wall=parkingClearance([], (x,z)=>x>2.3)
+assert(!wall(0,0,Math.PI/2,van))
+assert(wall(0,0,Math.PI/2,compact))
+assert(wall(0,0,Math.PI/2,van,true))
+const fenced=parkingClearance([],null,[[9,-1,15,-1],[10,8,14,12]])
+assert(!fenced(12,1.5,0,van))
+assert(fenced(12,1.5,0,compact))
+assert(fenced(12,1.5,Math.PI/2,van))
+assert(!fenced(12,10,.32,compact))
+assert(fenced(10,12,Math.PI/4,compact))
+// A negative coordinate crosses zero after decoding from the compact decimetre grid.
+const packed=Buffer.alloc(8)
+;[-10,-45,10,-45].forEach((v,i)=>packed.writeInt16LE(v,2*i))
+const drive=parkingClearance([],()=>true,packed.toString('base64'))
+assert(drive(0,0,0,compact,false,true))
+assert(!drive(0,-2,0,{x:1.8,z:8},false,true))
+console.log('Oriented parking clearance, walls, underground bays, gates and shorter replacement OK')

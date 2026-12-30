@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="bs"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Prošetaj Živinicama | Živinice 360°</title>
+<style>
+/*HUD*/
+</style>
+<body>
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+<symbol id="mapIcon" viewBox="0 0 24 24"><path d="m3.5 6 5.5-2 6 2 5.5-2v14l-5.5 2-6-2-5.5 2zM9 4v14M15 6v14"/></symbol>
+<symbol id="pinIcon" viewBox="0 0 24 24"><path d="M19 10.2c0 4.3-4.2 8-7 10.8-2.8-2.8-7-6.5-7-10.8a7 7 0 0 1 14 0Z"/><circle cx="12" cy="10" r="2.4"/></symbol>
+<symbol id="i-walk" viewBox="0 0 24 24"><circle cx="13" cy="4.3" r="1.8"/><path d="m8.6 21 2.5-5.6-1.5-3.2 1-4.7 2.9.2 1.8 3 2.9 1.1M10.6 7.5 7.4 9.2l-.8 3M11.1 15.4l3 2 1.4 3.6"/></symbol>
+<symbol id="i-car" viewBox="0 0 24 24"><path d="m5 11 1.4-4.2A2 2 0 0 1 8.3 5.5h7.4a2 2 0 0 1 1.9 1.3L19 11M4.5 11h15A1.5 1.5 0 0 1 21 12.5V17H3v-4.5A1.5 1.5 0 0 1 4.5 11zM5.5 17v2M18.5 17v2M6.5 14H8M16 14h1.5"/></symbol>
+<symbol id="i-aerial" viewBox="0 0 24 24"><path d="M20.5 3.5 10.3 13.7M20.5 3.5l-6 17-4.2-6.8-6.8-4.2z"/></symbol>
+<symbol id="i-people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.3"/><path d="M3 19.5c0-3.3 2.6-5.4 6-5.4s6 2.1 6 5.4M15.7 4.9a3.3 3.3 0 0 1 0 6.2M17.6 14.5c2.1.7 3.4 2.5 3.4 5"/></symbol>
+<symbol id="i-more" viewBox="0 0 24 24"><path d="M4 7.5h8.5M17.5 7.5H20M4 16.5h2.5M11.5 16.5H20"/><circle cx="15" cy="7.5" r="2.3"/><circle cx="9" cy="16.5" r="2.3"/></symbol>
+<symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.9"/><path d="M12 3v1.8M12 19.2V21M3 12h1.8M19.2 12H21M5.6 5.6l1.3 1.3M17.1 17.1l1.3 1.3M5.6 18.4l1.3-1.3M17.1 6.9l1.3-1.3"/></symbol>
+<symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.3A8.3 8.3 0 1 1 9.7 4a6.6 6.6 0 0 0 10.3 10.3z"/></symbol>
+<symbol id="i-sunset" viewBox="0 0 24 24"><path d="M3 17h18M7.5 20.5h9M7 17a5 5 0 0 1 10 0M12 6v2.5M4.9 9.9l1.7 1.7M19.1 9.9l-1.7 1.7"/></symbol>
+<symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3.5c3.3 3.9 5.6 7 5.6 10.2a5.6 5.6 0 0 1-11.2 0c0-3.2 2.3-6.3 5.6-10.2z"/></symbol>
+<symbol id="i-rain" viewBox="0 0 24 24"><path d="M7.2 14a3.9 3.9 0 0 1-.4-7.8 5.4 5.4 0 0 1 10.3 1.3A3.3 3.3 0 0 1 17 14zM8.5 17.2l-1 2.8M12.7 17.2l-1 2.8M16.9 17.2l-1 2.8"/></symbol>
+<symbol id="i-fog" viewBox="0 0 24 24"><path d="M7.2 13.5a3.9 3.9 0 0 1-.4-7.8A5.4 5.4 0 0 1 17.1 7a3.3 3.3 0 0 1-.1 6.5zM4.5 17h11M8.5 20.2h11"/></symbol>
+<symbol id="i-snow" viewBox="0 0 24 24"><path d="M12 3v18M4.2 7.5l15.6 9M19.8 7.5l-15.6 9M9.7 4.9 12 6.8l2.3-1.9M9.7 19.1l2.3-1.9 2.3 1.9"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="m7 10 5 5 5-5"/></symbol>
+<symbol id="i-frame" viewBox="0 0 24 24"><path d="M4 8.5V6a2 2 0 0 1 2-2h2.5M15.5 4H18a2 2 0 0 1 2 2v2.5M20 15.5V18a2 2 0 0 1-2 2h-2.5M8.5 20H6a2 2 0 0 1-2-2v-2.5"/><circle cx="12" cy="10" r="2.2"/><path d="M8 16.5c0-4.5 8-4.5 8 0"/></symbol>
+<symbol id="i-hide" viewBox="0 0 24 24"><path d="M4 4l16 16M9.9 5.9A9 9 0 0 1 12 5.7c4.3 0 7.3 3 9 6.3a15 15 0 0 1-2.7 3.5M6.3 7.7A14 14 0 0 0 3 12c1.7 3.3 4.7 6.3 9 6.3a9 9 0 0 0 3.9-.9M10.2 10.2a2.6 2.6 0 0 0 3.6 3.6"/></symbol>
+<symbol id="i-full" viewBox="0 0 24 24"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></symbol>
+<symbol id="i-keys" viewBox="0 0 24 24"><rect x="2.5" y="6" width="19" height="12" rx="2"/><path d="M6.5 10h.01M10.2 10h.01M13.9 10h.01M17.5 10h.01M8 14.2h8"/></symbol>
+<symbol id="i-cube" viewBox="0 0 24 24"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9zM4 7.5l8 4.5 8-4.5M12 12v9"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6.5C10 5 7 4.5 3.5 4.8V18c3.5-.3 6.5.2 8.5 1.7 2-1.5 5-2 8.5-1.7V4.8C17 4.5 14 5 12 6.5zM12 6.5v13.2"/></symbol>
+<symbol id="i-yard" viewBox="0 0 24 24"><path d="M4 20h16M6 20v-7l4-2v-4h4l4 5v8M14 7V4M10 14.5h.01M14 14.5h.01"/></symbol>
+<symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="18.5" r="2"/><circle cx="18" cy="5.5" r="2"/><path d="M8 18.5h7.5a3.25 3.25 0 0 0 0-6.5h-7a3.25 3.25 0 0 1 0-6.5H16"/></symbol>
+<symbol id="i-sound" viewBox="0 0 24 24"><path d="M4 9.5v5h3.2L12 18.5v-13L7.2 9.5zM15.5 9.2a4 4 0 0 1 0 5.6M18 6.5a7.8 7.8 0 0 1 0 11"/></symbol>
+<symbol id="i-mute" viewBox="0 0 24 24"><path d="M4 9.5v5h3.2L12 18.5v-13L7.2 9.5zM16 9.5l5 5M21 9.5l-5 5"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="m6.5 6.5 11 11M17.5 6.5l-11 11"/></symbol>
+<symbol id="i-open" viewBox="0 0 24 24"><path d="M8 16 16 8M9.5 8H16v6.5"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5.5v13M5.5 12h13"/></symbol>
+<symbol id="i-minus" viewBox="0 0 24 24"><path d="M5.5 12h13"/></symbol>
+<symbol id="i-locate" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5.5"/><path d="M12 3v3.5M12 17.5V21M3 12h3.5M17.5 12H21"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></symbol>
+<symbol id="i-note" viewBox="0 0 24 24"><path d="M6 5h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-6.5L7 20.5V17H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2zM12 8.2v5.6M9.2 11h5.6"/></symbol>
+<symbol id="i-list" viewBox="0 0 24 24"><path d="M9 7h11M9 12h11M9 17h11M4.5 7h.01M4.5 12h.01M4.5 17h.01"/></symbol>
+</svg>
+<canvas tabindex="-1" id="world" aria-label="3D model Živinica za šetnju"></canvas><div class="float" id="pins"></div><div class="float" id="aim" hidden></div>
+<!-- The display of the game is built by street-hud.js. Here is only the round map as a button, the menu, and the old readouts that other parts still write to. -->
+<button id="locator" class="radar" aria-label="Otvori kartu grada" tabindex="-1"></button>
+<button id="touchMenu" aria-label="Meni"><svg class="i" aria-hidden="true"><use href="#i-list"/></svg></button>
+<div id="legacy" hidden>
+<canvas id="az" width="480" height="70" aria-label="Kompas"></canvas><canvas id="mini" width="516" height="286"></canvas><span id="compass">N</span><span id="street">Živinice</span><span id="sector"></span>
+<div id="pos"></div><div id="hints"><span id="lookHint"></span><span id="boost"></span><kbd id="extra"></kbd><span id="more"></span></div><button id="explore">Karta grada</button>
+<button id="weatherOpen" aria-label="Vrijeme" aria-expanded="false" aria-controls="weatherPanel"><svg class="i" aria-hidden="true"><use id="weatherNow" href="#i-sun"/></svg><span id="weatherName">Sunčano</span></button><button id="panelOpen" aria-label="Meni" aria-expanded="false" aria-controls="panel"></button>
+<div id="weatherPanel" hidden></div><div id="panel" hidden></div>
+</div>
+<section id="routePanel" class="glass" hidden aria-label="Šetnja kroz Živinice">
+ <div class="routeRow"><span class="sourceTag">MERAK VIDEO <b>01</b></span><select id="routeChapter" aria-label="Dio šetnje"></select><button id="routeMap" title="Ruta na karti (M)">Karta</button><button id="routeLeave" aria-label="Zatvori šetnju" title="Slobodno kretanje (Esc)"><svg class="i small" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+ <div class="routeRow"><button id="routePlay" title="Pusti ili pauziraj (T)">▶</button><output id="routeNow">00:09</output><input id="routeTime" type="range" aria-label="Vrijeme snimka u sekundama" min="0" max="2440.8" step="0.1"><span>40:41</span><select id="routeSpeed" aria-label="Brzina obilaska"><option value="1">1×</option><option value="2">2×</option><option value="5">5×</option><option value="15">15×</option></select></div>
+</section>
+<aside id="reviewTools" hidden>
+ <div id="reviewKeys" class="glass">
+  <button id="makeNote" title="Označi u sredini kadra (B)"><svg class="i" aria-hidden="true"><use href="#i-note"/></svg>Komentar <kbd>B</kbd></button>
+  <button id="listNotes" title="Pregled komentara (L)"><svg class="i" aria-hidden="true"><use href="#i-list"/></svg>Bilješke <strong id="noteCount">0</strong></button>
+ </div>
+ <span id="reviewAim"></span><span id="reviewStatus" class="glass" role="status" hidden></span>
+</aside>
+<dialog id="reviewPanel" aria-labelledby="reviewTitle">
+ <button id="leaveReview" class="close" aria-label="Zatvori komentare"><svg class="i" aria-hidden="true"><use href="#i-close"/></svg></button>
+ <h2 id="reviewTitle">Komentari</h2>
+ <div id="reviewMeta"></div>
+ <form id="editNote">
+  <textarea id="reviewBody" aria-label="Tekst komentara" placeholder="Šta treba popraviti na ovoj lokaciji?" rows="5" maxlength="1600" required></textarea>
+  <div class="reviewRow"><button type="button" id="showNotes">Sve bilješke</button><button class="primary" id="saveNote">Sačuvaj</button></div>
+ </form>
+ <div id="reviewLibrary" hidden><div class="reviewRow"><button id="openOnly">Otvoreno</button><button id="tackledOnly">Djelimično</button><button id="doneOnly">Završeno</button><button id="exportNotes">Izvezi JSON</button></div>
+ <div id="reviewCards"></div></div>
+ <div id="reviewError" role="alert"></div>
+</dialog>
+<div class="float glass" id="stick"><div></div></div>
+<dialog id="gameMenu" tabindex="-1" aria-labelledby="pauseTitle">
+<header><h2 id="pauseTitle"><span id="brand">Živinice</span></h2><p id="menuLocation"></p><p id="lockNotice" role="status" hidden></p><a href="/" id="tourReturn">Živinice 360°</a>
+<script>
+{
+ const stop=new URLSearchParams(location.search).get('tour')
+ if(/^(?:[0-9]|1[0-9])$/.test(stop))document.getElementById('tourReturn').href='/#stop-'+stop
+}
+</script></header>
+<nav id="menuNav" role="tablist" aria-label="Meni šetnje"><button id="continueGame">Nastavi</button><button role="tab" data-page="mapa" aria-controls="atlas">Mapa</button><button role="tab" data-page="lik" aria-controls="pageMe">Lik</button><button role="tab" data-page="igraci" aria-controls="pagePlayers">Posjetioci</button><button role="tab" data-page="igra" aria-controls="pageGame">Šetnja</button><button role="tab" data-page="grafika" aria-controls="pageLook">Grafika</button><button role="tab" data-page="okolina" aria-controls="pageWorld">Okolina</button><button role="tab" data-page="zvuk" aria-controls="pageSound">Zvuk</button><button role="tab" data-page="komande" aria-controls="about">Komande</button><button role="tab" data-page="pristup" aria-controls="pageEase">Pristupačnost</button></nav>
+<div id="menuPages">
+<section id="atlas" data-page="mapa" role="tabpanel" aria-label="Mapa"><div class="layout"><div class="places"><div class="find"><svg class="i" aria-hidden="true"><use href="#i-search"/></svg><input id="search" placeholder="Mjesto, firma ili ulica" aria-label="Pronađi mjesto ili ulicu"></div><div id="tabs"><button data-group="main" class="selected">Grad</button><button data-group="cross">Mostovi</button><button data-group="fuel">Pumpe</button><button data-group="streets">Ulice</button><button data-group="priority">Top 100</button><button data-group="highway">M-18</button><button data-group="industry">Industrija</button><button data-group="sites">100 mjesta</button></div><div id="places"></div></div><div class="chart"><div class="mapFrame"><canvas id="map" width="1200" height="900"></canvas><div id="zoomMap"><button id="zoomPlus" aria-label="Približi"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg></button><button id="zoomMinus" aria-label="Udalji"><svg class="i" aria-hidden="true"><use href="#i-minus"/></svg></button><button id="locateMap" aria-label="Moj položaj"><svg class="i" aria-hidden="true"><use href="#i-locate"/></svg></button></div></div>
+<div id="choice" hidden><span><b id="choiceName"></b><small id="choiceFar"></small></span><button id="choiceRoute" class="primary">Postavi rutu</button><button id="choiceGo">Idi odmah</button></div>
+<p id="note"><span>Klikni mjesto na karti ili u spisku. Povuci kartu, točkić približava. <button id="choiceOff" hidden>Ukloni rutu</button></span><span id="bottom"><a href="https://www.openstreetmap.org/copyright" target="_blank">© OpenStreetMap contributors</a></span></p></div></div></section>
+<section id="pageMe" data-page="lik" role="tabpanel" aria-label="Lik" hidden><h3 id="meName"></h3>
+<dl class="facts"><div><dt>Odjeća</dt><dd id="meOutfit"></dd></div><div><dt>Vozilo</dt><dd id="meCar"></dd></div><div><dt>Mjesto</dt><dd id="mePlace"></dd></div></dl>
+<div id="menuCharacter"></div>
+<button id="perspective" class="toggle" aria-pressed="true">Pogled iza leđa <kbd>V</kbd></button></section>
+<section id="pagePlayers" data-page="igraci" role="tabpanel" aria-label="Posjetioci" hidden><h3>U svijetu</h3><div id="playerList"></div><div id="netRow" class="pick"></div>
+<button id="multi" class="wide"><svg class="i" aria-hidden="true"><use href="#i-people"/></svg><span id="multilabel">Društvo</span></button><p class="quiet">Ovdje su ime, soba, poziv za prijatelje i izlazak iz sobe.</p></section>
+<section id="pageGame" data-page="igra" role="tabpanel" aria-label="Šetnja" hidden><h3>Kretanje</h3>
+<div id="mode" class="pick big" role="group" aria-label="Kako se krećeš"><button id="walk" class="selected" aria-pressed="true"><svg class="i" aria-hidden="true"><use href="#i-walk"/></svg><span>Pješice</span></button><button id="drive" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="#i-car"/></svg><span>Vožnja</span></button><button id="fly" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="#i-aerial"/></svg><span>Iz zraka</span></button></div>
+<div class="rows"></div><h3>Još</h3>
+<div class="grid" id="actions"><button id="routeStart"><svg class="i" aria-hidden="true"><use href="#i-route"/></svg><span>Vođena šetnja</span><kbd>T</kbd></button><button id="photo"><svg class="i" aria-hidden="true"><use href="#i-hide"/></svg><span>Sakrij prikaz</span><kbd>H</kbd></button><button id="full"><svg class="i" aria-hidden="true"><use href="#i-full"/></svg><span>Cijeli ekran</span></button><button id="models" hidden aria-label="Modeli"></button></div>
+<div id="flightRow" hidden class="quiet"><button id="routeLaunch" hidden>Vođena šetnja</button><span class="frames"><button id="frame3" title="Uporedi sa snimkom drona u 9:13">9:13</button><button id="frame1" title="Uporedi sa snimkom drona u 10:22">10:22</button><button id="frame2" title="Uporedi sa snimkom drona u 10:28">10:28</button></span></div></section>
+<section id="pageLook" data-page="grafika" role="tabpanel" aria-label="Grafika" hidden><div id="reloadRow" hidden><span>Neke izmjene čekaju da se grad ponovo učita.</span><button id="reloadNow" class="primary">Učitaj ponovo</button></div><div class="rows"></div><button id="settingsReset">Vrati početne postavke</button></section>
+<section id="pageWorld" data-page="okolina" role="tabpanel" aria-label="Okolina" hidden><p>Sat i godišnja doba · Shift + Tab</p><p id="worldLock" hidden>Promjene su vidljive samo tebi. Zajedničko vrijeme možeš vratiti u svakom trenutku.</p>
+<fieldset data-world><div id="clockBar" class="row"><div><b>Doba dana</b><output for="daytime" id="hour">15:38</output></div><input id="daytime" aria-label="Doba dana" type="range" min="0" max="1439" step="1" value="938"></div>
+<div class="row"><div><b>Brzo</b></div><div class="pick" id="weather"><button id="sunset" aria-pressed="false">Zalazak</button><button id="night" aria-pressed="false">Noć</button></div></div>
+<div class="row"><div><b>Vrijeme</b></div><div class="choices"><button id="weatherSunny" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="#i-sun"/></svg><span>Sunčano</span></button><button id="weatherRain" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="#i-rain"/></svg><span>Kiša</span></button><button id="weatherFog" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="#i-fog"/></svg><span>Magla</span></button><button id="weatherWinter" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="#i-snow"/></svg><span>Zima</span></button></div></div>
+<div class="row"><div><b>Godišnje doba</b></div><div class="pick"><button data-season="spring" aria-pressed="false">Proljeće</button><button data-season="summer" aria-pressed="false">Ljeto</button><button data-season="autumn" aria-pressed="false">Jesen</button><button data-season="winter" aria-pressed="false">Zima</button></div></div>
+<div class="row"><div><b>Sat svijeta</b><small id="worldSky"></small></div><button id="worldTime">Vrati na zajedničko vrijeme</button></div>
+<div class="row"><div><b>Vrijeme po godišnjem dobu</b></div><button id="weatherAuto" class="toggle" aria-pressed="true">Automatski</button></div>
+<label class="row"><span><b>Oblaci</b></span><input type="range" value="38.5" id="clouds" min="0" max="100"></label>
+<label class="row"><span><b>Mokre površine</b></span><input type="range" id="rain" min="0" max="100" value="42"></label>
+<div class="row"><div><b>Lokve</b></div><button id="water" class="toggle" aria-pressed="true">Lokve</button></div></fieldset></section>
+<section id="pageSound" data-page="zvuk" role="tabpanel" aria-label="Zvuk" hidden><div class="row"><div><b>Zvuk grada</b></div><button id="soundToggle" class="toggle" aria-pressed="true">Zvuk <kbd>U</kbd></button></div>
+<div class="row"><div><b>Glasnoća</b></div><input type="range" id="soundVolume" aria-label="Glasnoća" min="0" max="100" value="70"></div><div id="menuRadio"></div></section>
+<section id="about" data-page="komande" role="tabpanel" aria-label="Komande" hidden><dl class="keys"><div><dt><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></dt><dd>Kretanje i vožnja</dd></div><div><dt><kbd>Shift</kbd></dt><dd>Trčanje, brži let</dd></div><div><dt><kbd>Space</kbd></dt><dd>Skok ili preskok prepreke, ručna kočnica u autu</dd></div><div><dt><kbd>W</kbd><kbd>Space</kbd></dt><dd>Penjanje uz rub. A i D za pomak, S za silazak</dd></div><div><dt><kbd>F</kbd><kbd>C</kbd></dt><dd>Uđi u auto ili izađi</dd></div><div><dt><kbd>E</kbd></dt><dd>Razgovor i vrata</dd></div><div><dt><kbd>Desni klik</kbd></dt><dd>Meni posjetioca</dd></div><div><dt><kbd>Enter</kbd></dt><dd>Razgovor s posjetiocima</dd></div><div><dt><kbd>Točkić</kbd></dt><dd>Kamera bliže ili dalje</dd></div><div><dt><kbd>I</kbd><kbd>O</kbd></dt><dd>Sljedeći auto, vrata auta</dd></div><div><dt><kbd>X</kbd></dt><dd>Sirena u autu</dd></div><div><dt><kbd>J</kbd></dt><dd>Dron, Q i E dole i gore</dd></div><div><dt><kbd>M</kbd></dt><dd>Karta grada</dd></div><div><dt><kbd>Tab</kbd></dt><dd>Meni</dd></div><div><dt><kbd>Esc</kbd></dt><dd>Oslobodi miš</dd></div><div><dt><kbd>U</kbd></dt><dd>Historija lokacije</dd></div><div><dt><kbd>T</kbd></dt><dd>Vođena šetnja</dd></div><div><dt><kbd>H</kbd></dt><dd>Sakrij prikaz</dd></div><div><dt><kbd>R</kbd></dt><dd>U autu: radio, pa sljedeća stanica. Shift i R: prethodna</dd></div><div><dt><kbd>,</kbd><kbd>.</kbd></dt><dd>U autu: radio tiše i glasnije</dd></div><div><dt><kbd>V</kbd></dt><dd>Pješke: pogled iz očiju. U autu: pogled sa sjedišta</dd></div></dl>
+<p id="mouseHelp"></p>
+<section id="cameraSettings" aria-label="Postavke kamere">
+<div class="camTitle"><h3>Miš i kamera</h3><button id="cameraReset" type="button">Vrati kameru</button></div>
+<div class="camPair">
+<fieldset><legend>Pješice i u autu</legend>
+<label for="walk-speed">Osjetljivost<output id="walk-speed-value" for="walk-speed"></output></label>
+<input type="range" min="25" max="200" id="walk-speed">
+<label for="walk-smooth">Ublažavanje<output id="walk-smooth-value" for="walk-smooth"></output></label>
+<input type="range" min="0" max="60" id="walk-smooth">
+<label for="walk-motion">Pokret kamere<output id="walk-motion-value" for="walk-motion"></output></label>
+<input type="range" min="0" max="100" id="walk-motion">
+</fieldset>
+<fieldset><legend>Iz zraka</legend>
+<label for="fpv-speed">Osjetljivost<output id="fpv-speed-value" for="fpv-speed"></output></label>
+<input type="range" min="25" max="200" id="fpv-speed">
+<label for="fpv-smooth">Ublažavanje<output id="fpv-smooth-value" for="fpv-smooth"></output></label>
+<input type="range" min="0" max="60" id="fpv-smooth">
+<label for="fpv-motion">Pokret kamere<output id="fpv-motion-value" for="fpv-motion"></output></label>
+<input type="range" min="0" max="100" id="fpv-motion">
+</fieldset>
+</div>
+<p>0 ms prenosi miš bez ublažavanja. Pokret 0% drži horizont mirnim.</p>
+<label class="check"><input id="optics" type="checkbox" checked> Objektiv kamere i prilagodljiva rezolucija</label>
+<label class="check"><input id="bounce" type="checkbox" checked> Odbijeno dnevno svjetlo</label>
+</section><section class="prose" id="sources"><h3>Model i izvori</h3>
+<p>Top 100 selects buildings with dedicated models or estimated facades. M-18 includes footprints within 35 m of the centreline. Industry follows mapped land use. Map pins in 100 sites can refer to places without a dedicated 3D model. Road and industrial heights are estimates.</p>
+<p id="counts"></p><p id="stats"></p>
+<p>The Islamic Centre, city hall, bus station, Bingo, Bezistan and church use photo references. The schools, Bulevar, chapel, BKC and sports hall have individual models. Dimensions and details are approximate. Shop names reflect dated photos and listings. Store locations, current occupants and signs are unverified. Dimensions, other façades, roofs, greenery, shopfronts and street furniture are approximate. Traffic and pedestrians are simulated. Živinička kugla uses two views from Zlatko Marjanovic’s drone flight. The Konjuh model mixes earlier warehouses, a historic gate and newer cleared land. Some streets and buildings are missing or out of date. The model allows exploration across open ground and does not establish pedestrian access or a safe route.</p>
+<p><a target="_blank" href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors · ODbL</a> via Geofabrik, 16 Dec 2026. The embedded street and footprint database is available under <a target="_blank" href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a>. Additional detections from <a target="_blank" href="https://github.com/microsoft/GlobalMLBuildingFootprints">Microsoft Global ML Building Footprints</a> · <a target="_blank" href="https://cdla.dev/permissive-2-0/">CDLA Permissive 2.0</a>. Materials from <a target="_blank" href="https://polyhaven.com/license">Poly Haven · CC0</a>, including tree_small_02 and Kloofendal sky, and procedural façades.</p>
+<p>Shape of the land: GEDTM30 v1.1, OpenLandMap / OpenGeoHub, CC BY 4.0, changed.</p>
+<p>Terrain produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.</p>
+<p>Compare this location in <a id="gm" target="_blank">Google Maps</a> · <a id="ge" target="_blank">Google Earth</a> · <a id="sv" target="_blank">Street View where available</a>.</p></section><p class="quiet"><button id="help">Komande</button><button id="credits">Izvori</button></p><!--LICENSES--></section>
+<section id="pageEase" data-page="pristup" role="tabpanel" aria-label="Pristupačnost" hidden><div class="rows"></div></section>
+</div><footer><span><kbd>Tab</kbd> zatvori</span><span><kbd>← →</kbd> stranice</span><span><kbd>↑ ↓</kbd> izbor</span></footer>
+<div hidden><button id="openAtlas">Karta</button><button id="openCamera">Komande</button><button id="leaveMenu">Slobodan kursor</button></div>
+</dialog>
+<button class="glass float" id="showControls">Prikaži</button>
+<button id="handbrake" class="float glass">Ručna</button>
+<div id="streetNote" class="float glass" role="status" hidden></div><div id="speed" class="float glass" hidden><div id="law"><span id="speedSign" hidden></span></div><div class="dash"><strong id="kmh">0</strong><small>km/h</small><span id="slip"></span><span id="gear">D</span></div><div class="bar"><div id="velocity"></div></div></div>
+<dialog id="room" aria-labelledby="roomTitle"><button class="close" aria-label="Zatvori"><svg class="i" aria-hidden="true"><use href="#i-close"/></svg></button><h2 id="roomTitle">Posjetioci i soba</h2>
+<p id="connection" aria-live="polite">Samostalna šetnja.</p>
+<div class="roomActions"><button type="button" id="playWorld" aria-pressed="false">Zajednički svijet</button><button type="button" id="playSolo" aria-pressed="false">Prošetaj samostalno</button><button type="button" id="changeMe">Promijeni lik</button><button type="button" id="meetHere" disabled>Idi do posjetioca</button></div>
+<select aria-label="Koga posjetiti" id="friendList" hidden></select>
+<form id="session"><label>Kod sobe sa prijateljima<input id="code" maxlength="32" autocomplete="off" spellcheck="false" placeholder="8 do 32 slova ili brojke"></label>
+<div class="roomActions"><button class="primary" id="enterRoom">Uđi u sobu</button><button type="button" id="newCode">Novi kod</button><button type="button" id="invite">Kopiraj poziv</button></div></form>
+<p class="device">Drugi posjetioci vide tvoje ime, lik i gdje si u gradu. Ime i lik pamti samo ovaj preglednik.</p></dialog>
+<img id="photoRef" alt="Drone flight reference" hidden>
+<div id="comparison" class="float glass"><div class="row"><b><span id="sceneName">Živinička kugla</span> · <span id="compareTime"></span></b><button id="changeFrame">Switch frame</button></div><div class="row"><span>Drone</span><input id="compareRange" type="range" aria-label="Drone image coverage" min="0" max="100"><span>3D</span></div><div class="row"><small>Zlatko Marjanovic · Estimated match</small><button id="freeFly">Fly here</button><button class="primary" id="endCompare">Close</button></div></div>
+<section id="gallery" aria-label="Biblioteka 3D modela" hidden>
+<div id="orbitPad"></div>
+<div class="studioTop"><strong>ŽIVINICE <span>/</span> 3D MODELI</strong><input type="search" id="findModel" placeholder="Pronađi model" aria-label="Pronađi model" autocomplete="off"><span id="noModel" hidden>Nema rezultata</span><button id="galleryExit">Nazad u grad</button></div>
+<div class="studioBottom">
+<small id="series"></small>
+<div><button id="modelBack" aria-label="Prethodni model">‹</button><select id="modelList" aria-label="3D model"></select><button id="modelNext" aria-label="Sljedeći model">›</button></div>
+<div><button id="getFurther" aria-label="Udalji">−</button><button id="spin">Pauza</button><button id="getCloser" aria-label="Približi">+</button></div>
+</div>
+</section>
+<div id="boot" class="float"><b>Živinice</b><span>Učitavam grad…</span><small><a tabindex="-1" href="https://www.openstreetmap.org/copyright" target="_blank">© OpenStreetMap contributors</a></small></div>
+<script>window.WORLD=__PAYLOAD__</script><script>__APP__</script></body></html>

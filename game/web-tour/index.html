@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="bs">
+<meta charset="utf-8">
+<base href="/">
+<script>
+if(location.pathname==='/'&&(/^#room=[a-z0-9]{8,32}$/.test(location.hash)||['camera','view','library','room','aerial','note','walk','at'].some(key=>new URLSearchParams(location.search).has(key))))location.replace('/world'+location.search+location.hash)
+</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Živinice 3D · Grad iz zraka</title>
+<link rel="preload" href="Playfair.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="tour.css">
+<body>
+<div id="stage">
+<iframe id="city" title="Živinice u 3D" tabindex="-1"></iframe>
+<canvas id="intro" aria-hidden="true"></canvas>
+<header>
+<a href="#" id="brand" aria-label="Povratak na vodotoranj"><svg viewBox="0 0 64 64" width="57" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <circle cx="32" cy="22" r="16"/><ellipse cx="32" cy="22" rx="8.2" ry="16" stroke-width="1.55"/>
+ <path d="M16 22q16 5 32 0M19 13q13 5 26 0" stroke-width="1.6"/>
+ <path d="M29 38v10m6-10v8M5 44l8-5 10 4m18-2 9-5 9 5M5 49c16-9 19 8 36-1 8-4 12-4 18-1m-47 8c11-3 14 7 30 0 5-2 7-3 10-2"/></svg></a>
+<nav aria-label="Istraži grad">
+<button id="walk"><span>Prošetaj Živinicama</span></button>
+</nav>
+</header>
+<main><div id="title"><small id="region">Bosna i Hercegovina</small><h1>Živinice</h1></div><p id="description"></p></main>
+<footer inert aria-label="Kraj obilaska">
+ <div class="footGrid">
+  <div><small>Povratak na Konjuh</small><h2>Živinička kugla</h2><p>Iznad fabričkih hala završava se naš krug kroz Živinice.</p></div>
+  <nav aria-label="Informacije"><button id="about">O projektu</button><button data-stop="0">Na početak</button></nav>
+ </div>
+ <div class="credits"><span>Živinice 3D · Bosna i Hercegovina</span><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a></div>
+</footer>
+<div id="sync" role="status"></div>
+<div id="loader" role="status"></div>
+<div id="controls" hidden><span id="guide"></span><button id="switch">Vozi</button></div>
+<dialog aria-labelledby="panel"><button id="close" aria-label="Zatvori">×</button><div id="panel"></div></dialog>
+</div>
+<script src="tour.js"></script><script defer src="intro.js"></script>
+</body></html>

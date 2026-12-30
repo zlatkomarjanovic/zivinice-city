@@ -1,0 +1,63 @@
+// Keep the actual city decoder, textures, sun maps, new M4, physics and
+// highway profile in the smaller lab. No pedestrians, AI, UI or game effects.
+import {createCar} from '../../car-physics.js'
+import {highwayLevel} from '../../highway.js'
+import {streetFleet,useFleet,fleetModels,carLook} from '../../fleet.js'
+import {m4} from '../../m4.js'
+import {useKit} from '../../car-kit.js'
+import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js'
+const lengths=[0],loader=new GLTFLoader(),models=new Map()
+for(let j=1;j<roadLine.length;j++){
+ const [x,z]=roadLine[j-1],[u,v]=roadLine[j]
+ lengths.push(lengths[j-1]+Math.hypot(u-x,v-z))
+}
+function elevation(x,z){
+ for(let j=1;j<roadLine.length;j++)if(roadLine[j-1][1]>=z&&roadLine[j][1]<=z){
+  const t=(z-roadLine[j-1][1])/(roadLine[j][1]-roadLine[j-1][1])
+  return highwayLevel(lengths[j-1]+t*(lengths[j]-lengths[j-1]))+.135
+ }
+ return 0
+}
+for(const name of ['car_fleet','car_m4','car_wheel_m4f','car_wheel_m4r']){
+ const {scene:model}=await loader.loadAsync('/'+name+'.glb')
+ model.updateMatrixWorld(true);models.set(name,model)
+}
+const kit={models,has:n=>models.has(n),get:n=>n==='car_fleet'?models.get(n):(models.get(n).getObjectByName('LOD0')||models.get(n)).clone()}
+useKit(kit);useFleet(kit)
+const traffic=streetFleet(scene).moving
+const makes=fleetModels().filter(n=>n!=='police')
+const oncoming=makes.map((model,i)=>({look:carLook(42+i,model,[0x233e57,0xae2523,0xcdcdc8,0x444247][i%4]),z:1090-i*44}))
+function passCars(dt){
+ traffic.begin()
+ for(const o of oncoming){
+  if(trial.start)o.z+=dt*18
+  if(o.z>car.z+25||o.z<car.z-330)continue
+  const x=laneAt(o.z)-3.5
+  const a=Math.atan2(laneAt(o.z+1)-x-3.5,-1)
+  const p=traffic.pose
+  p.position.set(x,elevation(x,o.z),o.z)
+  p.rotation.set(0,-a,0,'YXZ')
+  traffic.add(p,(car.z-o.z)**2+12.25,o.look,false,0,o.z/.34,0,0)
+ }
+ traffic.end()
+}
+const vehicle=m4(),car=createCar({ground:elevation}),meter={title:'M18 lab / '+gl.getParameter(gl.getExtension('WEBGL_debug_renderer_info')?.UNMASKED_RENDERER_WEBGL||gl.RENDERER)}
+car.reset(607.9,1165,-.024)
+scene.add(vehicle.root)
+vehicle.root.visible=false
+await S.start(car.x,car.z,elevation(car.x,car.z)+3.4,car.yaw,-.19)
+let settling=0
+S.running=dt=>{
+ const steer=pilot(car)
+ car.step(dt,steer[0],steer[1])
+ const y=elevation(car.x,car.z),dx=Math.sin(car.yaw),dz=-Math.cos(car.yaw)
+ passCars(dt)
+ vehicle.root.position.set(car.x,y+car.airLift,car.z)
+ vehicle.root.rotation.set(0,-car.yaw,0)
+ vehicle.root.visible=true;vehicle.pose(car)
+ pose(car.x-7*dx,y+3.3,car.z-7*dz,car.yaw,-.19)
+ settling+=dt
+}
+function recordRoute(t){
+ if(settling>=2)measure(t,car,renderer,{status:{width:innerWidth,height:innerHeight}},meter,city)
+}

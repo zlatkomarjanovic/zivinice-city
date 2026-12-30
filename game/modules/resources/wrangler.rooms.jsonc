@@ -1,0 +1,10 @@
+{
+ "name": "zivinice-3d-rooms",
+ "main": "worker.mjs",
+ "compatibility_date": "2026-01-01",
+ "workers_dev": true,
+ "preview_urls": false,
+ "vars": {"GAME_ORIGIN": "https://zivinice-3d.vercel.app"},
+ "durable_objects": {"bindings": [{"name": "ROOMS", "class_name": "WalkRoom"}]},
+ "migrations": [{"tag": "v1", "new_sqlite_classes": ["WalkRoom"]}]
+}

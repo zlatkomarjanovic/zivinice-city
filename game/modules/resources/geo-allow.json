@@ -1,0 +1,26 @@
+{
+"note":"Known findings that are right as they are. ids, max (highest accepted value), near [x,z,radius], files. Every row needs a reason. Approved landmarks belong here, they are never moved to please a check.",
+"rows":[
+{"check": "R2 R3 R4", "ids": ["fuel.js"], "near": [-3.5, 70, 5], "max": 0.8, "reason": "Pink IN VIVO: the pump island stands where the walk film shows it, the mapped drive 1072 cuts its corner."},
+{"check": "B1", "ids": ["198669896", "walk-bulevar.js"], "max": 170, "reason": "Shop row on Sebilj court: the modelled arcade is a second collision part inside the outline of the same mapped building."},
+{"check": "B1", "ids": ["walk-bulevar.js"], "files": ["walk-bulevar.js"], "max": 10, "reason": "Shop rows on Sebilj court: two collision parts of one L-shaped row meet at the corner."},
+{"check": "H1", "ids": ["944848383"], "max": 3.35, "reason": "Stands against the raised Limex frontage (#49, a human correction). Level now, its west corner is in the slope."},
+{"check": "H1", "ids": ["944848382"], "max": 1.4, "reason": "Stands against the raised Limex frontage (#49, a human correction). Level now, its west corner is in the slope."},
+{"check": "B1", "ids": ["198669875", "prayer-hall.js"], "max": 86, "reason": "Islamski centar: the prayer hall is a separate walk-in part inside the outline of the approved mosque complex. One building, two collision parts."},
+{"check": "B1", "ids": ["prayer-hall.js"], "files": ["prayer-hall.js"], "max": 32, "reason": "Islamski centar: two collision parts of the same hall."},
+{"check": "B1", "ids": ["238691708", "-53401"], "max": 27, "reason": "Markanova: internal stair core of the modelled block, a second collision part inside the first."},
+{"check": "B1", "ids": ["238691708", "238691709"], "max": 43, "reason": "Markanova: the modelled outline (drone survey) covers a part of the small mapped addition 238691709."},
+{"check": "B1", "ids": ["238691708", "238691710"], "max": 33, "reason": "Markanova: internal stair core of the modelled block, a second collision part inside the first."},
+{"check": "B1", "ids": ["238691709", "238691710"], "max": 3, "reason": "Markanova: stair core of the modelled block reaches into the small mapped addition."},
+{"check": "B1", "ids": ["198669879", "culture.js"], "max": 0.5, "reason": "BKC: the collision of the shop front reaches into the wall behind it."},
+{"check": "B1", "ids": ["944701802", "culture.js"], "max": 0.25, "reason": "BKC: the collision of the modelled part touches the neighbouring wall."},
+{"check": "B1", "ids": ["walk-end.js"], "files": ["walk-end.js"], "max": 2, "reason": "Two collision parts of one modelled building at the end of the surveyed walk."},
+{"check": "B1", "ids": ["238961863", "walk-end.js"], "max": 0.3, "reason": "Surveyed walk: a modelled part stands against the mapped house."},
+{"check": "B1", "ids": ["198669880", "238982419"], "max": 0.12, "reason": "School: the mapped building and the wing added by schools.js share a wall."},
+{"check": "B1", "ids": ["fuel.js"], "files": ["fuel.js"], "max": 0.45, "reason": "Fuel station: shop, canopy post and kiosk are parts of one model."},
+{"check": "R4", "ids": ["path"], "near": [60, -310, 115], "max": 190, "reason": "The paving of the centre square is one sheet that runs on under the buildings standing on it. It lies below their floors."},
+{"check": "S1", "ids": ["944706714"], "max": 110, "reason": "Konjuh: remains of the demolished part (konjuh.md), an open site on purpose. The low walls are drawn, the area can be walked."},
+{"check": "S2", "ids": ["238958083"], "reason": "Autobuska stanica: drawn by landmark-sites.js from the kit model, which is a stand-in box in the replay."},
+{"check": "S2", "ids": ["238959778"], "reason": "Bezistan: drawn by landmark-sites.js from the kit model, which is a stand-in box in the replay."},
+{"check": "D1", "ids": ["238953781"], "max": 1, "reason": "passage.js splits this block at the approved passage. Both halves keep the map id."}
+]}

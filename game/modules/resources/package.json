@@ -1,0 +1,34 @@
+{
+  "name": "zivinice-3d",
+  "private": true,
+  "version": "0.17.0",
+  "description": "Živinice Blender scene and local street viewer",
+  "scripts": {
+    "build": "node pack.cjs",
+    "start": "node host.mjs",
+    "test": "python check.py",
+    "test:city": "node test-net.mjs && node test-net-people.mjs && node test-look.mjs && node test-ui.mjs && node test-hud.mjs && node test-hud-route.mjs && node test-motion.mjs && node test-player.mjs && node test-gait.mjs && node test-parkour.mjs && node test-body.mjs && node test-walkers.mjs && node test-parish-entry.mjs && node test-fixtures.mjs && node test-light-selection.mjs && node test-lamp-field.mjs && node test-sun.mjs && node test-world-clock.mjs && node test-sky.mjs && node test-weather.mjs && node test-sound.mjs && node test-scale.mjs && node test-visibility.mjs && node test-surfaces.mjs && node test-foliage.mjs && node test-nature.mjs && node test-driving.mjs && node test-bridges.mjs && node test-shoulders.mjs && node test-schools.mjs && node test-passage.mjs && node test-street.mjs && node test-street-batches.mjs && node test-city.mjs && node test-church.mjs && node test-station.mjs && node test-urban.mjs && node test-vehicle.mjs && node test-mobility.mjs && node test-residence.mjs && node test-sites.mjs && node test-east.mjs && node test-culture.mjs && node test-park-layout.mjs && node test-rivers.mjs && node test-konjuh.mjs && node test-elvisa.mjs && node test-review.mjs && node test-walk.mjs && node test-walk-start.mjs && node test-walk-bulevar.mjs && node test-walk-end.mjs && node test-pijaca.mjs && node test-aden.mjs && node test-walk-school.mjs && node test-markanova.mjs && node test-geofix.mjs && node test-fleet.mjs && node test-player-car.mjs && node test-kerb-cars.mjs && node test-people-pose.mjs && node test-people-face.mjs && node test-people-talk.mjs && node test-crowd.mjs && node test-road-marks.mjs && node test-light.mjs && node test-shadow.mjs && node test-mosque.mjs && node test-court-buildings.mjs && node test-brick-paving.mjs && node test-district-kit.mjs && node test-openings.mjs && node test-konjuh-hotel.mjs && node test-konjuh-park.mjs && node test-kugla.mjs && node test-lily.mjs && node test-bingo.mjs && node test-cars.mjs && node test-engine-sound.mjs && node test-break.mjs && node test-ragdoll.mjs && node test-combat.mjs && node test-street-game.mjs && node test-doors.mjs && node test-dialogue.mjs && node test-folk-talk.mjs && node test-folk-panel.mjs && node test-folk-street.mjs && node test-people-ui.mjs && node test-room-kinds.mjs && node test-rooms-kinds.mjs && node test-room-enter.mjs && node test-room-live.mjs",
+    "test:kept": "node test-preserved.mjs",
+    "test:geo": "node geo-check.mjs",
+    "walk": "node export-walk.mjs",
+    "comments": "node review-list.mjs",
+    "rooms": "node test-room.mjs",
+    "preview": "wrangler dev --local --ip 127.0.0.1"
+  },
+  "dependencies": {
+    "cannon-es": "^0.20.0",
+    "esbuild": "0.28.2",
+    "jolt-physics": "1.1.2",
+    "meshoptimizer": "1.3.0",
+    "recast-navigation": "0.44.0",
+    "three": "0.180.0",
+    "ws": "^8.23.3"
+  },
+  "devDependencies": {
+    "@napi-rs/canvas": "^1.2.1",
+    "ara3d": "0.30.0",
+    "ara3d-data": "1.3.1",
+    "wrangler": "^4.175.0"
+  },
+  "type": "module"
+}

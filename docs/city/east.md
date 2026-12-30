@@ -1,0 +1,7 @@
+# Oslobođenja east block
+
+The model follows the September 2025 Google Street View observation made in the built-in browser during this review. The viewing position was approximately x 196, z −304, looking towards the site from Oslobođenja. The observed features were a blank cream west flank, six upper storeys over retail, four bands of balconies, light railings and roller blinds, dark brown accents around the entrance, and a dark metal attic. No Google imagery was embedded in the project.
+
+[OSM way 835820096](https://www.openstreetmap.org/way/835820096) identifies an apartment building at this site. The exported footprint at index 648 lies farther back from the street. The replacement extends south towards the street and uses the neighbouring construction site's local axes. The new entrance is near x 237.18, z −337.98. Exact dimensions, rear and east windows, balcony contents, paving, parking occupancy and most finishes are estimates. The two projecting signs use neutral motifs. The tenant names remain unverified.
+
+The proposed west edge leaves 2.73 m to the construction lot. A check against the exported map found 1.53 m clear of the service road to the rear. The parking apron leaves 1.62 m to the edge of Oslobođenja. Run `node test-east.mjs` from Source to check suppression of the former shell, the camera ray, finite geometry, car positions, culling and the untouched road and path buffers.

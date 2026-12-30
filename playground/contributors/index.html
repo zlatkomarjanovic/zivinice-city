@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="bs">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Živinice 3D | Probna vožnja</title>
+<link rel="stylesheet" href="demo.css">
+<script type="importmap">
+{"imports":{"three":"../node_modules/three/build/three.module.js","three/addons/":"../node_modules/three/examples/jsm/"}}
+</script>
+<canvas id="scene" aria-label="Probna staza u dolini"></canvas>
+<header>
+ <div><strong>Živinice</strong> <small>POLIGON</small></div>
+ <div>
+  <button id="camera"><kbd>V</kbd> <span>Vanjska kamera</span></button>
+  <button id="reset"><kbd>R</kbd> Na start</button>
+ </div>
+</header>
+<nav aria-label="Način kretanja">
+ <button data-mode="walk"><kbd>Z</kbd> Šetnja</button>
+ <button data-mode="fly"><kbd>J</kbd> Let</button>
+ <button data-mode="drive"><kbd>F</kbd> Vožnja</button>
+</nav>
+<footer>
+ <div><b id="speed">0</b> km/h <output id="gear">1</output></div>
+ <aside id="guide">W A S D &nbsp; Vožnja &nbsp; · &nbsp; Space &nbsp; Ručna</aside>
+ <div class="touch"><button data-key="KeyA" aria-label="Lijevo">←</button><button data-key="KeyD" aria-label="Desno">→</button></div>
+ <div class="touch"><button data-key="KeyS" id="back">Koči</button><button data-key="KeyW" id="forward">Gas</button></div>
+ <div class="touch extra">
+  <button data-key="Space">Skok</button>
+  <button data-key="ShiftLeft">Trk</button>
+  <button data-key="KeyQ">Niže</button>
+  <button data-key="KeyE">Više</button>
+ </div>
+</footer>
+<script type="module" src="demo.js"></script>
+</html>

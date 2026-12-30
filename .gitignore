@@ -1,0 +1,14 @@
+node_modules/
+.build/
+dist/
+.env*
+.dev.vars*
+*.key
+*.pem
+*.log
+*.bundle
+.vercel/
+.wrangler/
+__pycache__/
+game/modules/resources/dzeno-kud.webp
+game/modules/resources/nesib-cast.webp

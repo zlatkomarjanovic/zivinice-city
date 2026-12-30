@@ -1,0 +1,16 @@
+{
+  "name": "zivinice-gameplay",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/test-*.mjs",
+    "test:movement": "node --test tests/test-motion*.mjs tests/test-sprint.mjs tests/test-parkour.mjs tests/test-pedestrian-motion.mjs",
+    "test:drive": "node --test tests/test-driv*.mjs tests/test-cockpit.mjs",
+    "start": "node serve.mjs"
+  },
+  "engines": {"node": ">=22.12.0"},
+  "dependencies": {
+    "three": "0.180.0"
+  }
+}
