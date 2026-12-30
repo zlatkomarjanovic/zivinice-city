@@ -1,0 +1,1973 @@
+[
+  {
+    "path": "tree/tree_apple_a.glb",
+    "bytes": 1300848,
+    "images": 4
+  },
+  {
+    "path": "tree/tree_apple_b.glb",
+    "bytes": 1263300,
+    "images": 4
+  },
+  {
+    "path": "tree/tree_beech_a.glb",
+    "bytes": 1335704,
+    "images": 4
+  },
+  {
+    "path": "tree/tree_beech_b.glb",
+    "bytes": 1257848,
+    "images": 4
+  },
+  {
+    "path": "tree/tree_birch_a.glb",
+    "bytes": 1251888,
+    "images": 4
+  },
+  {
+    "path": "tree/tree_birch_b.glb",
+    "bytes": 1178128,
+    "images": 4
+  },
+  {
+    "path": "tree/tree_birch_c.glb",
+    "bytes": 1274932,
+    "images": 4
+  },
+  {
+    "path": "tree/tree_cypress_a.glb",
+    "bytes": 2234176,
+    "images": 6
+  },
+  {
+    "path": "tree/tree_juniper_a.glb",
+    "bytes": 1402136,
+    "images": 4
+  },
+  {
+    "path": "tree/tree_linden_a.glb",
+    "bytes": 1445740,
+    "images": 4
+  },
+  {
+    "path": "tree/tree_linden_b.glb",
+    "bytes": 1249532,
+    "images": 4
+  },
+  {
+    "path": "tree/tree_linden_c.glb",
+    "bytes": 1396708,
+    "images": 4
+  },
+  {
+    "path": "tree/tree_maple_a.glb",
+    "bytes": 1409704,
+    "images": 4
+  },
+  {
+    "path": "tree/tree_maple_b.glb",
+    "bytes": 1271644,
+    "images": 4
+  },
+  {
+    "path": "tree/tree_maple_c.glb",
+    "bytes": 1422896,
+    "images": 4
+  },
+  {
+    "path": "tree/tree_oak_a.glb",
+    "bytes": 1865468,
+    "images": 4
+  },
+  {
+    "path": "tree/tree_oak_b.glb",
+    "bytes": 1661796,
+    "images": 4
+  },
+  {
+    "path": "tree/tree_oak_c.glb",
+    "bytes": 1834560,
+    "images": 4
+  },
+  {
+    "path": "tree/tree_parkplane_a.glb",
+    "bytes": 1827620,
+    "images": 4
+  },
+  {
+    "path": "tree/tree_pine_a.glb",
+    "bytes": 1604072,
+    "images": 4
+  },
+  {
+    "path": "tree/tree_pine_b.glb",
+    "bytes": 1534916,
+    "images": 4
+  },
+  {
+    "path": "tree/tree_plane_a.glb",
+    "bytes": 1612352,
+    "images": 4
+  },
+  {
+    "path": "tree/tree_plane_b.glb",
+    "bytes": 1566512,
+    "images": 4
+  },
+  {
+    "path": "tree/tree_plane_c.glb",
+    "bytes": 1629988,
+    "images": 4
+  },
+  {
+    "path": "tree/tree_plum_a.glb",
+    "bytes": 1322100,
+    "images": 4
+  },
+  {
+    "path": "tree/tree_plum_b.glb",
+    "bytes": 1287716,
+    "images": 4
+  },
+  {
+    "path": "tree/tree_poplar_a.glb",
+    "bytes": 1500052,
+    "images": 4
+  },
+  {
+    "path": "tree/tree_poplar_b.glb",
+    "bytes": 1467248,
+    "images": 4
+  },
+  {
+    "path": "tree/tree_redplum_a.glb",
+    "bytes": 1246956,
+    "images": 4
+  },
+  {
+    "path": "tree/tree_spruce_a.glb",
+    "bytes": 1977300,
+    "images": 4
+  },
+  {
+    "path": "tree/tree_spruce_b.glb",
+    "bytes": 1877428,
+    "images": 4
+  },
+  {
+    "path": "tree/tree_spruce_c.glb",
+    "bytes": 2008752,
+    "images": 4
+  },
+  {
+    "path": "tree/tree_thuja_a.glb",
+    "bytes": 2195064,
+    "images": 6
+  },
+  {
+    "path": "tree/tree_thuja_b.glb",
+    "bytes": 2151868,
+    "images": 6
+  },
+  {
+    "path": "tree/tree_walnut_a.glb",
+    "bytes": 1291372,
+    "images": 4
+  },
+  {
+    "path": "tree/tree_walnut_b.glb",
+    "bytes": 1142100,
+    "images": 4
+  },
+  {
+    "path": "tree/tree_willow_a.glb",
+    "bytes": 1721124,
+    "images": 4
+  },
+  {
+    "path": "tree/tree_willow_b.glb",
+    "bytes": 1577320,
+    "images": 4
+  },
+  {
+    "path": "cafe/cafe_chair_alu.glb",
+    "bytes": 201356,
+    "images": 3
+  },
+  {
+    "path": "cafe/cafe_chair_rattan.glb",
+    "bytes": 208416,
+    "images": 0
+  },
+  {
+    "path": "cafe/cafe_chair_wood.glb",
+    "bytes": 335248,
+    "images": 6
+  },
+  {
+    "path": "cafe/cafe_icecream_freezer.glb",
+    "bytes": 73120,
+    "images": 0
+  },
+  {
+    "path": "cafe/cafe_menu_board.glb",
+    "bytes": 97680,
+    "images": 3
+  },
+  {
+    "path": "cafe/cafe_parasol_cream.glb",
+    "bytes": 398856,
+    "images": 6
+  },
+  {
+    "path": "cafe/cafe_parasol_green.glb",
+    "bytes": 398860,
+    "images": 6
+  },
+  {
+    "path": "cafe/cafe_parasol_red.glb",
+    "bytes": 398852,
+    "images": 6
+  },
+  {
+    "path": "cafe/cafe_planter_trough.glb",
+    "bytes": 385128,
+    "images": 6
+  },
+  {
+    "path": "cafe/cafe_table_round.glb",
+    "bytes": 201036,
+    "images": 3
+  },
+  {
+    "path": "cafe/cafe_table_square.glb",
+    "bytes": 45612,
+    "images": 0
+  },
+  {
+    "path": "car/car_a3.glb",
+    "bytes": 3279604,
+    "images": 0,
+    "credit": "\"Audi A3 Sedan\" by AbgAsyraaf (https://sketchfab.com/3d-models/b72119aee10248a48207b7d33a2a3005), CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Adapted for Živinice City, wheels assembled for glTF."
+  },
+  {
+    "path": "car/car_astra.glb",
+    "bytes": 5111432,
+    "images": 0,
+    "credit": "\"OPEL Astra GTC 2012\" by comrade1280 (https://sketchfab.com/3d-models/d76ad5a0495443eda24a9052565ef9a8), CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Adapted for Živinice City, wheels assembled for glTF."
+  },
+  {
+    "path": "car/car_bmw4.glb",
+    "bytes": 3439372,
+    "images": 0,
+    "credit": "\"BMW 4\" by AbgAsyraaf (https://sketchfab.com/3d-models/e2b5c8cdee764e1cadca5a7d6b1f4126), CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Adapted for Živinice City, wheels assembled for glTF."
+  },
+  {
+    "path": "car/car_bus.glb",
+    "bytes": 1405136,
+    "images": 0,
+    "credit": "\"Generic Town Bus\" by own.guest (https://sketchfab.com/3d-models/14fe03d792914d51b6c6250b393c44fd), CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Adapted for Živinice City, wheels assembled for glTF."
+  },
+  {
+    "path": "car/car_clio.glb",
+    "bytes": 1351164,
+    "images": 0
+  },
+  {
+    "path": "car/car_duster.glb",
+    "bytes": 960640,
+    "images": 0,
+    "credit": "\"2011 Dacia (Renault) Duster\" by razor24 (https://sketchfab.com/3d-models/30bc2e09de66426bb67be72c95fa2476), CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Adapted for Živinice City, wheels assembled for glTF."
+  },
+  {
+    "path": "car/car_e34.glb",
+    "bytes": 735680,
+    "images": 0,
+    "credit": "\"(Low-poly) BMW E34 (free download)\" by KrStolorz (https://sketchfab.com/3d-models/1baa016f2c814cd7ace8ea86a927fa4a), CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Adapted for Živinice City, wheels assembled for glTF."
+  },
+  {
+    "path": "car/car_e46.glb",
+    "bytes": 5503576,
+    "images": 0,
+    "credit": "\"BMW M3 E46\" by marciomeireles (https://sketchfab.com/3d-models/f1b00ff37d504629b10031da32bc7497), CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Adapted for Živinice City, wheels assembled for glTF."
+  },
+  {
+    "path": "car/car_felicia.glb",
+    "bytes": 779928,
+    "images": 0,
+    "credit": "\"Skoda Felicia w/ Basic Interior (1998 Facelift)\" by SimonStrikesBack (https://sketchfab.com/3d-models/1ff62fd01ecb4dd8bd01fd098b499c05), CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Adapted for Živinice City, wheels assembled for glTF."
+  },
+  {
+    "path": "car/car_fiat126.glb",
+    "bytes": 131992,
+    "images": 0,
+    "credit": "\"Fiat 126p Maluch - free\" by NETRUNNER_pl (https://sketchfab.com/3d-models/907fe3ed09694c71b6b0e8b001d25d8d), CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Adapted for Živinice City, wheels assembled for glTF."
+  },
+  {
+    "path": "car/car_golf2.glb",
+    "bytes": 3151688,
+    "images": 0,
+    "credit": "\"Golf 2\" by 3DDomino (https://sketchfab.com/3d-models/741b0ed8639447fc8fa875a805b71bd9), CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Adapted for Živinice City, wheels assembled for glTF."
+  },
+  {
+    "path": "car/car_golf4.glb",
+    "bytes": 2774200,
+    "images": 0,
+    "credit": "\"Golf R32\" by nickbroad (https://sketchfab.com/3d-models/8171332b39be45e896a7fdf3c3e66354), CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Adapted for Živinice City, wheels assembled for glTF."
+  },
+  {
+    "path": "car/car_golf6.glb",
+    "bytes": 1422920,
+    "images": 0
+  },
+  {
+    "path": "car/car_golf7.glb",
+    "bytes": 1374272,
+    "images": 0
+  },
+  {
+    "path": "car/car_huracan.glb",
+    "bytes": 1244444,
+    "images": 0
+  },
+  {
+    "path": "car/car_italia.glb",
+    "bytes": 1344108,
+    "images": 0
+  },
+  {
+    "path": "car/car_jetta.glb",
+    "bytes": 741432,
+    "images": 0,
+    "credit": "\"Volkswagen Jetta 2 Draft\" by panmax (https://sketchfab.com/3d-models/02098624391c4d90b0511fc19292df08), CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Adapted for Živinice City, wheels assembled for glTF."
+  },
+  {
+    "path": "car/car_m4.glb",
+    "bytes": 3847988,
+    "images": 0
+  },
+  {
+    "path": "car/car_merc.glb",
+    "bytes": 4964336,
+    "images": 0,
+    "credit": "\"Mercedes E Class W212\" by better_peter (https://sketchfab.com/3d-models/119c5e10733142b197aa53b86f6aeb04), CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Adapted for Živinice City, wheels assembled for glTF."
+  },
+  {
+    "path": "car/car_octavia.glb",
+    "bytes": 1384276,
+    "images": 0
+  },
+  {
+    "path": "car/car_passat.glb",
+    "bytes": 760048,
+    "images": 0,
+    "credit": "\"Volkswagen Passat\" by I3D99 (https://sketchfab.com/3d-models/480c0793f02b43d78b0d0c4a0eb6acb6), CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Adapted for Živinice City, wheels assembled for glTF."
+  },
+  {
+    "path": "car/car_police.glb",
+    "bytes": 1392128,
+    "images": 0
+  },
+  {
+    "path": "car/car_punto.glb",
+    "bytes": 369260,
+    "images": 0,
+    "credit": "\"Fiat  Punto mk2 - Low poly model\" by DanielZhabotinsky (https://sketchfab.com/3d-models/f57b9138ff96450e8d359304b15fc3de), CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Adapted for Živinice City, wheels assembled for glTF."
+  },
+  {
+    "path": "car/car_q5.glb",
+    "bytes": 1466152,
+    "images": 0
+  },
+  {
+    "path": "car/car_q7.glb",
+    "bytes": 985332,
+    "images": 0,
+    "credit": "\"2015 Audi Q7\" by razor24 (https://sketchfab.com/3d-models/65917c52e0b24f1289126128600ed7aa), CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Adapted for Živinice City, wheels assembled for glTF."
+  },
+  {
+    "path": "car/car_q8.glb",
+    "bytes": 1464344,
+    "images": 0
+  },
+  {
+    "path": "car/car_scania.glb",
+    "bytes": 2976540,
+    "images": 0,
+    "credit": "\"Scania truck\" by PusztaiAndras (https://sketchfab.com/3d-models/59889032d0ad457c81d7e058c79eedf8), CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Adapted for Živinice City, wheels assembled for glTF."
+  },
+  {
+    "path": "car/car_superb.glb",
+    "bytes": 2632072,
+    "images": 0,
+    "credit": "\"skoda\" by PusztaiAndras (https://sketchfab.com/3d-models/1dbb40ecd2334a0f8e93569385cb41c5), CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Adapted for Živinice City, wheels assembled for glTF."
+  },
+  {
+    "path": "car/car_tiguan.glb",
+    "bytes": 5971784,
+    "images": 0,
+    "credit": "\"VW Tiguan 2021\" by source5525 (https://sketchfab.com/3d-models/0a11d748fd8f4b3f9bc879aed8d6d208), CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Adapted for Živinice City, wheels assembled for glTF."
+  },
+  {
+    "path": "car/car_truck.glb",
+    "bytes": 440548,
+    "images": 0,
+    "credit": "\"Light Box Truck - Low poly model\" by DanielZhabotinsky (https://sketchfab.com/3d-models/cbc508a5ad424d79b2f2c8a3de7e1cd3), CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Adapted for Živinice City, wheels assembled for glTF."
+  },
+  {
+    "path": "car/car_tucson.glb",
+    "bytes": 798060,
+    "images": 0,
+    "credit": "\"2015 Hyundai Tucson\" by razor24 (https://sketchfab.com/3d-models/7674a3bd168a451daf73fc0a33d39589), CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Adapted for Živinice City, wheels assembled for glTF."
+  },
+  {
+    "path": "car/car_van.glb",
+    "bytes": 934096,
+    "images": 0,
+    "credit": "\"2014 Fiat Ducato\" by razor24 (https://sketchfab.com/3d-models/8a651ad182414bb0a8b6c6d8d5bd7c01), CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Adapted for Živinice City, wheels assembled for glTF."
+  },
+  {
+    "path": "car/car_wheel_m4f.glb",
+    "bytes": 447108,
+    "images": 0
+  },
+  {
+    "path": "car/car_wheel_m4r.glb",
+    "bytes": 447128,
+    "images": 0
+  },
+  {
+    "path": "car/car_wheel_std.glb",
+    "bytes": 140560,
+    "images": 0
+  },
+  {
+    "path": "car/car_x1.glb",
+    "bytes": 1410804,
+    "images": 0
+  },
+  {
+    "path": "car/car_x6.glb",
+    "bytes": 1401708,
+    "images": 0
+  },
+  {
+    "path": "car/car_zastava.glb",
+    "bytes": 3254796,
+    "images": 0,
+    "credit": "\"Zastava 101\" by 3DDomino (https://sketchfab.com/3d-models/32c0f7ce412344568414f1e74353f9ac), CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Adapted for Živinice City, wheels assembled for glTF."
+  },
+  {
+    "path": "centre/centre_balcony.glb",
+    "bytes": 2803784,
+    "images": 15
+  },
+  {
+    "path": "centre/centre_cypress_pot.glb",
+    "bytes": 1899988,
+    "images": 9
+  },
+  {
+    "path": "centre/centre_shrub_ball.glb",
+    "bytes": 1010504,
+    "images": 3
+  },
+  {
+    "path": "centre/centre_window_blind.glb",
+    "bytes": 2389284,
+    "images": 6
+  },
+  {
+    "path": "centre/centre_window_curtain.glb",
+    "bytes": 2633948,
+    "images": 9
+  },
+  {
+    "path": "centre/centre_window_plain.glb",
+    "bytes": 2373728,
+    "images": 6
+  },
+  {
+    "path": "centre/centre_window_small.glb",
+    "bytes": 2373500,
+    "images": 6
+  },
+  {
+    "path": "church/church_pew.glb",
+    "bytes": 107924,
+    "images": 0
+  },
+  {
+    "path": "duhan/duhan.glb",
+    "bytes": 4964800,
+    "images": 1
+  },
+  {
+    "path": "fence/fence_blockwall.glb",
+    "bytes": 2122340,
+    "images": 3
+  },
+  {
+    "path": "fence/fence_chainlink.glb",
+    "bytes": 140096,
+    "images": 3
+  },
+  {
+    "path": "fence/fence_metal.glb",
+    "bytes": 2379152,
+    "images": 6
+  },
+  {
+    "path": "fence/fence_planks.glb",
+    "bytes": 349136,
+    "images": 6
+  },
+  {
+    "path": "fence/fence_timber.glb",
+    "bytes": 327524,
+    "images": 6
+  },
+  {
+    "path": "fence/fence_wrought.glb",
+    "bytes": 2185944,
+    "images": 3
+  },
+  {
+    "path": "fuel/fuel_air_unit.glb",
+    "bytes": 500976,
+    "images": 6
+  },
+  {
+    "path": "fuel/fuel_bin.glb",
+    "bytes": 378972,
+    "images": 6
+  },
+  {
+    "path": "fuel/fuel_bollard.glb",
+    "bytes": 268836,
+    "images": 6
+  },
+  {
+    "path": "fuel/fuel_column.glb",
+    "bytes": 390820,
+    "images": 6
+  },
+  {
+    "path": "fuel/fuel_dispenser.glb",
+    "bytes": 724140,
+    "images": 3
+  },
+  {
+    "path": "fuel/fuel_fire_point.glb",
+    "bytes": 799412,
+    "images": 6
+  },
+  {
+    "path": "fuel/fuel_sandbox.glb",
+    "bytes": 262108,
+    "images": 3
+  },
+  {
+    "path": "fuel/fuel_totem.glb",
+    "bytes": 447944,
+    "images": 6
+  },
+  {
+    "path": "fuel/fuel_wash_bay.glb",
+    "bytes": 508804,
+    "images": 6
+  },
+  {
+    "path": "fuel/fuel_wash_stand.glb",
+    "bytes": 394592,
+    "images": 6
+  },
+  {
+    "path": "gate/gate_pillar.glb",
+    "bytes": 2125588,
+    "images": 3
+  },
+  {
+    "path": "gate/gate_sliding.glb",
+    "bytes": 285900,
+    "images": 3
+  },
+  {
+    "path": "gate/gate_swing.glb",
+    "bytes": 289884,
+    "images": 3
+  },
+  {
+    "path": "gate/gate_wicket.glb",
+    "bytes": 248344,
+    "images": 3
+  },
+  {
+    "path": "house/house_ac_unit.glb",
+    "bytes": 138520,
+    "images": 3
+  },
+  {
+    "path": "house/house_balcony_bars_24.glb",
+    "bytes": 2183952,
+    "images": 3
+  },
+  {
+    "path": "house/house_balcony_bars_34.glb",
+    "bytes": 2200032,
+    "images": 3
+  },
+  {
+    "path": "house/house_balcony_concrete_24.glb",
+    "bytes": 2258040,
+    "images": 3
+  },
+  {
+    "path": "house/house_balcony_concrete_34.glb",
+    "bytes": 2293356,
+    "images": 3
+  },
+  {
+    "path": "house/house_balcony_glass_24.glb",
+    "bytes": 2135884,
+    "images": 3
+  },
+  {
+    "path": "house/house_balcony_glass_34.glb",
+    "bytes": 2135884,
+    "images": 3
+  },
+  {
+    "path": "house/house_balcony_iron_24.glb",
+    "bytes": 2193544,
+    "images": 3
+  },
+  {
+    "path": "house/house_balcony_iron_34.glb",
+    "bytes": 2210348,
+    "images": 3
+  },
+  {
+    "path": "house/house_bdoor_090.glb",
+    "bytes": 2136384,
+    "images": 3
+  },
+  {
+    "path": "house/house_bdoor_140.glb",
+    "bytes": 2151364,
+    "images": 3
+  },
+  {
+    "path": "house/house_canopy_flat.glb",
+    "bytes": 2446736,
+    "images": 9
+  },
+  {
+    "path": "house/house_canopy_gable.glb",
+    "bytes": 963944,
+    "images": 6
+  },
+  {
+    "path": "house/house_canopy_terrace.glb",
+    "bytes": 242720,
+    "images": 3
+  },
+  {
+    "path": "house/house_chimney_a.glb",
+    "bytes": 4039748,
+    "images": 9
+  },
+  {
+    "path": "house/house_chimney_b.glb",
+    "bytes": 2226332,
+    "images": 6
+  },
+  {
+    "path": "house/house_chimney_c.glb",
+    "bytes": 3948300,
+    "images": 6
+  },
+  {
+    "path": "house/house_dish.glb",
+    "bytes": 355728,
+    "images": 6
+  },
+  {
+    "path": "house/house_door_cellar.glb",
+    "bytes": 234696,
+    "images": 3
+  },
+  {
+    "path": "house/house_door_entry_a.glb",
+    "bytes": 2140860,
+    "images": 3
+  },
+  {
+    "path": "house/house_door_entry_b.glb",
+    "bytes": 2210640,
+    "images": 6
+  },
+  {
+    "path": "house/house_door_entry_c.glb",
+    "bytes": 2353740,
+    "images": 6
+  },
+  {
+    "path": "house/house_door_garage_a.glb",
+    "bytes": 2390924,
+    "images": 6
+  },
+  {
+    "path": "house/house_door_garage_b.glb",
+    "bytes": 2404380,
+    "images": 6
+  },
+  {
+    "path": "house/house_downpipe.glb",
+    "bytes": 125876,
+    "images": 3
+  },
+  {
+    "path": "house/house_gutter.glb",
+    "bytes": 119480,
+    "images": 3
+  },
+  {
+    "path": "house/house_lamp.glb",
+    "bytes": 243220,
+    "images": 3
+  },
+  {
+    "path": "house/house_meterbox.glb",
+    "bytes": 22788,
+    "images": 0
+  },
+  {
+    "path": "house/house_ridge.glb",
+    "bytes": 843732,
+    "images": 3
+  },
+  {
+    "path": "house/house_shutter_box.glb",
+    "bytes": 13616,
+    "images": 0
+  },
+  {
+    "path": "house/house_shutter_slats.glb",
+    "bytes": 44200,
+    "images": 0
+  },
+  {
+    "path": "house/house_snowguard.glb",
+    "bytes": 219492,
+    "images": 3
+  },
+  {
+    "path": "house/house_solar.glb",
+    "bytes": 24944,
+    "images": 0
+  },
+  {
+    "path": "house/house_stairs_ext_l.glb",
+    "bytes": 2214720,
+    "images": 3
+  },
+  {
+    "path": "house/house_stairs_ext_r.glb",
+    "bytes": 2214760,
+    "images": 3
+  },
+  {
+    "path": "house/house_win_060x060.glb",
+    "bytes": 2138972,
+    "images": 3
+  },
+  {
+    "path": "house/house_win_060x090.glb",
+    "bytes": 2138968,
+    "images": 3
+  },
+  {
+    "path": "house/house_win_090x120.glb",
+    "bytes": 2138968,
+    "images": 3
+  },
+  {
+    "path": "house/house_win_090x140.glb",
+    "bytes": 2138968,
+    "images": 3
+  },
+  {
+    "path": "house/house_win_120x140.glb",
+    "bytes": 2153952,
+    "images": 3
+  },
+  {
+    "path": "house/house_win_150x140.glb",
+    "bytes": 2153960,
+    "images": 3
+  },
+  {
+    "path": "house/house_win_180x140.glb",
+    "bytes": 2168728,
+    "images": 3
+  },
+  {
+    "path": "industry/industry_dock.glb",
+    "bytes": 1446204,
+    "images": 6
+  },
+  {
+    "path": "industry/industry_door_bay.glb",
+    "bytes": 1595672,
+    "images": 9
+  },
+  {
+    "path": "industry/industry_floodlight.glb",
+    "bytes": 490312,
+    "images": 9
+  },
+  {
+    "path": "industry/industry_gate.glb",
+    "bytes": 406860,
+    "images": 6
+  },
+  {
+    "path": "industry/industry_gatehouse.glb",
+    "bytes": 500888,
+    "images": 9
+  },
+  {
+    "path": "industry/industry_pallets.glb",
+    "bytes": 193644,
+    "images": 3
+  },
+  {
+    "path": "landmark/landmark_autobuska_stanica.glb",
+    "bytes": 6091584,
+    "images": 18
+  },
+  {
+    "path": "landmark/landmark_bezistan.glb",
+    "bytes": 7911164,
+    "images": 18
+  },
+  {
+    "path": "landmark/landmark_gradska_uprava.glb",
+    "bytes": 6701212,
+    "images": 15
+  },
+  {
+    "path": "landmark/landmark_islamski_centar.glb",
+    "bytes": 11684024,
+    "images": 33
+  },
+  {
+    "path": "monte/monte_studio.glb",
+    "bytes": 29344168,
+    "images": 37
+  },
+  {
+    "path": "plant/plant_flowerbox.glb",
+    "bytes": 728592,
+    "images": 7
+  },
+  {
+    "path": "plant/plant_hedge_1m.glb",
+    "bytes": 439372,
+    "images": 2
+  },
+  {
+    "path": "plant/plant_hedge_corner.glb",
+    "bytes": 580836,
+    "images": 2
+  },
+  {
+    "path": "plant/plant_rose_a.glb",
+    "bytes": 185044,
+    "images": 1
+  },
+  {
+    "path": "prop/prop_adboard.glb",
+    "bytes": 1402692,
+    "images": 6
+  },
+  {
+    "path": "prop/prop_barrier.glb",
+    "bytes": 376172,
+    "images": 3
+  },
+  {
+    "path": "prop/prop_bench.glb",
+    "bytes": 272588,
+    "images": 3
+  },
+  {
+    "path": "prop/prop_bike_rack.glb",
+    "bytes": 211416,
+    "images": 3
+  },
+  {
+    "path": "prop/prop_bin.glb",
+    "bytes": 539336,
+    "images": 6
+  },
+  {
+    "path": "prop/prop_bollard.glb",
+    "bytes": 1382856,
+    "images": 6
+  },
+  {
+    "path": "prop/prop_bus_shelter.glb",
+    "bytes": 1660204,
+    "images": 9
+  },
+  {
+    "path": "prop/prop_cabinet.glb",
+    "bytes": 1469904,
+    "images": 6
+  },
+  {
+    "path": "prop/prop_cabinet_small.glb",
+    "bytes": 1423092,
+    "images": 6
+  },
+  {
+    "path": "prop/prop_container_1100.glb",
+    "bytes": 230260,
+    "images": 0
+  },
+  {
+    "path": "prop/prop_drain_grate.glb",
+    "bytes": 1175176,
+    "images": 3
+  },
+  {
+    "path": "prop/prop_guardrail.glb",
+    "bytes": 387064,
+    "images": 6
+  },
+  {
+    "path": "prop/prop_hydrant.glb",
+    "bytes": 258948,
+    "images": 3
+  },
+  {
+    "path": "prop/prop_lamp_arc.glb",
+    "bytes": 332208,
+    "images": 3
+  },
+  {
+    "path": "prop/prop_lamp_banner.glb",
+    "bytes": 408196,
+    "images": 6
+  },
+  {
+    "path": "prop/prop_lamp_fan.glb",
+    "bytes": 331488,
+    "images": 3
+  },
+  {
+    "path": "prop/prop_letterbox.glb",
+    "bytes": 262804,
+    "images": 3
+  },
+  {
+    "path": "prop/prop_light_cobra.glb",
+    "bytes": 421968,
+    "images": 6
+  },
+  {
+    "path": "prop/prop_light_lantern.glb",
+    "bytes": 113912,
+    "images": 0
+  },
+  {
+    "path": "prop/prop_manhole.glb",
+    "bytes": 80964,
+    "images": 0
+  },
+  {
+    "path": "prop/prop_notice_board.glb",
+    "bytes": 519624,
+    "images": 9
+  },
+  {
+    "path": "prop/prop_planter.glb",
+    "bytes": 1623808,
+    "images": 9
+  },
+  {
+    "path": "prop/prop_pole_banners.glb",
+    "bytes": 375968,
+    "images": 6
+  },
+  {
+    "path": "prop/prop_pole_concrete.glb",
+    "bytes": 1722084,
+    "images": 12
+  },
+  {
+    "path": "prop/prop_pole_concrete_mv.glb",
+    "bytes": 1829320,
+    "images": 12
+  },
+  {
+    "path": "prop/prop_pole_timber.glb",
+    "bytes": 657708,
+    "images": 9
+  },
+  {
+    "path": "prop/prop_pole_transformer.glb",
+    "bytes": 1973420,
+    "images": 12
+  },
+  {
+    "path": "prop/prop_recycling_glass.glb",
+    "bytes": 271264,
+    "images": 3
+  },
+  {
+    "path": "prop/prop_recycling_paper.glb",
+    "bytes": 271264,
+    "images": 3
+  },
+  {
+    "path": "prop/prop_recycling_plastic.glb",
+    "bytes": 271268,
+    "images": 3
+  },
+  {
+    "path": "prop/prop_sign_crossing.glb",
+    "bytes": 379616,
+    "images": 6
+  },
+  {
+    "path": "prop/prop_sign_direction.glb",
+    "bytes": 367488,
+    "images": 6
+  },
+  {
+    "path": "prop/prop_sign_noentry.glb",
+    "bytes": 389824,
+    "images": 6
+  },
+  {
+    "path": "prop/prop_sign_parking.glb",
+    "bytes": 392364,
+    "images": 6
+  },
+  {
+    "path": "prop/prop_sign_priority.glb",
+    "bytes": 367292,
+    "images": 6
+  },
+  {
+    "path": "prop/prop_sign_roundabout.glb",
+    "bytes": 407840,
+    "images": 6
+  },
+  {
+    "path": "prop/prop_sign_speed30.glb",
+    "bytes": 492408,
+    "images": 6
+  },
+  {
+    "path": "prop/prop_sign_speed40.glb",
+    "bytes": 449876,
+    "images": 6
+  },
+  {
+    "path": "prop/prop_sign_speed50.glb",
+    "bytes": 468044,
+    "images": 6
+  },
+  {
+    "path": "prop/prop_sign_speed60.glb",
+    "bytes": 482676,
+    "images": 6
+  },
+  {
+    "path": "prop/prop_sign_speed80.glb",
+    "bytes": 504072,
+    "images": 6
+  },
+  {
+    "path": "prop/prop_sign_stop.glb",
+    "bytes": 467268,
+    "images": 6
+  },
+  {
+    "path": "prop/prop_sign_yield.glb",
+    "bytes": 364672,
+    "images": 6
+  },
+  {
+    "path": "prop/prop_signal_mast.glb",
+    "bytes": 576796,
+    "images": 6
+  },
+  {
+    "path": "prop/prop_signal_pole.glb",
+    "bytes": 412920,
+    "images": 6
+  },
+  {
+    "path": "retail/retail_billboard.glb",
+    "bytes": 208960,
+    "images": 3
+  },
+  {
+    "path": "retail/retail_coffee_bar.glb",
+    "bytes": 432528,
+    "images": 6
+  },
+  {
+    "path": "retail/retail_counter.glb",
+    "bytes": 537840,
+    "images": 6
+  },
+  {
+    "path": "retail/retail_fridge.glb",
+    "bytes": 651244,
+    "images": 6
+  },
+  {
+    "path": "retail/retail_gondola.glb",
+    "bytes": 415856,
+    "images": 3
+  },
+  {
+    "path": "retail/retail_lamp_post.glb",
+    "bytes": 499232,
+    "images": 9
+  },
+  {
+    "path": "retail/retail_totem.glb",
+    "bytes": 380248,
+    "images": 6
+  },
+  {
+    "path": "retail/retail_trolley.glb",
+    "bytes": 142668,
+    "images": 3
+  },
+  {
+    "path": "retail/retail_trolley_shelter.glb",
+    "bytes": 464300,
+    "images": 6
+  },
+  {
+    "path": "shop/shop_ac_unit.glb",
+    "bytes": 49920,
+    "images": 0
+  },
+  {
+    "path": "shop/shop_awning_arm.glb",
+    "bytes": 10404,
+    "images": 0
+  },
+  {
+    "path": "shop/shop_bay_alu.glb",
+    "bytes": 5267220,
+    "images": 9
+  },
+  {
+    "path": "shop/shop_bay_door_alu.glb",
+    "bytes": 5293244,
+    "images": 9
+  },
+  {
+    "path": "shop/shop_bay_door_pvc.glb",
+    "bytes": 3264488,
+    "images": 6
+  },
+  {
+    "path": "shop/shop_bay_glass.glb",
+    "bytes": 5104648,
+    "images": 6
+  },
+  {
+    "path": "shop/shop_bay_hatch.glb",
+    "bytes": 3430472,
+    "images": 12
+  },
+  {
+    "path": "shop/shop_bay_pvc.glb",
+    "bytes": 3245072,
+    "images": 6
+  },
+  {
+    "path": "shop/shop_bay_shutter.glb",
+    "bytes": 5130836,
+    "images": 9
+  },
+  {
+    "path": "shop/shop_blade_bracket.glb",
+    "bytes": 23232,
+    "images": 0
+  },
+  {
+    "path": "shop/shop_clothes_rail.glb",
+    "bytes": 339696,
+    "images": 3
+  },
+  {
+    "path": "shop/shop_int_books.glb",
+    "bytes": 851468,
+    "images": 0
+  },
+  {
+    "path": "shop/shop_int_cafe.glb",
+    "bytes": 420684,
+    "images": 0
+  },
+  {
+    "path": "shop/shop_int_clothes.glb",
+    "bytes": 316564,
+    "images": 0
+  },
+  {
+    "path": "shop/shop_int_electro.glb",
+    "bytes": 158020,
+    "images": 0
+  },
+  {
+    "path": "shop/shop_int_grocery.glb",
+    "bytes": 388148,
+    "images": 0
+  },
+  {
+    "path": "shop/shop_int_office.glb",
+    "bytes": 78192,
+    "images": 0
+  },
+  {
+    "path": "shop/shop_int_pharmacy.glb",
+    "bytes": 255756,
+    "images": 0
+  },
+  {
+    "path": "shop/shop_kiosk.glb",
+    "bytes": 562156,
+    "images": 9
+  },
+  {
+    "path": "shop/shop_wall_lamp.glb",
+    "bytes": 22732,
+    "images": 0
+  },
+  {
+    "path": "train/train_661.glb",
+    "bytes": 4660144,
+    "images": 2
+  },
+  {
+    "path": "train/train_crossing_house.glb",
+    "bytes": 1549284,
+    "images": 9
+  },
+  {
+    "path": "train/train_crossing_post.glb",
+    "bytes": 1674276,
+    "images": 9
+  },
+  {
+    "path": "train/train_wagon_a.glb",
+    "bytes": 1963456,
+    "images": 3
+  },
+  {
+    "path": "train/train_wagon_b.glb",
+    "bytes": 1549052,
+    "images": 3
+  },
+  {
+    "path": "yard/yard_barrel.glb",
+    "bytes": 48032,
+    "images": 0
+  },
+  {
+    "path": "yard/yard_bed_soil.glb",
+    "bytes": 269980,
+    "images": 3
+  },
+  {
+    "path": "yard/yard_bench.glb",
+    "bytes": 209800,
+    "images": 6
+  },
+  {
+    "path": "yard/yard_bin.glb",
+    "bytes": 39576,
+    "images": 0
+  },
+  {
+    "path": "yard/yard_clothesline.glb",
+    "bytes": 458940,
+    "images": 6
+  },
+  {
+    "path": "yard/yard_compost.glb",
+    "bytes": 611880,
+    "images": 9
+  },
+  {
+    "path": "yard/yard_coop.glb",
+    "bytes": 524140,
+    "images": 12
+  },
+  {
+    "path": "yard/yard_crop_beans.glb",
+    "bytes": 367368,
+    "images": 3
+  },
+  {
+    "path": "yard/yard_crop_cabbage.glb",
+    "bytes": 143772,
+    "images": 0
+  },
+  {
+    "path": "yard/yard_crop_corn.glb",
+    "bytes": 212156,
+    "images": 0
+  },
+  {
+    "path": "yard/yard_crop_leek.glb",
+    "bytes": 293952,
+    "images": 0
+  },
+  {
+    "path": "yard/yard_crop_onion.glb",
+    "bytes": 118828,
+    "images": 0
+  },
+  {
+    "path": "yard/yard_crop_potato.glb",
+    "bytes": 130476,
+    "images": 0
+  },
+  {
+    "path": "yard/yard_crop_sprout.glb",
+    "bytes": 105328,
+    "images": 0
+  },
+  {
+    "path": "yard/yard_crop_tomato.glb",
+    "bytes": 463368,
+    "images": 3
+  },
+  {
+    "path": "yard/yard_doghouse.glb",
+    "bytes": 350348,
+    "images": 9
+  },
+  {
+    "path": "yard/yard_firewood.glb",
+    "bytes": 786716,
+    "images": 9
+  },
+  {
+    "path": "yard/yard_greenhouse.glb",
+    "bytes": 662448,
+    "images": 9
+  },
+  {
+    "path": "yard/yard_grill.glb",
+    "bytes": 2405872,
+    "images": 12
+  },
+  {
+    "path": "yard/yard_pergola.glb",
+    "bytes": 128084,
+    "images": 3
+  },
+  {
+    "path": "yard/yard_pot.glb",
+    "bytes": 1696440,
+    "images": 9
+  },
+  {
+    "path": "yard/yard_shed.glb",
+    "bytes": 2365496,
+    "images": 12
+  },
+  {
+    "path": "yard/yard_swing.glb",
+    "bytes": 361896,
+    "images": 6
+  },
+  {
+    "path": "yard/yard_table_set.glb",
+    "bytes": 119584,
+    "images": 0
+  },
+  {
+    "path": "yard/yard_trampoline.glb",
+    "bytes": 735308,
+    "images": 6
+  },
+  {
+    "path": "yard/yard_vine.glb",
+    "bytes": 434564,
+    "images": 3
+  },
+  {
+    "path": "yard/yard_vine_leaf.glb",
+    "bytes": 369216,
+    "images": 0
+  },
+  {
+    "path": "yard/yard_well.glb",
+    "bytes": 2577708,
+    "images": 21
+  },
+  {
+    "path": "yard/yard_wheelbarrow.glb",
+    "bytes": 352572,
+    "images": 6
+  },
+  {
+    "path": "people/player.glb",
+    "bytes": 7187244,
+    "images": 6,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/nina.glb",
+    "bytes": 1875844,
+    "images": 3,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/sanja.glb",
+    "bytes": 1698944,
+    "images": 3,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/mia.glb",
+    "bytes": 1693164,
+    "images": 3,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/dina.glb",
+    "bytes": 1876468,
+    "images": 3,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/azra.glb",
+    "bytes": 1833736,
+    "images": 3,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/fatima.glb",
+    "bytes": 1429832,
+    "images": 3,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/lejla.glb",
+    "bytes": 1706464,
+    "images": 3,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/ema.glb",
+    "bytes": 1684136,
+    "images": 3,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/mirela.glb",
+    "bytes": 1766268,
+    "images": 3,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/aida.glb",
+    "bytes": 1669996,
+    "images": 3,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/tea.glb",
+    "bytes": 1657460,
+    "images": 3,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/maja.glb",
+    "bytes": 1786364,
+    "images": 3,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/amela.glb",
+    "bytes": 2052816,
+    "images": 3,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/ivana.glb",
+    "bytes": 1867748,
+    "images": 3,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/lana.glb",
+    "bytes": 1758204,
+    "images": 3,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/nora.glb",
+    "bytes": 1981832,
+    "images": 3,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/direktorica.glb",
+    "bytes": 1548352,
+    "images": 3,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/jasna.glb",
+    "bytes": 2168572,
+    "images": 3,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/vesna.glb",
+    "bytes": 1529000,
+    "images": 3,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/alma.glb",
+    "bytes": 1537084,
+    "images": 3,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/trkacica.glb",
+    "bytes": 1478880,
+    "images": 3,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/hatidza.glb",
+    "bytes": 1575112,
+    "images": 3,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/zejna.glb",
+    "bytes": 1472328,
+    "images": 3,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/emina.glb",
+    "bytes": 1619428,
+    "images": 3,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/merjem.glb",
+    "bytes": 1739116,
+    "images": 3,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/ljubica.glb",
+    "bytes": 2307272,
+    "images": 3,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/mara.glb",
+    "bytes": 1586632,
+    "images": 3,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/zehra.glb",
+    "bytes": 1979656,
+    "images": 3,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/dino.glb",
+    "bytes": 1648280,
+    "images": 3,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/adnan.glb",
+    "bytes": 1554336,
+    "images": 3,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/ismet.glb",
+    "bytes": 1903284,
+    "images": 3,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/samir.glb",
+    "bytes": 1664088,
+    "images": 3,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/mujo.glb",
+    "bytes": 1691140,
+    "images": 3,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/igor.glb",
+    "bytes": 1776680,
+    "images": 3,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/tarik.glb",
+    "bytes": 1443000,
+    "images": 3,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/haris.glb",
+    "bytes": 1582732,
+    "images": 3,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/vedran.glb",
+    "bytes": 1522876,
+    "images": 3,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/kenan.glb",
+    "bytes": 1444144,
+    "images": 3,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/nedim.glb",
+    "bytes": 1106184,
+    "images": 2,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/david.glb",
+    "bytes": 1281816,
+    "images": 2,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/zoran.glb",
+    "bytes": 1174328,
+    "images": 2,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/mirza.glb",
+    "bytes": 1121456,
+    "images": 2,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/luka.glb",
+    "bytes": 1141220,
+    "images": 2,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/emir.glb",
+    "bytes": 1215352,
+    "images": 2,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/jasmin.glb",
+    "bytes": 1050696,
+    "images": 2,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/senad.glb",
+    "bytes": 1104928,
+    "images": 2,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/advokat.glb",
+    "bytes": 1472148,
+    "images": 3,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/bankar.glb",
+    "bytes": 1335736,
+    "images": 3,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/nacelnik.glb",
+    "bytes": 1513916,
+    "images": 3,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/majstor.glb",
+    "bytes": 1029204,
+    "images": 2,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/trgovac.glb",
+    "bytes": 1035032,
+    "images": 2,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/konobar.glb",
+    "bytes": 1010368,
+    "images": 2,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/profesor.glb",
+    "bytes": 1142872,
+    "images": 2,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/trkac.glb",
+    "bytes": 1124676,
+    "images": 2,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/nijaz.glb",
+    "bytes": 1224376,
+    "images": 2,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/huso.glb",
+    "bytes": 1105184,
+    "images": 2,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/stipo.glb",
+    "bytes": 1197732,
+    "images": 2,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/rade.glb",
+    "bytes": 1218928,
+    "images": 2,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/anto.glb",
+    "bytes": 1669532,
+    "images": 3,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/sulejman.glb",
+    "bytes": 1789040,
+    "images": 3,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/sara.glb",
+    "bytes": 1168928,
+    "images": 2,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/hana.glb",
+    "bytes": 1117704,
+    "images": 2,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/amar.glb",
+    "bytes": 1103396,
+    "images": 2,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/daris.glb",
+    "bytes": 1060868,
+    "images": 2,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/kuharica.glb",
+    "bytes": 1131476,
+    "images": 2,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/inzenjerka.glb",
+    "bytes": 1313340,
+    "images": 2,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/radnik1.glb",
+    "bytes": 1153260,
+    "images": 2,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/radnik2.glb",
+    "bytes": 1225892,
+    "images": 2,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/radnik3.glb",
+    "bytes": 1285456,
+    "images": 2,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/radnik4.glb",
+    "bytes": 1157752,
+    "images": 2,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/radnik5.glb",
+    "bytes": 1224492,
+    "images": 2,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/radnik6.glb",
+    "bytes": 1188508,
+    "images": 2,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/radnik7.glb",
+    "bytes": 1261752,
+    "images": 2,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/dostavljac.glb",
+    "bytes": 1361988,
+    "images": 2,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/vrtlar.glb",
+    "bytes": 1612148,
+    "images": 3,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/sestra.glb",
+    "bytes": 1545948,
+    "images": 3,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/doktorica.glb",
+    "bytes": 1594732,
+    "images": 3,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/hitna1.glb",
+    "bytes": 1704820,
+    "images": 3,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/tehnicar.glb",
+    "bytes": 1581152,
+    "images": 3,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/hitna2.glb",
+    "bytes": 1802344,
+    "images": 3,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/doktor.glb",
+    "bytes": 1134684,
+    "images": 2,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/hirurg.glb",
+    "bytes": 1173172,
+    "images": 2,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/policajac1.glb",
+    "bytes": 1157588,
+    "images": 2,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/policajac2.glb",
+    "bytes": 1314128,
+    "images": 2,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/policajac3.glb",
+    "bytes": 1333872,
+    "images": 2,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/cuvarka.glb",
+    "bytes": 1211188,
+    "images": 2,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "people/cuvar.glb",
+    "bytes": 1224240,
+    "images": 2,
+    "credit": "Microsoft Rocketbox, Copyright (c) 2020 Microsoft, MIT. See LICENSE-rocketbox.md"
+  },
+  {
+    "path": "landmark/gradska_uprava.glb",
+    "bytes": 13310196,
+    "images": 20
+  },
+  {
+    "path": "landmark/bulevar_lamp.glb",
+    "bytes": 665524,
+    "images": 0
+  },
+  {
+    "path": "landmark/islamski_centar_v2.glb",
+    "bytes": 15641624,
+    "images": 0
+  }
+]
