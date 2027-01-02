@@ -25,8 +25,13 @@ const {hypot,min,max,abs,sin,cos,PI,exp}=Math
 export const MARKET=[117,91],SCHOOLS=[[-433,-748],[170,-60],[200,-69]],CENTRE=[62,-215]
 const OWN=['rubber','paver','spray','stream','squeal','rear','scrub','slush','turbo','grind','stones','brush','crunch']
 const HEAVY=/bus|truck|kamion|autobus/i
+const RAIN_LAYERS=SURFACES.flatMap(n=>[0,1].map(h=>({
+ n,h,id:'rain/'+n+'/'+h,bus:['cabin','screen','window','inside'].includes(n)?'own':'world'
+})))
 export function createScene(engine,{rng=Math.random,voices=null}={}){
  const wait={},at=(lo,hi)=>lo+(hi-lo)*rng()
+ let rainActive=false,draining=false
+ const cars=[],scores=new Float64Array(7)
  let clock=0,siren=null,engineRevs=0,load=0,lastSpeed=0,air2=0,crashes=null,lastLoad=0,popAt=-9,lit=-9,boost=0,gust=.5,gustGoal=.5,gustAt=0,wasDriving=null,wasInside=null,stride=0,foot=0,lastHit=0,honked=new Map(),blown=[],chat=null,steps=new Map(),lastBell=0,lastFall=null,lastPart={},hushed=0,hitAt=-9,trainHere=false,rev=null,lastHorn=null,lastGear=null,popping=0,lastDrop=0,uneven=0,runs=new Map()
  // True once per waiting time. The first turn comes after a random part of it.
  const due=(name,lo,hi)=>{
@@ -35,14 +40,26 @@ export function createScene(engine,{rng=Math.random,voices=null}={}){
   wait[name]=clock+at(lo,hi);return true
  }
  const around=(e,lo,hi,y)=>{const a=rng()*2*PI,d=at(lo,hi);return {x:e.x+sin(a)*d,z:e.z+cos(a)*d,y}}
- // run: 0 a walk, 1 a run. A foot never sounds like the one before it. The steps are
- // computed (steps in sound-synth.js): cut from a few recordings of a walking heel they
- // sounded wrong at a run.
+ // The gait supplies contact timing. Keep the response of each shoe distinct.
  const LOUD={stone:.95,wet:.85,wood:1.1,grass:.6,gravel:.8,snow:.7,carpet:.4}
- function step(s,g,x,z,y,level,run){
-  const name=(run?'run_':'walk_')+({carpet:'grass',tile:'stone'}[g]||(LOUD[g]?g:'stone'))
+ function step(g,x,z,y,level,run,player=false,impact=0){
+  const surface={carpet:'grass',tile:'stone'}[g]||(LOUD[g]?g:'stone')
+  const name=(run?'run_':'walk_')+surface
   let part=rng()*STEPS.length|0;if(part===lastPart[name])part=(part+1+(rng()*(STEPS.length-2)|0))%STEPS.length;lastPart[name]=part
-  engine.shot(name,{x,z,y,part,level:level*(LOUD[g]||.9)*at(.82,1.08),rate:at(.95,1.05),ref:1.6,far:16,cut:g==='carpet'?900:undefined,bus:'own'})
+  const atFoot={x,z,y,ref:player?4:1.6,far:player?20:11,bus:player?'own':'world',grace:.055}
+  const weight=level*(LOUD[g]||.9)*at(.9,1.06),rate=at(.96,1.04)*(1-.14*impact)
+  // Recorded sole texture over the timed contact. A sprint leaves less
+  // time for the heel to roll. Don't start a late sample after lift-off.
+  const clip='step_'+surface,n=player&&g!=='carpet'&&engine.files?.[clip]?.cuts?.length
+  let texture=false
+  if(n){
+   let take=rng()*n|0
+   if(take===lastPart[clip])take=(take+1)%n
+   lastPart[clip]=take
+   texture=engine.shot(clip,{...atFoot,part:take,level:weight*(run?.32:.53),rate:rate*(run?1.18:1),cut:run?2700:4500,grace:0})
+  }
+  engine.shot(name,{...atFoot,part,level:weight*(texture?(run?.9:.76):1),rate,cut:g==='carpet'?900:undefined})
+  if(impact>0)engine.shot(name,{...atFoot,part:(part+3)%STEPS.length,level:weight*.52,rate:rate*1.04,delay:.04+.034*impact})
  }
  // The player's own car: engine by revolutions and load, tyres by surface and slip, air by speed,
  // metal by what the crash took. c is the car of car-physics.js; one that knows only its speed
@@ -50,8 +67,10 @@ export function createScene(engine,{rng=Math.random,voices=null}={}){
  function drive(dt,s){
   const c=s.car
   if(!c||!s.driving){
+   if(!engineRevs&&!draining)return
    engine.motor.stop()
-   for(const n of OWN)if(engine.beds.has(n))engine.bed(n,{level:0,tau:.12})
+   draining=!!engine.motor.sources
+   for(const n of OWN)if(engine.beds.has(n)){engine.bed(n,{level:0,tau:.12});draining=true}
    engineRevs=0;load=lastSpeed=lastHit=lastLoad=boost=popping=lastDrop=0;crashes=lastGear=null;lit=-9
    return
   }
@@ -160,14 +179,24 @@ export function createScene(engine,{rng=Math.random,voices=null}={}){
   // Wind is low and near, and it is heard in the leaves. No wide hiss that comes and goes: that
   // is what surf sounds like, and there is no sea here. test-sound.mjs measures it.
   engine.bed('wind',{sound:'brown',level:(.16+.7*blow)*blow*cover*(1-.3*rain),cut:140+330*blow,tau:.9})
-  engine.bed('air',{sound:'pink',level:.2*clamp(blow-.45)*cover+.12*high*blow,cut:620+500*blow,low:170,tau:1.1})
+  engine.bed('air',{sound:'pink',level:.11*smooth(.52,1,blow)*cover+.055*high*blow,cut:490+390*blow,low:170,tau:1.1})
   engine.bed('leaves',{sound:'road/rustle',level:.075*leaves*smooth(.4,.88,blow)*(1-high)*(1-.6*rain),rate:.86+.3*blow,cut:1700,tau:.6})
   // Rain by what it falls on around the ears: rainMix in sound-mix.js. Every surface has a drizzle
   // and a downpour, mixed by how hard it rains.
-  const fall=rainMix({rain,room:rainRoom,inside:s.inside??1,seat:s.seat?1:0,driving:s.driving||s.rideSpeed!==undefined?1:0,speed:abs(s.rideSpeed??s.car?.speed??0),green:s.green??.4,walls:s.walls||0,roofs:s.roofs||0,cars:s.standing||0,canopy:s.canopy||0,high}),pour=smooth(.2,.9,rain)
-  for(const n of SURFACES){
-   const own=n==='cabin'||n==='screen'||n==='window'||n==='inside'
-   for(const h of [0,1])engine.bed('rain/'+n+'/'+h,{sound:'rain/'+n+'/'+h,level:fall[n]*Math.sqrt(h?pour:1-pour),cut:s.room==='cabin'&&n==='cabin'?1500:9000,rate:h?1:.97,bus:own?'own':'world',tau:.6})
+  if(rain>=.02||rainActive){
+   const fall=rainMix({rain,room:rainRoom,inside:s.inside??1,seat:s.seat?1:0,driving:s.driving||s.rideSpeed!==undefined?1:0,speed:abs(s.rideSpeed??s.car?.speed??0),green:s.green??.4,walls:s.walls||0,roofs:s.roofs||0,cars:s.standing||0,canopy:s.canopy||0,high}),pour=smooth(.2,.9,rain)
+   rainActive=false
+   for(const {id,n,h,bus} of RAIN_LAYERS){
+    const level=fall[n]*Math.sqrt(h?pour:1-pour)
+    if(level<.0004&&!engine.beds.has(id))continue
+    engine.bed(id,{sound:id,level,cut:s.room==='cabin'&&n==='cabin'?1500:9000,rate:h?1:.97,bus,tau:.6})
+    rainActive=true
+   }
+  }
+  for(const f of s.water||[]){
+   if((f.x-e.x)**2+(f.z-e.z)**2+(f.y-e.y)**2>=f.far**2)continue
+   const park=f.key==='park'
+   wanted.push({...f,sound:park?'basin':'spout',level:f.level*(1-.47*rain),cut:park?3950:5200})
   }
   // Roads one does not see: a low even breath, brighter on wet asphalt.
   let near=0;for(const c of traffic)if((c.x-e.x)**2+(c.z-e.z)**2<160**2&&!c.off)near+=min(1,hypot(c.vx||0,c.vz||0)/8)
@@ -199,20 +228,31 @@ export function createScene(engine,{rng=Math.random,voices=null}={}){
   if(yard>.02)SCHOOLS.forEach(([x,z],i)=>wanted.push({key:'skola'+i,sound:'school',x,y:1.4,z,level:.75*yard,ref:12,far:170,rate:1+i*.03}))
   // The street as a whole, for a square full of people farther off.
   let crowd=0;for(const p of people)if((p.x-e.x)**2+(p.z-e.z)**2<60**2)crowd++
-  engine.bed('street',{sound:'talk_many',level:.17*smooth(6,40,crowd)*hours(h,streetHours)*cover*(1-high),cut:2600,tau:1.5})
+  engine.bed('street',{sound:'talk_many',level:.11*smooth(8,40,crowd)*hours(h,streetHours)*cover*(1-high),cut:2050,tau:1.5})
   // Cars near by: rubber and engine of each, by speed, gear and load, with Doppler. The nearest
   // engines run live, the rest are loops of the same engine.
-  const cars=[]
-  for(const list of [traffic,s.friends||[]])for(const c of list){const d=hypot(c.x-e.x,c.z-e.z);if(d<105)cars.push([d-2*hypot(c.vx||0,c.vz||0),c])}
-  cars.sort((a,b)=>a[0]-b[0])
-  for(const [,c] of cars.slice(0,7)){
+  // Parked vehicles do not take a slot from a passing engine. Keep seven
+  // candidates in order without sorting and allocating pairs for the fleet.
+  let count=0
+  for(const list of [traffic,s.friends||[]])for(const c of list){
+   if(c.off||c.disabled||c.gone)continue
+   const d2=(c.x-e.x)**2+(c.z-e.z)**2
+   if(d2>=105*105)continue
+   const score=Math.sqrt(d2)-2*hypot(c.vx||0,c.vz||0)
+   if(count===7&&score>=scores[6])continue
+   let i=min(count,6)
+   while(i>0&&score<scores[i-1]){scores[i]=scores[i-1];cars[i]=cars[i-1];i--}
+   cars[i]=c;scores[i]=score;count=min(count+1,7)
+  }
+  cars.length=count
+  for(const c of cars){
    const v=hypot(c.vx||0,c.vz||0),id=c.id??c.key??Math.round(c.x),name=c.look?.name||c.look?.model||c.model||c.name||'',heavy=!!c.bus||HEAVY.test(name),spec=SPECS[c.look?.model||c.model]||SPECS[name],own=engineOf(c.look?.model||c.model||name,spec,typeof id==='number'?id:0,heavy)
    let box=runs.get(id);if(!box)runs.set(id,box={v});box.seen=clock
    // The strength of the pull from the car itself, or from how its speed changes.
    box.a=mix(box.a||0,clamp((v-box.v)/max(dt,.02),-6,6),.25);box.v=v
    gearbox(box,v,c.a!==undefined?mix(box.a,c.a,.5):box.a,dt,spec||{idle:heavy?600:800,redline:heavy?2500:own.kind==='tdi'?4600:6300,curve:own.kind==='tdi'?'diesel':'na'},heavy)
    const y=(c.renderY??e.y-1.6)+.5,place={x:c.x,y,z:c.z,vx:c.vx,vz:c.vz},pull=box.load
-   if(v>.6)wanted.push({key:'t'+id,sound:'road/asphalt',...place,level:min(1.5,(v/14)**1.45)*(1-.5*snow)*(heavy?1.5:1),ref:4,far:120,rate:.85+v/75,cut:1300+v*70})
+   if(v>.6)wanted.push({key:'t'+id,sound:'road/asphalt',...place,level:min(.95,(v/17)**1.45)*(1-.5*snow)*(heavy?1.3:1),ref:4,far:120,rate:.85+v/75,cut:980+v*60})
    if(v>2&&wet>.15&&snow<.4)wanted.push({key:'w'+id,sound:'road/wet',...place,level:min(1.3,(v/15)**1.4)*.8*wet*(heavy?1.5:1),ref:3.4,far:95,rate:.8+v/70,cut:1900+v*110})
    if(!c.off)wanted.push({key:'e'+id,sound:passing(own.kind),motor:{...own,rpm:box.rpm,load:box.load},...place,level:(heavy?.66:.36)*(.55+.5*pull+.25*clamp(box.rpm/(spec?.redline||(heavy?2500:6300)))),ref:3.2,far:heavy?120:80,rate:passingRate(own.kind,box.rpm),cut:heavy?1900:1500+2300*pull})
    // The driver behind somebody who blocks the road loses patience.
@@ -244,13 +284,18 @@ export function createScene(engine,{rng=Math.random,voices=null}={}){
    if((walk.moved||0)<.0005*dt)stride=min(stride,len*.6)
    const fell=walk.fall!==undefined?lastFall!==null&&walk.fall!==lastFall&&(walk.moved||0)>.0005*dt:stride>=len
    if(walk.fall!==undefined)lastFall=walk.fall
-   if(fell){stride=walk.fall!==undefined?0:stride%len;foot=walk.foot??foot^1;step(s,s.floor||'stone',e.x+(foot?.06:-.06)*e.rx,e.z+(foot?.06:-.06)*e.rz,e.y-1.6,walk.run?.58:.4,walk.run)}
-  }
+   const landing=smooth(1.9,8,walk.landed||0)
+   if(fell||landing>0){
+    stride=walk.fall!==undefined||landing?0:stride%len;foot=walk.foot??foot^1
+    const side=foot?.135:-.135,force=landing?.54+.32*landing:(walk.run?.56:.38)*(.62+.38*smooth(.08,1.7,v))
+    step(s.floor||'stone',(walk.x??e.x)+side*e.rx,(walk.z??e.z)+side*e.rz,walk.y??e.y-1.6,force,walk.run||landing>0,true,landing)
+   }
+  }else{lastFall=walk?.fall??null;stride=0}
   const walkers=[];for(const p of people)if(p.distanceWalked!==undefined){const d=hypot(p.x-e.x,p.z-e.z);if(d<9)walkers.push([d,p])}
   for(const [,p] of walkers.sort((a,b)=>a[0]-b[0]).slice(0,3)){
    const way=p.distanceWalked
    const id=p.id,n=Math.floor(way/.7),old=steps.get(id);steps.set(id,n)
-   if(old!==undefined&&n!==old&&n-old<3)step(s,snow>.45&&!covered?'snow':wet>.45&&!covered?'wet':'stone',p.x,p.z,(p.y??e.y-1.7),.17)
+   if(old!==undefined&&n>old&&n-old<3)step(snow>.45&&!covered?'snow':wet>.45&&!covered?'wet':'stone',p.x,p.z,(p.y??e.y-1.7),.15)
   }
   if(steps.size>400)steps.clear()
   if(runs.size>60)for(const [k,q] of runs)if(clock-q.seen>4)runs.delete(k)

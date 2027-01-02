@@ -7,6 +7,7 @@
     "build": "node scripts/build.mjs",
     "start": "node scripts/serve.mjs",
     "test": "npm --prefix playground test",
+    "test:runtime": "npm run build && cd .build/game && node --test --test-concurrency=2 test-engine-sound.mjs test-timeline-sound.mjs test-people-stock.mjs test-people-ui.mjs test-traffic-tick.mjs test-traffic-clearance.mjs test-traffic-neighbours.mjs test-weather.mjs engine/test-bc5.mjs engine/test-bc7.mjs engine/test-spawn-files.mjs engine/test-atlas-stream.mjs engine/test-file-desk.mjs engine/test-sign-patches.mjs",
     "test:models": "node scripts/glb/verify.mjs models && node scripts/glb/test-import.mjs",
     "test:signs": "npm run build && cd .build/game && node engine/test-sign-patches.mjs",
     "playground": "npm --prefix playground start",

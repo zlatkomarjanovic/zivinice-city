@@ -2399,7 +2399,7 @@ function frame(now){
 let ears=null
 try{
  ears=city.sound=gameSound(city,{cam,weather,life,railway,meet:garage,solid:blocked,hour:()=>Number($('daytime').value)/60,
-  player:()=>({x,z,alt,air,driving,rideFirst,rideSpeed,pushed:key('KeyW')||key('ArrowUp'),grounded:!motion.jump,running:!!(key('ShiftLeft')||key('ShiftRight')),
+  ground,fountain,player:()=>({x,z,alt,air,driving,rideFirst,rideSpeed,pushed:key('KeyW')||key('ArrowUp'),grounded:motion.grounded&&!seated&&!riding&&!journey?.active,running:actor.running,feet:motion.feet,
    fall:!air&&!driving&&!journey?.active?actor.footfall:undefined,foot:actor.foot,talking:folk.open}),
   friends:()=>play.friends?.all,riding:()=>riding,hall:(a,b)=>hall.inside(a,b),church:(a,b)=>parish.interior(a,b),garageHeight:(a,b)=>mall.headroom(a,b,lift),passageHeight:passageHeadroom,
   deckAbove:(a,b)=>span.height(a,b,lift+9)-lift>2.6,grass:(a,b)=>pavingHeight(a,b)?0:exposed(a,b)})
@@ -2515,7 +2515,7 @@ if(clockRuns)runTime()
   weather.tick(dt,{x:eye.x,z:eye.z,alt:timeline.altitude,cam,inside:0,driving:false,time:now*.001})
   lightingCycle.tick(dt,eye.x,eye.z,yaw,false,0,null)
  }
- try{ears?.tick(dt)}catch(e){console.error('[sound]',e);ears=null}
+ try{ears?.tick(dt,storyFrame,motion.landed)}catch(e){console.error('[sound]',e);ears?.close();ears=null}
  sample('traffic')
  // Exercise the next street sightlines without advancing player physics or input.
  if(previewStep){

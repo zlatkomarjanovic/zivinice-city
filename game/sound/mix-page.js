@@ -7,8 +7,8 @@ const RATE=32000,fetcher=u=>fetch(u).then(r=>{if(!r.ok)throw Error(u);return r.a
 const sunny={wind:.38,cloud:.36},rainy={rain:1,wet:.86,wind:.62,fog:.2,cloud:.94},winter={flakes:1,snow:1,wind:.22,fog:.2,cloud:.82}
 const crowd=(n,x,z,r,seed,known='square')=>{const q=random(seed);return Array.from({length:n},(_,i)=>({id:seed*100+i,x:x+(q()-.5)*2*r,z:z+(q()-.5)*2*r,y:0,known:i%3?known:'walk',speaking:i%4===1,distanceWalked:i%3?undefined:0,v:1.2}))}
 // Cars on a street that runs past the player at `off` metres.
-const street=(n,off,v,seed,names=['golf4','clio','passat','astra','bus'])=>{const q=random(seed);return Array.from({length:n},(_,i)=>({id:i+1,s:q()*420-210,dir:i%2?1:-1,v:v*(.8+.4*q()),off:off+(i%2?3.4:0),look:{name:names[i%names.length]},renderY:0}))}
-const move=(cars,dt)=>cars.forEach(c=>{c.s+=c.dir*c.v*dt;if(Math.abs(c.s)>210)c.s=-c.dir*210;c.x=(c.ox||0)+c.s;c.z=(c.oz||0)+c.off;c.vx=c.dir*c.v;c.vz=0})
+const street=(n,off,v,seed,names=['golf4','clio','passat','astra','bus'])=>{const q=random(seed);return Array.from({length:n},(_,i)=>({id:i+1,s:q()*420-210,dir:i%2?1:-1,v:v*(.8+.4*q()),offset:off+(i%2?3.4:0),look:{name:names[i%names.length]},renderY:0}))}
+const move=(cars,dt)=>cars.forEach(c=>{c.s+=c.dir*c.v*dt;if(Math.abs(c.s)>210)c.s=-c.dir*210;c.x=(c.ox||0)+c.s;c.z=(c.oz||0)+c.offset;c.vx=c.dir*c.v;c.vz=0})
 const at=(cars,x,z)=>(cars.forEach(c=>{c.ox=x;c.oz=z}),cars)
 export const SITUATIONS={
  trg_podne:{x:62,z:-250,hour:12.5,weather:sunny,green:.5,people:crowd(9,58,-254,5,1).concat(crowd(5,68,-244,3,2,'seated'),crowd(14,62,-250,26,3)),cars:at(street(7,24,9,4),62,-250),walk:1.35},
@@ -16,7 +16,7 @@ export const SITUATIONS={
  kisa_ulica:{x:20,z:-120,hour:17.5,weather:rainy,green:.3,people:crowd(4,24,-118,5,8),cars:at(street(9,7,11,9),20,-120),walk:1.4},
  noc_susret:{x:-606,z:-905,hour:22.3,weather:sunny,green:.3,people:crowd(6,-612,-911,4,10,'group'),cars:at(street(3,60,12,11),-606,-905),meet:{x:-617,z:-908,car:{t:0}}},
  zima_dan:{x:40,z:-230,hour:11,weather:winter,green:.4,people:crowd(6,44,-226,6,12),cars:at(street(6,14,8,13),40,-230),walk:1.3,floor:'snow'},
- jutro_park:{x:47,z:-291,hour:4.8,weather:sunny,green:1,people:[],cars:at(street(1,60,9,14),47,-291),walk:0},
+ jutro_park:{x:47,z:-291,hour:4.8,weather:sunny,green:1,people:[],cars:at(street(1,60,9,14),47,-291),walk:0,water:[{key:'park',x:44,z:-289,y:.75,level:.39,ref:5,far:42}]},
  voznja:{x:0,z:-100,hour:15,weather:sunny,green:.3,people:crowd(5,20,-100,12,15),cars:at(street(6,3.6,11,16),0,-100),drive:true,room:'cabin'},
  dzamija:{x:103,z:-318,hour:13,weather:sunny,green:.3,people:[],cars:at(street(6,40,10,17),103,-318),room:'hall',walk:.9,floor:'carpet'},
  garaza:{x:-640,z:-925,hour:16,weather:sunny,green:.1,people:crowd(3,-636,-921,4,18),cars:at(street(3,12,4,19),-640,-925),room:'garage',walk:1.2},
@@ -30,7 +30,7 @@ async function render(name,seconds){
   let vx=0
   if(c.drive){const goal=t<14?17:t<26?6:t<44?24:0;drive.speed+=Math.max(-5*dt,Math.min(3.4*dt,goal-drive.speed));drive.gear=[14,23,32,41].findIndex(v=>drive.speed<v)+1;drive.slip=t>26&&t<28?.5:0;drive.x=x;drive.z=c.z;vx=drive.speed;x+=vx*dt;for(const k of c.cars)k.ox=x}
   if(c.meet){const k=c.meet.car,a=t*1.05;k.x=c.meet.x+7.6*Math.cos(a);k.z=c.meet.z+3.5*Math.sin(a);k.vx=-8*Math.sin(a);k.vz=3.7*Math.cos(a)}
-  return {ear:{x,y:1.7,z:c.z,rx:1,rz:0,vx,vz:0},hour:c.hour,month:6,weather:c.weather,green:c.green,room:c.room||'out',inside:1,people:c.people,traffic:c.cars,car:c.drive?drive:null,driving:!!c.drive,pushed:c.drive&&(t<14||t>26&&t<40),walk:c.walk?{moved:c.walk*dt,grounded:true}:null,floor:c.floor,meet:c.meet}
+  return {water:c.water,ear:{x,y:1.7,z:c.z,rx:1,rz:0,vx,vz:0},hour:c.hour,month:6,weather:c.weather,green:c.green,room:c.room||'out',inside:1,people:c.people,traffic:c.cars,car:c.drive?drive:null,driving:!!c.drive,pushed:c.drive&&(t<14||t>26&&t<40),walk:c.walk?{run:c.walk>3,moved:c.walk*dt,grounded:true}:null,floor:c.floor??(c.weather.wet>.45?'wet':'stone'),meet:c.meet}
  }
  const tick=async t=>{scene.tick(dt,state(t));await engine.idle();most=Math.max(most,engine.voices);for(const s of engine.shots)if(!seen.has(s)){seen.add(s);kinds[s.name]=(kinds[s.name]||0)+1}}
  for(let i=0;i<3;i++)await tick(0)

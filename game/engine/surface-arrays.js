@@ -33,14 +33,26 @@ export function decodeBC7(src,w,h,out=new Uint8Array(w*h*4)){
 }
 // BC5 to RGBA8: x, y, 0, 255.
 export function decodeBC5(src,w,h,out=new Uint8Array(w*h*4)){
- const bw=Math.max(1,w+3>>2),bh=Math.max(1,h+3>>2),r=new Uint8Array(8)
- for(let b=0;b<bw*bh;b++)for(let c=0;c<2;c++){
-  const o=b*16+c*8,a=src[o],z=src[o+1];r[0]=a;r[1]=z
-  if(a>z)for(let k=1;k<7;k++)r[k+1]=((7-k)*a+k*z)/7;else{for(let k=1;k<5;k++)r[k+1]=((5-k)*a+k*z)/5;r[6]=0;r[7]=255}
-  for(let k=0;k<16;k++){
-   const bit=k*3,v=(src[o+2+(bit>>3)]|(src[o+3+(bit>>3)]||0)<<8)>>(bit&7)&7,x=(b%bw)*4+(k&3),y=(b/bw|0)*4+(k>>2)
-   if(x>=w||y>=h)continue
-   const i=(y*w+x)*4;out[i+c]=r[v];out[i+2]=0;out[i+3]=255
+ const bw=Math.max(1,w+3>>2),bh=Math.max(1,h+3>>2),r=new Uint8Array(16)
+ const dest=new DataView(out.buffer,out.byteOffset,out.byteLength)
+ for(let b=0;b<bw*bh;b++){
+  const base=b*16
+  for(let c=0;c<16;c+=8){
+   const a=src[base+c],z=src[base+c+1];r[c]=a;r[c+1]=z
+   if(a>z)for(let k=1;k<7;k++)r[c+k+1]=((7-k)*a+k*z)/7
+   else{for(let k=1;k<5;k++)r[c+k+1]=((5-k)*a+k*z)/5;r[c+6]=0;r[c+7]=255}
+  }
+  // Each channel packs two rows into 24 bits. Read the two channels
+  // together and write RGBA once, including unaligned staging buffers.
+  const x0=(b%bw)*4,y0=(b/bw|0)*4
+  const cols=Math.min(4,w-x0),rows=Math.min(4,h-y0)
+  for(let y=0;y<rows;y++){
+   const j=base+2+(y>>1)*3+(y&1),shift=(y&1)*4
+   let red=(src[j]|src[j+1]<<8)>>>shift,green=(src[j+8]|src[j+9]<<8)>>>shift
+   const i=((y0+y)*w+x0)*4
+   for(let x=0;x<cols;x++,red>>>=3,green>>>=3){
+    dest.setUint32(i+x*4,0xff000000|r[red&7]|r[8+(green&7)]<<8,true)
+   }
   }
  }
  return out

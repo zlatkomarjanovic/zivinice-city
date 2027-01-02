@@ -1,11 +1,12 @@
 import assert from 'node:assert/strict'
 import {fileDesk} from './file-desk.js'
+import {tileIndex} from './city.js'
 import {fetchAhead} from './town.js'
 import {scanLoader,pageOrder,zoneStream} from './atlas-zones.js'
 import {zones} from './atlas-zone-data.js'
 
 // Delay one centre tile until the last other file has been fetched.
-const city={base:'/town/',v:'demo',files:{}}
+const city={base:'/town/',v:'demo',files:{'rooms/rooms.bin':'/town/rooms.packed'}}
 const map={protos:{file:'protos.zt'},tiles:[
  {level:1,i:0,j:0,file:'blocked.zt'},
  {level:0,i:1,j:0,file:'near.zt'},
@@ -32,9 +33,16 @@ try{
  assert(calls.includes('near.zt'),'113 m away, needed by the 118 m detail gate')
  assert(calls.includes('opposite.zt')&&calls.includes('horizon.zt'))
  assert(!calls.includes('outside.zt'))
+ assert(calls.includes('rooms.packed'),'room textures start independently of the prototype worker')
 }finally{release();await boot}
 assert.equal((await desk.bring('/town/near.zt?v=demo')).byteLength,4)
 assert.equal(calls.filter(f=>f==='near.zt').length,1)
+await desk.bring('/town/rooms.packed')
+assert.equal(calls.filter(f=>f==='rooms.packed').length,1)
+const index=await desk.peek('/town/city.json?v=demo')
+assert.equal(tileIndex(index),tileIndex(await desk.bring('/town/city.json?v=demo')))
+assert.notEqual(tileIndex(index),tileIndex(index.slice(0)))
+assert.deepEqual(tileIndex(index),map)
 
 for(const half of [0,1]){
  const requests=[],position=[-500,-860]

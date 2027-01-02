@@ -43,6 +43,7 @@ Skripta priprema `dist/` za objavu koristeći određene verzije resursa s CDN-a.
 ## Provjera izmjena
 
 - Pokreni `npm test` za testove zajedničkih modula.
+- Pokreni `npm run test:runtime` za provjeru zvuka motora i timelapsea, pješaka, saobraćaja, vremenskih efekata i učitavanja tekstura. Priprema igre koristi CDN. Za ove testove ne treba ti privatna zbirka modela i snimaka.
 - Pokreni `npm run test:release` za provjeru izdanja.
 - U opisu pull requesta navedi kako ponoviti problem, šta se promijenilo i koje si provjere izvršio. Za promjene u upravljanju navedi i odabranu kameru i način kretanja.
 

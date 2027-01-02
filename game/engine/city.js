@@ -111,6 +111,19 @@ export function localCoverage(tileAt,x,z,radius,detail=12){
 const now=()=>performance.now()
 const clamp=(v,a,b)=>v<a?a:v>b?b:v
 
+// The spawn planner peeks at the same immutable buffer the city will take.
+// Cache by identity so a retried or alternate town always parses its own map.
+const indexes=new WeakMap()
+export function tileIndex(bytes){
+ if(typeof bytes==='string')return JSON.parse(bytes)
+ let map=indexes.get(bytes)
+ if(!map){
+  map=JSON.parse(new TextDecoder().decode(bytes))
+  indexes.set(bytes,map)
+ }
+ return map
+}
+
 export function createCity({T,renderer,scene,base='/city/',fetchBytes=null,desk=null,surface,profile='high',worker=null,target=null,onTile=null,edits=null,houses=null,quick=null,street=null}){
  const gl=renderer.getContext(),ranged=()=>renderer.extensions.has('WEBGL_multi_draw')?renderer.extensions.get('WEBGL_multi_draw'):null;let multi=ranged()
  const folder=typeof base==='string'?base:base.base,version=typeof base==='string'?'':base.v
@@ -150,7 +163,7 @@ export function createCity({T,renderer,scene,base='/city/',fetchBytes=null,desk=
  const life=new AbortController()
  const booted=(async()=>{
   const text=await load('city.json')
-  map=JSON.parse(typeof text==='string'?text:new TextDecoder().decode(text))
+  map=tileIndex(text)
   if(houses&&houses.version===map.hash&&houses.cook===map.source?.hash&&!closed)residentialScenes.set(scene,houses)
   else houses=null
   let i1=-1e9,j1=-1e9;gi=gj=1e9

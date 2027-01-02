@@ -28,7 +28,8 @@ const spoken=name=>{
 export function createEngine(ctx,{files={},fetcher=null,rng=Math.random,echo=true,cook=null,live=()=>null}={}){
  const sr=ctx.sampleRate,now=()=>ctx.currentTime
  const gain=(v,to)=>{const g=ctx.createGain();g.gain.value=v;if(to)g.connect(to);return g}
- const lowpass=(f,to)=>{const b=ctx.createBiquadFilter();b.type='lowpass';b.frequency.value=f;b.Q.value=.35;if(to)b.connect(to);return b}
+ const cutoff=f=>clamp(f,60,sr*.495)
+ const lowpass=(f,to)=>{const b=ctx.createBiquadFilter();b.type='lowpass';b.frequency.value=cutoff(f);b.Q.value=.35;if(to)b.connect(to);return b}
  const limit=ctx.createDynamicsCompressor()
  limit.threshold.value=-9;limit.knee.value=6;limit.ratio.value=14;limit.attack.value=.003;limit.release.value=.18
  // The compressor adds make-up gain of its own. This takes it back, measured by sound/mix.mjs.
@@ -36,7 +37,7 @@ export function createEngine(ctx,{files={},fetcher=null,rng=Math.random,echo=tru
  // Speech with the player has a way of its own past the walls, and everything in the
  // street steps back while it is heard (hush).
  const wall=lowpass(18000,master),back=gain(1,wall),world=gain(1,back),own=gain(1,master),voice=gain(1,master)
- const wet=gain(0,master),send=gain(1),dry=gain(1)
+ const wet=gain(0,master),send=gain(1)
  let conv=null,room='out',ir=''
  if(echo){conv=ctx.createConvolver();conv.normalize=false;send.connect(conv);conv.connect(wet)}
  back.connect(send);own.connect(send);const room4voice=gain(.35,send);voice.connect(room4voice)
@@ -45,6 +46,7 @@ export function createEngine(ctx,{files={},fetcher=null,rng=Math.random,echo=tru
  // sound comes in a moment later), at once in the offline mixes and the tests.
  const recipes={
   pink:['noise',11.3,1,'pink'],brown:['noise',13.9,2,'brown'],white:['noise',7.1,3,'white'],
+  basin:['water',true],spout:['water',false],
   // Cars. Engines themselves are named 'engine/kind/speed/load' (engine-sound.js) and made when needed.
   starter:['starter'],starter2:['starter',1,1.2],crackle1:['crackle',3],crackle2:['crackle',8],crackle3:['crackle',14],blowoff:['blowoff'],turbo:['whistle'],grind:['grind'],
   bump1:['crash',.3,1,.7],bump2:['crash',.3,2,.7],crash1:['crash',.65,3],crash2:['crash',.65,4],smash1:['crash',1,5,2],smash2:['crash',1,6,2],
@@ -54,18 +56,21 @@ export function createEngine(ctx,{files={},fetcher=null,rng=Math.random,echo=tru
   thump1:['thump',1],thump2:['thump',2,8],clunk1:['clunk',1],clunk2:['clunk',2],bell:['bell'],siren:['siren'],
   // The player's shoes, ten of each. A walk and a run on every ground (kitchen().steps).
   ...Object.fromEntries(['stone','wet','wood','grass','gravel','snow'].flatMap(g=>[['walk_'+g,['steps',g,0,10]],['run_'+g,['steps',g,1,10]]]))}
- const made=new Map(),asked=new Set()
+ const made=new Map(),asked=new Map()
  function make(name,[f,...args]){
   const b=made.get(name);if(b||asked.has(name))return b||null
   const here=()=>{const b=toBuffer(synth[f](sr,...args));made.set(name,b);return b}
   if(!cook)return here()
-  asked.add(name)
-  cook(f,[sr,...args]).then(x=>made.set(name,toBuffer(x))).catch(()=>{cook=null;asked.clear()})
+  const job=cook(f,[sr,...args]).then(x=>{
+   if(asked.get(name)!==job)return null
+   const buffer=toBuffer(x);made.set(name,buffer);return buffer
+  }).catch(()=>{cook=null;return null}).finally(()=>{if(asked.get(name)===job)asked.delete(name)})
+  asked.set(name,job)
   return null
  }
  const computed=name=>make(name,recipes[name])
- // In the game the common ones are ordered right away, so that the first horn is there in time.
- if(cook)for(const n in recipes)computed(n)
+ // Keep first contact ahead of the long weather loops in the single worker queue.
+ if(cook)for(const n of ['walk_stone','run_stone','tone3','starter','pink','brown'])computed(n)
  // Recorded clips. A file that is missing or broken is remembered and stays silent.
  const store=new Map();let held=0
  function load(name){
@@ -105,13 +110,19 @@ export function createEngine(ctx,{files={},fetcher=null,rng=Math.random,echo=tru
   return out
  }
  function sound(name){
-  if(recipes[name]??=name.includes('/')?spoken(name)||undefined:undefined)return computed(name)
+  if(recipes[name])return computed(name)
+  if(!files[name]&&name.includes('/')&&(recipes[name]=spoken(name)))return computed(name)
   const e=store.get(name)
   if(e&&!(e.state==='missing'&&e.tries<4&&now()>e.again)){e.used=now();return e.buffer}
   load(name);return null
  }
  const player=(buffer,loop,rate)=>{const s=ctx.createBufferSource();s.buffer=buffer;s.loop=loop;s.playbackRate.value=rate;return s}
- const set=(p,v,tau=.06)=>p.setTargetAtTime(v,now(),tau)
+ // Static sources used to enqueue the same filter, gain and pitch ramps on every update.
+ const targets=new WeakMap()
+ function set(p,v,tau=.06){
+  if(targets.get(p)===v)return
+  targets.set(p,v);p.setTargetAtTime(v,now(),tau)
+ }
  // Beds.
  const beds=new Map()
  function bed(name,{sound:id,level,cut=18000,low=0,rate=1,bus='world',tau=.35}){
@@ -132,7 +143,7 @@ export function createEngine(ctx,{files={},fetcher=null,rng=Math.random,echo=tru
   b.level=level
   if(level<.0004&&b.quiet&&now()-b.quiet>4){b.src.stop();b.twin.stop();b.g.disconnect();beds.delete(name);return}
   b.quiet=level<.0004?b.quiet||now():0
-  set(b.g.gain,level,tau);for(const f of [b.lp,b.lp2])set(f.frequency,clamp(cut,60,20000),tau)
+  set(b.g.gain,level,tau);set(b.lp.frequency,cutoff(cut),tau);set(b.lp2.frequency,cutoff(cut),tau)
   if(low){set(b.hp.frequency,low,tau);set(b.hp2.frequency,low,tau)}
   set(b.src.playbackRate,rate,tau);set(b.twin.playbackRate,rate*.983,tau)
  }
@@ -156,7 +167,7 @@ export function createEngine(ctx,{files={},fetcher=null,rng=Math.random,echo=tru
   s.open??=sight(s)
   s.heard=s.level*falloff(p.d,s.ref,s.far)*mix(.3,1,s.open)
   set(s.spot.g.gain,s.heard,tau);if(s.spot.pan)set(s.spot.pan.pan,p.pan,tau)
-  set(s.spot.lp.frequency,Math.min(s.cut||18000,muffle(p.d,s.open,p.front)),tau)
+  set(s.spot.lp.frequency,cutoff(Math.min(s.cut||18000,muffle(p.d,s.open,p.front))),tau)
   const pitch=s.still?1:doppler(ear,s.x,s.z,s.vx,s.vz)
   if(s.run){
    // Behind a car one hears its tail pipe, before it the engine.
@@ -166,7 +177,10 @@ export function createEngine(ctx,{files={},fetcher=null,rng=Math.random,echo=tru
  }
  // What is no longer wanted fades out here, so that what comes in its place can start at once.
  const leaving=[]
- function leave(t,tau=.18){set(t.spot.g.gain,0,tau);t.off=now()+tau*5;leaving.push(t)}
+ function leave(t,tau=.12){
+  set(t.spot.g.gain,0,tau);t.off=now()+tau*5;leaving.push(t)
+  if(leaving.length>TRACKS)end(leaving.shift())
+ }
  function end(t){t.run?t.run.free():t.src.stop();t.spot.free()}
  // wanted: [{key,sound,x,y,z,vx,vz,level,ref,far,rate,cut,bus,motor{kind,rpm,load,tune,seed}}]
  function follow(wanted){
@@ -175,6 +189,9 @@ export function createEngine(ctx,{files={},fetcher=null,rng=Math.random,echo=tru
   // One of the live engines belongs to the player.
   let spare=lab?lab.limit-1:0
   for(let i=leaving.length-1;i>=0;i--)if(now()>leaving[i].off){end(leaving[i]);leaving.splice(i,1)}
+  // Rotate the sample slot once per update, even with exactly 5, 10 or 15 sources.
+  turn=(turn+1)%5
+  let index=0
   for(const w of list){
    let t=tracks.get(w.key)
    const alive=!!(w.motor&&spare>0&&w.reach>(t?.run?.0035:.006)&&(t?.run||lab.count<lab.limit+2))
@@ -195,21 +212,39 @@ export function createEngine(ctx,{files={},fetcher=null,rng=Math.random,echo=tru
    }
    keep.add(w.key)
    Object.assign(t,{x:w.x,y:w.y??1.4,z:w.z,vx:w.vx||0,vz:w.vz||0,level:w.level,ref:w.ref,far:w.far,rate:w.rate||1,cut:w.cut,motor:w.motor})
-   if((turn+tracks.size)%5===0||t.open===undefined){t.goal=sight(Object.assign(t,{d:direction(ear,t.x,t.y,t.z).d}));t.open??=t.goal}
-   turn++;t.open+=(t.goal-t.open)*.18
+   if(index++%5===turn||t.open===undefined){t.d=Math.hypot(t.x-ear.x,t.y-ear.y,t.z-ear.z);t.goal=sight(t);t.open??=t.goal}
+   t.open+=(t.goal-t.open)*.18
    put(t,t.born===now()?.2:.07)
   }
   for(const [k,t] of tracks)if(!keep.has(k)){leave(t);tracks.delete(k)}
  }
- // One sound. cut=[start,seconds] picks a part of a clip.
- function shot(name,{x,y=1.4,z,vx=0,vz=0,level=1,ref=2,far=60,rate=1,cut,part,bus,delay=0}={}){
-  const buffer=sound(name);if(!buffer)return null
-  const s={name,x:x??ear.x,y,z:z??ear.z,vx,vz,level,ref,far,rate,cut,still:!vx&&!vz}
+ // First-use one-shots can arrive just after the trigger. Keep at most one per clip.
+ // Dialogue handles its own cancellation. Never replay a late footfall.
+ const waiting=new Set()
+ function shot(name,options={}){
+  const {x,y=1.4,z,vx=0,vz=0,level=1,ref=2,far=60,rate=1,cut,part,bus,delay=0}=options
+  const s={name,x:x??ear.x,y,z:z??ear.z,vx,vz,level,ref,far,rate,cut,still:!vx&&!vz,bus,open:bus==='voice'||bus==='own'?1:undefined}
   const reach=level*falloff(direction(ear,s.x,s.y,s.z).d,ref,far)
   if(reach<.0015)return null
+  const buffer=sound(name)
+  if(!buffer){
+   const job=asked.get(name)??store.get(name)?.ready
+   if(job&&files[name]?.kind!=='voice'&&!waiting.has(name)&&waiting.size<SHOTS){
+    const at=now(),grace=options.grace??(bus==='own'?.12:.55)
+    if(grace>0){
+     waiting.add(name)
+     job.then(b=>{
+      const age=now()-at
+      if(b&&age<=grace+delay&&ctx.state!=='suspended'&&ctx.state!=='closed')shot(name,{...options,delay:Math.max(0,delay-age),grace:0})
+     }).finally(()=>waiting.delete(name))
+    }
+   }
+   return null
+  }
   if(shots.length>=SHOTS){
-   const weak=shots.reduce((a,b)=>b.heard<a.heard?b:a)
-   if(weak.heard>=reach)return null
+   const priority=q=>q.bus==='voice'&&q.level>0?Infinity:q.heard
+   const weak=shots.reduce((a,b)=>priority(b)<priority(a)?b:a)
+   if(bus!=='voice'&&priority(weak)>=reach)return null
    drop(weak)
   }
   s.spot=spot(bus);s.src=player(buffer,false,rate);s.src.connect(s.spot.lp)
@@ -223,7 +258,7 @@ export function createEngine(ctx,{files={},fetcher=null,rng=Math.random,echo=tru
  function space(name,amount=1){
   const r=ROOMS[name]||ROOMS.out,o=ROOMS.out,a=clamp(amount)
   room=name
-  set(wall.frequency,Math.exp(mix(Math.log(o.cut),Math.log(r.cut),a)),.2);set(world.gain,mix(o.gain,r.gain,a),.2)
+  set(wall.frequency,cutoff(Math.exp(mix(Math.log(o.cut),Math.log(r.cut),a))),.2);set(world.gain,mix(o.gain,r.gain,a),.2)
   if(!conv)return
   if(r.ir!==ir){
    // The echo changes only while it is silent.
@@ -233,7 +268,7 @@ export function createEngine(ctx,{files={},fetcher=null,rng=Math.random,echo=tru
    const b=make('echo '+r.ir,['echo',r.ir]);if(!b)return
    conv.buffer=b;ir=r.ir;space.at=0
   }
-  set(wet.gain,mix(o.wet,r.wet,a),.25)
+  space.at=0;set(wet.gain,mix(o.wet,r.wet,a),.25)
  }
  const motor=engineVoice(ctx,sound,own,live)
  return {ctx,files,load,sound,motor,bed,follow,shot,space,forget,tracks,shots,beds,

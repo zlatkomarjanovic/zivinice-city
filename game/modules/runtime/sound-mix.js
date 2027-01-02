@@ -103,9 +103,16 @@ export function rainMix({rain=0,room='out',inside=1,seat=0,driving=0,speed=0,gre
 // the engine falls quiet for a moment.
 const TOP={petrol:[8.4,15,22.5,30,38,47],diesel:[8,14.5,23,32,42,54],heavy:[4.5,7.5,12,17,23,30]}
 export function gearbox(state,v,a,dt,{idle=800,redline=6400,curve='na'}={},heavy=false){
- const top=heavy?TOP.heavy:curve==='diesel'?TOP.diesel:TOP.petrol,at=g=>redline*v/top[g]*.98
- state.gear??=max(0,top.findIndex(t=>redline*v/t<redline*.45));if(state.rpm===undefined){state.rpm=max(idle,at(state.gear));state.load=.1;state.shift=0}
- v=abs(v);const push=clamp(a/2.6),up=redline*(curve==='diesel'||heavy?.5:.4)*(1+.62*push),down=redline*(curve==='diesel'||heavy?.27:.21)
+ v=abs(v)
+ const top=heavy?TOP.heavy:curve==='diesel'?TOP.diesel:TOP.petrol,at=g=>redline*min(.99,v/top[g]*.98)
+ // A fast vehicle entering audible range may be above the shift point in
+ // every gear. It is already cruising, so never start it in first.
+ if(state.gear==null){
+  const g=top.findIndex(t=>v<t*.45)
+  state.gear=g<0?top.length-1:g
+ }
+ if(state.rpm===undefined){state.rpm=max(idle,at(state.gear));state.load=.1;state.shift=0}
+ const push=clamp(a/2.6),up=redline*(curve==='diesel'||heavy?.5:.4)*(1+.62*push),down=redline*(curve==='diesel'||heavy?.27:.21)
  state.shift-=dt
  if(state.shift<=0){
   if(state.gear<top.length-1&&at(state.gear)>up&&a>-.4){state.gear++;state.shift=heavy?.75:.42}

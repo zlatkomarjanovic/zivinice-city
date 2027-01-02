@@ -165,8 +165,8 @@ export function trafficFlow({inSight,roads,rules,plan,lights,barrier,scene,cars,
  function tick(dt,x,z,yaw,driving,air){
   if(!sim)start()
   clock+=dt;frame++
-  const vx=known&&dt?(x-px)/dt:0,vz=known&&dt?(z-pz)/dt:0,fast=hypot(vx,vz)<90
-  px=x;pz=z;known=true;eye=[x,span?.land?.(x,z)||0,z]
+  const vx=known&&dt?(x-px)/dt:0,vz=known&&dt?(z-pz)/dt:0,speed=hypot(vx,vz),fast=speed<90
+  px=x;pz=z;known=true;eye[0]=x;eye[1]=span?.land?.(x,z)||0;eye[2]=z
   // Everyone outside the solver sees the same pose as the player. Restore the
   // fixed-step centre before any lane, crosswalk or queue decisions are made.
   for(let i=sim.cars.length-1;i>=0;i--){
@@ -174,7 +174,8 @@ export function trafficFlow({inSight,roads,rules,plan,lights,barrier,scene,cars,
    if(c.disabled){sim.remove(c);continue}
    if(c.between){c.x=c.simX;c.z=c.simZ;c.yaw=c.simYaw;c.between=false}
   }
-  const player=air?null:{x,z,yaw,vx:fast?vx:0,vz:fast?vz:0,speed:fast?hypot(vx,vz):0,width:driving?size().width+.09:.35,length:driving?size().length+.08:.35,driving,level:liftGetter()}
+  const playerLevel=liftGetter(),spec=driving&&!air?size():null
+  const player=air?null:{x,z,yaw,vx:fast?vx:0,vz:fast?vz:0,speed:fast?speed:0,width:driving?spec.width+.09:.35,length:driving?spec.length+.08:.35,driving,level:playerLevel}
   // Feed the turning and braking arc into the same predictor as city cars.
   // Do not infer forces from a camera cut, a long pause or an entry into a car.
   if(player&&driving&&lastPlayer?.driving&&dt>0&&dt<.15&&fast&&lastPlayer.speed>1){
@@ -196,10 +197,11 @@ export function trafficFlow({inSight,roads,rules,plan,lights,barrier,scene,cars,
   lag=fixed?lag-n*step:0
   view.length=0;traffic.length=0;sound.near=0
   render.begin()
-  for(const list of parking?[sim.cars,parking.standing()]:[sim.cars])for(const c of list){
+  const darkness=night(),yards=parking?.yards
+  for(let i=-1;i<(yards?.length||0);i++)for(const c of i<0?sim.cars:yards[i].cars){
    if(c.gone||c.disabled)continue
    if(c.look===undefined)dress(c)
-   if(fixed&&list===sim.cars&&c.prevX!==undefined&&!c.off&&abs(c.prevX-c.x)+abs(c.prevZ-c.z)<3){
+   if(fixed&&i<0&&c.prevX!==undefined&&!c.off&&abs(c.prevX-c.x)+abs(c.prevZ-c.z)<3){
     c.simX=c.x;c.simZ=c.z;c.simYaw=c.yaw;c.between=true
     const f=1-lag/interval
     c.x+=(c.prevX-c.x)*f;c.z+=(c.prevZ-c.z)*f;c.yaw+=wrap(c.prevYaw-c.yaw)*f
@@ -220,7 +222,7 @@ export function trafficFlow({inSight,roads,rules,plan,lights,barrier,scene,cars,
    c.px=X;c.pz=Z;c.pyaw=ang
    view.push(c)
    if(d2<50**2&&!c.off)sound.near++
-   if(abs(level-liftGetter())<1.85&&d2<22**2)traffic.push(c)
+   if(d2<22**2&&abs(level-playerLevel)<1.85)traffic.push(c)
    if(!c.off&&player?.driving&&d2<22**2&&player.speed>15&&clock-hornAt>2.8&&abs(level-player.level)<1.85){
     const dx=X-x,dz=Z-z,ux=player.vx/player.speed,uz=player.vz/player.speed
     if(dx*ux+dz*uz>0&&abs(dx*uz-dz*ux)<2.75&&player.speed-speed>7){
@@ -243,7 +245,7 @@ export function trafficFlow({inSight,roads,rules,plan,lights,barrier,scene,cars,
    c.renderY=o.position.y
    if(inSight&&!inSight(o.position))continue
    const braking=!c.off&&(c.a<-.7||c.v<.32),blink=!c.off&&c.signal&&((clock*1.47+c.id*.371)%1)<.49?c.signal:0
-   render.add(o,d2,street?c.look:c.paint,braking,c.off?-1:night(),c.rolling,c.steer,blink)
+   render.add(o,d2,street?c.look:c.paint,braking,c.off?-1:darkness,c.rolling,c.steer,blink)
   }
   render.end()
  }

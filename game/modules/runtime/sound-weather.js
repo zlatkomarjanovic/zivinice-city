@@ -157,7 +157,24 @@ export function skyShop(){
   let m=0;for(const v of x)m+=v/n;for(let i=0;i<n;i++)x[i]-=m
   return x
  }
- return {shower,thunder,road,GROUND,ROAD}
+ // A bubble's pitch rises as it collapses. Wrap the whole tail over the
+ // boundary to keep both the jet and the surface ripple seamless.
+ function water(sr,basin=false){
+  const rnd=random(basin?811:991),seconds=basin?7.3:5.9,n=round(sr*seconds)
+  const x=level(band(n,rnd,basin?300:570,basin?2450:3200,sr),basin?.035:.018)
+  for(let i=0;i<n;i++)x[i]*=.82+.12*sin(6*PI*i/n)+.06*sin(22*PI*i/n)
+  for(let k=0;k<seconds*(basin?730:245);k++){
+   const at=floor(n*rnd()),size=rnd(),hz=(basin?370:670)*pow(5,1-size)
+   const decay=sr*(.0017+.007*size*size),phase=2*PI*hz/sr
+   const force=(.02+.12*rnd()**3)*(1-.5*size)
+   for(let j=0;j<decay*5;j++){
+    const t=j/decay
+    x[(at+j)%n]+=force*min(1,t*9)*exp(-t)*sin(phase*j*(1+.045*t))
+   }
+  }
+  return level(x,.066)
+ }
+ return {shower,thunder,road,water,GROUND,ROAD}
 }
-export const {shower,thunder,road,GROUND,ROAD}=skyShop()
+export const {shower,thunder,road,water,GROUND,ROAD}=skyShop()
 export const SURFACES=Object.keys(GROUND)

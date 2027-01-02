@@ -1,6 +1,6 @@
 import {breakShop,slide} from './sound-break.js'
 import {engine,starter,crackle,blowoff,whistle,grind,crash,thump,clunk,motorShop} from './engine-sound.js'
-import {shower,thunder,road,skyShop} from './sound-weather.js'
+import {shower,thunder,road,water,skyShop} from './sound-weather.js'
 // Sounds that are computed instead of recorded: wind, steps, horn, siren, crossing bell and
 // the echo of rooms, and with the shops of other files engines, rain, thunder, tyres and doors. Every function returns plain
 // Float32Arrays. Loops close on themselves because all writing wraps around.
@@ -129,7 +129,7 @@ export function kitchen(){
 }
 export const {noise,steps,horn,siren,bell,echo}=kitchen()
 // Engines and crashes, the weather and doors have shops of their own.
-export {engine,starter,crackle,blowoff,whistle,grind,crash,thump,clunk,motorShop,shower,thunder,road,skyShop,slide}
+export {engine,starter,crackle,blowoff,whistle,grind,crash,thump,clunk,motorShop,shower,thunder,road,water,skyShop,slide}
 // cook('shower',[32000,'leaves',1]) answers with the samples, computed beside the page. Null when the
 // browser gives no worker: then the engine computes on the page as before.
 export function worker(){

@@ -62,7 +62,8 @@ export function attachCrossings(graph,rows){
 
 export function drivers(graph,{seed=7,dims,pick,lights=()=>2,rail=null,density,level=null,open=null,seen=()=>true,limit=72,view=DRIVE.view,log=null,careful=true}={}){
  const rnd=random(seed),cars=[],tmp=[0,0],tmp2=[0,0]
- const asked=new Set(),around=neighbours(),firstInLane=new Map()
+ const asked=[],around=neighbours(),firstInLane=new Map()
+ const priority=(a,b)=>b.m.from.rank-a.m.from.rank||b.car.wait-a.car.wait||a.dist-b.dist
  let near=[],atX=1e9,atZ=1e9,clock=0,count=0,goal=0,seeded=false,frame=0
  const stats={made:0,left:0,freed:0,home:0}
  const spacing=l=>l.w>=7?88:l.w>=6?120:175
@@ -200,7 +201,6 @@ export function drivers(graph,{seed=7,dims,pick,lights=()=>2,rail=null,density,l
   const m=c.path[k],j=m.junction,light=m.from.light?lights(m.from,m):2
   if(light!==2)return 'red'
   const {conflicts}=m
-  if(!depth)c.pass=[]
   for(const o of j.cars){
    if(o===c)continue
    const mo=o.permits.find(q=>q.junction===j),hit=conflicts.get(mo)
@@ -313,37 +313,40 @@ export function drivers(graph,{seed=7,dims,pick,lights=()=>2,rail=null,density,l
  function step(dt,env){
   frame++;clock+=dt
   const {x,z}=env,jump=hypot(x-atX,z-atZ),obstacles=env.obstacles||[]
-  for(const j of asked)j.asks=[]
-  asked.clear()
+  for(const j of asked)j.asks.length=0
+  asked.length=0
   if(jump>25||!near.length&&!seeded){
    if(jump>90&&seeded)for(const c of [...cars])if(hypot(c.x-x,c.z-z)>view)remove(c)
    local(x,z)
    if(jump>90||!seeded){seeded=true;populate(x,z,env.flow??1,true,obstacles)}
   }
-  for(const c of [...cars]){
+  for(let i=0;i<cars.length;){
+   const c=cars[i]
    c.d=hypot(c.x-x,c.z-z)
-   if(c.d>view+18||c.done==='exit'||cars.length>min(limit,goal*(env.flow??1))+3&&c.d>90&&!seen(c.x,c.z)||c.done==='home'&&c.d>45&&!seen(c.x,c.z)){if(c.yard?.live&&c.d<280)continue;remove(c)}
+   if((c.d>view+18||c.done==='exit'||cars.length>min(limit,goal*(env.flow??1))+3&&c.d>90&&!seen(c.x,c.z)||c.done==='home'&&c.d>45&&!seen(c.x,c.z))&&!(c.yard?.live&&c.d<280))remove(c)
+   else i++
   }
   populate(x,z,env.flow??1,false,obstacles)
   around.build(cars);firstInLane.clear()
   // Who comes up to which junction.
-  const busy=new Set()
   for(const c of cars){
-   c.also=[];c.next=null
+   c.next=null
    for(let k=max(1,c.on);k<c.path.length;k++){
     const m=c.path[k]
     if(m.kind!=='move'||!m.junction.busy||c.permits.includes(m))continue
     const d=stopAt(c,k)-c.u-c.length
     // Already standing over the line without a permit: ask at once.
     if(c.from[k]+m.len<c.u-c.length)continue
-    c.next={car:c,m,k,dist:d};const j=m.junction
-    if(!busy.has(j)){busy.add(j);asked.add(j)}
+    // One request per driver. The first request schedules this junction.
+    const q=c.request??={car:c,m,k,dist:d},j=m.junction
+    q.m=m;q.k=k;q.dist=d;c.next=q
+    if(!j.asks.length)asked.push(j)
     firstInLane.set(m.from,min(d,firstInLane.get(m.from)??Infinity))
     j.asks.push(c.next);break
    }
   }
-  for(const j of busy){
-   j.asks.sort((a,b)=>b.m.from.rank-a.m.from.rank||b.car.wait-a.car.wait||a.dist-b.dist)
+  for(const j of asked){
+   if(j.asks.length>1)j.asks.sort(priority)
    if(j.let&&(j.let.gone||j.let.next?.m.junction!==j||j.let.why==='space'||j.let.why==='red'))j.let=null
    if(!j.let)for(const q of j.asks)if((q.car.wait>16&&q.car.why==='yield'||q.car.wait>60&&q.car.why==='cross')&&q.dist<3){j.let=q.car;break}
    for(const q of j.asks){
@@ -351,16 +354,26 @@ export function drivers(graph,{seed=7,dims,pick,lights=()=>2,rail=null,density,l
     if(q.dist>c.v*c.v/4.2+c.v*1.3+5){if(c.why!=='way')c.why='';continue}
     // Somebody of the same lane is first.
     if(firstInLane.get(q.m.from)<q.dist-.5){c.why='row';continue}
-    c.also.length=0
+    c.also??=[];c.also.length=0
+    c.pass??=[];c.pass.length=0
     c.why=allowed(c,q.k,q.dist,0,env)
     // Whom he passes there stays put until he is through.
     if(c.why==='')for(const o of c.pass){o.stay=c;o.stayAt=j;o.staySince=clock}
-    if(c.why==='')for(const m of [q.m,...c.also])if(!c.permits.includes(m)){c.permits.push(m);m.junction.cars.add(c);if(j.let===c)j.let=null}
+    if(c.why==='')for(let i=-1;i<c.also.length;i++){
+     const m=i<0?q.m:c.also[i]
+     if(!c.permits.includes(m)){c.permits.push(m);m.junction.cars.add(c);if(j.let===c)j.let=null}
+    }
    }
   }
   if(careful)care.look(env,obstacles,clock)
   for(const c of cars){if(careful&&!c.off&&!c.done)care.judge(c,dt,env,obstacles);plan(c,dt,env,obstacles)}
-  for(const c of cars){const old=around.cell(c);move(c,dt,env,obstacles);around.moved(c,old)}
+  // A gridlocked driver may leave during move(). Advance only if its
+  // successor did not just slide into the slot, otherwise it misses a tick.
+  for(let i=0;i<cars.length;){
+   const c=cars[i],old=around.cell(c)
+   move(c,dt,env,obstacles);around.moved(c,old)
+   if(cars[i]===c)i++
+  }
  }
  function plan(c,dt,env,obstacles){
   const front=c.u+c.length,v=c.v
@@ -482,8 +495,8 @@ export function drivers(graph,{seed=7,dims,pick,lights=()=>2,rail=null,density,l
   // Stay put for the one who passes, unless he does not get on himself.
   if(c.stay&&(c.stay.gone||clock-c.staySince>8&&c.stay.still>5||!c.stayAt.cars.has(c.stay)))c.stay=null
   let v=max(0,c.v+c.a*dt);if(c.stay)v=0;if(v<.05&&c.a<=.05||c.rest>clock||c.done==='home'||c.done==='bay')v=0
-  const back=[c.u,c.x,c.z,c.yaw,c.on],w=c.lead&&!c.lead.path?c.lead:null,beside=c.shift||0,slip=c.slip
   if(v>0){
+   const u=c.u,x=c.x,z=c.z,yaw=c.yaw,on=c.on,w=c.lead&&!c.lead.path?c.lead:null,beside=c.shift||0,slip=c.slip
    if(careful)care.sway(c,dt,v)
    c.u+=(c.v+v)/2*dt;pose(c)
    // Never into a body that is not touched yet.
@@ -493,12 +506,12 @@ export function drivers(graph,{seed=7,dims,pick,lights=()=>2,rail=null,density,l
     if(o===c||abs(o.level-c.level)>=1.85)continue
     for(let j=0;j<3;j++){
      const r=j===0?room:j===1?-.04:-.07
-     if(overlap(c.x,c.z,c.yaw,c,o,r)&&!overlap(back[1],back[2],back[3],c,o,r)){hit=o;break}
+     if(overlap(c.x,c.z,c.yaw,c,o,r)&&!overlap(x,z,yaw,c,o,r)){hit=o;break}
     }
     if(hit)break
    }
-   if(!hit&&env.player&&abs((env.player.level||0)-(c.level||0))<1.85&&overlap(c.x,c.z,c.yaw,c,env.player,.03)&&!overlap(back[1],back[2],back[3],c,env.player,.03))hit=env.player
-   if(!hit&&w&&overlap(c.x,c.z,c.yaw,c,w,.02)&&!overlap(back[1],back[2],back[3],c,w,.02))hit=w
+   if(!hit&&env.player&&abs((env.player.level||0)-(c.level||0))<1.85&&overlap(c.x,c.z,c.yaw,c,env.player,.03)&&!overlap(x,z,yaw,c,env.player,.03))hit=env.player
+   if(!hit&&w&&overlap(c.x,c.z,c.yaw,c,w,.02)&&!overlap(x,z,yaw,c,w,.02))hit=w
    if(!hit&&c.passing)for(const b of c.passing.keys())if(overlap(c.x,c.z,c.yaw,c,{x:b.x,z:b.z,yaw:0,width:.22,length:.22},-.03)){hit=b;c.passing.delete(b);break}
    // The shoulder can be occupied between two planning ticks (e.g. a
    // pedestrian stepping off the kerb). Check only active lateral moves.
@@ -509,10 +522,10 @@ export function drivers(graph,{seed=7,dims,pick,lights=()=>2,rail=null,density,l
    if(!hit&&(c.shoulder||c.shift!==beside&&(c.shift||beside))){
     outside:for(const list of obstacles)for(const b of list){
      if(b.disabled||abs((b.level||0)-(c.level||0))>1.85||abs(b.x-c.x)+abs(b.z-c.z)>14)continue
-     if(overlap(c.x,c.z,c.yaw,c,b,.02)&&!overlap(back[1],back[2],back[3],c,b,.02)){hit=b;break outside}
+     if(overlap(c.x,c.z,c.yaw,c,b,.02)&&!overlap(x,z,yaw,c,b,.02)){hit=b;break outside}
     }
    }
-   if(hit){[c.u,c.x,c.z,c.yaw,c.on]=back;c.shift=beside;c.slip=slip;c.sway=0;c.careUntil=0;v=0;c.a=0;c.cause='hold';c.lead=hit;c.held=hit;c.heldAt=clock;c.rest=clock+.5;stats.held=(stats.held||0)+1}
+   if(hit){c.u=u;c.x=x;c.z=z;c.yaw=yaw;c.on=on;c.shift=beside;c.slip=slip;c.sway=0;c.careUntil=0;v=0;c.a=0;c.cause='hold';c.lead=hit;c.held=hit;c.heldAt=clock;c.rest=clock+.5;stats.held=(stats.held||0)+1}
   }
   c.v=v;if(level)c.level=level(c.x,c.z,c.yaw);else c.level=0
   // Permits end behind the junction. One that cannot be used goes back.
@@ -547,7 +560,7 @@ export function drivers(graph,{seed=7,dims,pick,lights=()=>2,rail=null,density,l
   if(c.still<24||excused(c))return
   if(c.d>60&&!seen(c.x,c.z)||c.d>150&&c.still>60){stats.freed++;log?.freed?.(c);remove(c);return}
   // Two that stand in each other's way: whoever is still on his lane, or came later, rolls back.
-  const other=[...cars].find(q=>q!==c&&q.still>8&&(q.lead===c||q.held===c&&clock-q.heldAt<2)&&(q===o||c.held===q&&clock-c.heldAt<2||o?.path===undefined))
+  const other=cars.find(q=>q!==c&&q.still>8&&(q.lead===c||q.held===c&&clock-q.heldAt<2)&&(q===o||c.held===q&&clock-c.heldAt<2||o?.path===undefined))
   if(other&&clock>(c.tried||0)){
    const mine=c.path[c.on].kind==='lane',his=other.path[other.on].kind==='lane'
    if(mine!==his?mine:c.id>other.id||other.triedAt>clock-12){c.retreat=1.8;c.tried=clock+14;c.triedAt=clock;return}

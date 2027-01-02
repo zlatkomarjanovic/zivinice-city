@@ -106,6 +106,8 @@ let share=0
 // ---- a car in traffic changes gear ----
 for(const [spec,heavy] of [[{idle:800,redline:6400}],[{idle:850,redline:4800,curve:'diesel'}],[{idle:600,redline:2500,curve:'diesel'},true]]){
  const q={};let v=0,top=0,gears=new Set(),jump=0,old=null
+ const passing=gearbox({},28,0,.05,spec,heavy)
+ assert.ok(passing.gear===5&&passing.rpm<=spec.redline,'fast entry does not rev through first gear')
  for(let t=0;t<40;t+=.05){const a=t<20?(heavy?.9:1.9)*Math.max(0,1-v/16):t<26?0:-1.8;v=Math.max(0,v+a*.05);gearbox(q,v,a,.05,spec,heavy);top=Math.max(top,q.rpm);gears.add(q.gear);if(old)jump=Math.max(jump,Math.abs(q.rpm-old));old=q.rpm;assert.ok(q.load>=0&&q.load<=1)}
  assert.ok(gears.size>=3&&top<spec.redline*.85&&jump<spec.redline*.22,`${gears.size} gears, ${top|0} rpm, step ${jump|0}`);assert.ok(Math.abs(q.rpm-spec.idle)<60,'it idles at the end')
 }
@@ -151,7 +153,7 @@ assert.ok(gusts.level('tyres')>0)
 const wet=await live({weather:{rain:1,wet:.9,wind:.6}});assert.ok(wet.level('rain/asphalt/1')>.15);assert.ok([...noon.engine.beds.keys()].every(k=>!k.startsWith('rain')))
 const drizzle=await live({weather:{rain:.25,wet:.5,wind:.3}});assert.ok(drizzle.level('rain/asphalt/0')>4*drizzle.level('rain/asphalt/1'),'few drops, not a faint downpour')
 {const inCar=await live({weather:{rain:1,wet:.9},room:'cabin',seat:true,driving:true,car:{x:0,z:0,speed:12,gear:2,slip:0}}),behind=await live({weather:{rain:1,wet:.9},driving:true,car:{x:0,z:0,speed:12,gear:2,slip:0}}),shop=await live({weather:{rain:1,wet:.9},room:'shop',inside:1,walls:.7})
- assert.ok(inCar.level('rain/cabin/1')>.3&&!behind.level('rain/cabin/1')&&behind.level('rain/car/1')>0&&inCar.engine.nodes.wall.frequency.value<1400&&behind.engine.nodes.wall.frequency.value>9000,'the seat is a room, the camera behind the car is not')
+ assert.ok(inCar.level('rain/cabin/1')>.3&&!behind.level('rain/cabin/1')&&behind.level('rain/car/1')>0&&inCar.engine.nodes.wall.frequency.value<1400&&behind.engine.nodes.wall.frequency.value===Math.min(18000,behind.ctx.sampleRate*.495),'the seat is a room, the camera behind the car is not')
  const sheltered=async rainRoom=>live({weather:{rain:1,wet:1},rainRoom,room:'cabin',seat:true,driving:true,car:{x:0,z:0,speed:12,gear:2,slip:0}},3)
  const garage=await sheltered('garage'),bridge=await sheltered('passage')
  for(const n of ['screen','cabin']){
@@ -216,8 +218,41 @@ const none=await live({...town(30,10),weather:{wind:.38}},5,5,{});assert.ok(none
 {const ctx=new Context(),e=createEngine(ctx,{files:{a:{url:'/a/x.m4a',kind:'shots'}},fetcher:async()=>{throw Error('404')}});assert.equal(e.shot('a',{x:1,z:1}),null);assert.equal(await e.load('a'),null);assert.ok(e.missing('a'));assert.equal(e.shot('a',{x:1,z:1}),null);assert.equal(e.shot('nema',{x:1,z:1}),null)
  let asked=0;const f=createEngine(ctx,{files:{a:{url:'/a/x.m4a',kind:'shots'}},fetcher:async()=>{if(++asked<2)throw Error('busy');return new ArrayBuffer(8)}});for(let i=0;i<5;i++){f.sound('a');await f.idle()}assert.equal(asked,1);ctx.currentTime+=31;f.sound('a');await f.idle();assert.equal(asked,2);assert.ok(f.sound('a'),'a file that failed once is asked for again')}
 // With a worker every computed sound comes a moment later, and without one after all when it fails.
-{const ctx=new Context(),jobs=[],e=createEngine(ctx,{cook:(f,args)=>{jobs.push(f);return Promise.resolve(synth[f](...args))}});assert.equal(e.sound('pink'),null);assert.equal(e.sound('pink'),null);await later(0);assert.ok(e.sound('pink'));e.space('hall');await later(0);e.space('hall');assert.equal(jobs.filter(f=>f==='echo').length,1);assert.equal(jobs.filter(f=>f==='noise').length,3,'each once')
+{const ctx=new Context(),jobs=[],e=createEngine(ctx,{cook:(f,args)=>{jobs.push(f);return Promise.resolve(synth[f](...args))}});assert.equal(e.sound('pink'),null);assert.equal(e.sound('pink'),null);await later(0);assert.ok(e.sound('pink'));e.space('hall');await later(0);e.space('hall');assert.equal(jobs.filter(f=>f==='echo').length,1);assert.equal(jobs.filter(f=>f==='noise').length,2,'only pink and brown are prewarmed')
  const bad=createEngine(ctx,{cook:()=>Promise.reject(Error('no worker'))});bad.sound('pink');await later(0);assert.ok(bad.sound('pink'))}
+// One delayed foreground event per cold clip. Old contacts cannot play out of time.
+{
+ const ctx=new Context(),files={door:{url:'/door',kind:'shots'},late:{url:'/late',kind:'shots'}}
+ const e=createEngine(ctx,{files,fetcher:async()=>new ArrayBuffer(8)})
+ e.listen(ear)
+ e.shot('door');e.shot('door');e.shot('late',{grace:.02})
+ ctx.currentTime+=.04;await e.idle()
+ assert.deepEqual(e.shots.map(s=>s.name),['door'])
+ const sc=createScene(e,{rng:random(23)})
+ const walk={x:2,z:1,y:0,moved:0,grounded:true,landed:6}
+ sc.tick(.05,{ear,walk,hour:13,floor:'grass'})
+ const feet=e.shots.filter(s=>s.name==='run_grass')
+ assert.equal(feet.length,2,'standing jump lands with weight on both shoes')
+ assert.ok(feet[0].x>1.8&&feet[1].start>feet[0].start,'footstep at actor, not camera')
+ ctx.currentTime+=.05;sc.tick(.05,{ear,hour:13,walk:{...walk,grounded:false}})
+ assert.equal(e.shots.filter(s=>s.name==='run_grass').length,2)
+ const water=[{key:'park',x:6,y:.5,z:2,ref:4,far:30,level:.4}]
+ const parked=Array.from({length:12},(_,i)=>({x:1,z:i,id:i,off:true}))
+ sc.tick(.05,{ear,hour:9,traffic:[...parked,{x:23,z:2,vx:2,id:77}]})
+ assert.ok(e.tracks.has('e77'),'a parked row cannot silence a car passing behind it')
+ sc.tick(.05,{ear,hour:9,water});assert.ok(e.tracks.get('park').spot.pan.pan.value>0)
+ sc.tick(.05,{ear:{...ear,x:50},hour:9,water});assert.ok(!e.tracks.has('park'))
+}
+{
+ const ctx=new Context(),e=createEngine(ctx)
+ const five=Array.from({length:5},(_,i)=>({key:i,sound:'pink',x:6+i,z:0,y:1,ref:2,far:40,level:.2}))
+ e.listen(ear,()=>false);e.follow(five)
+ e.listen(ear,()=>true)
+ for(let i=0;i<5;i++){ctx.currentTime+=.05;e.follow(five)}
+ assert.ok([...e.tracks.values()].every(t=>t.open<1),'every source checks for new walls')
+ for(let i=0;i<80;i++){ctx.currentTime+=.02;e.follow(five.map(t=>({...t,key:5*(i+1)+t.key})))}
+ assert.ok(ctx.running<=TRACKS+five.length,'fading voices bounded through rapid travel')
+}
 // ---- spoken lines ----
 {const ctx=new Context(),e=createEngine(ctx,{files:{},fetcher:async()=>new ArrayBuffer(8)}),empty=createVoices(e,[]);assert.equal(empty.ready,false);assert.equal(empty.say('kafa-01',{x:1,z:1}),0)
  const rows=[{id:'k1',speaker:'s01',tags:['cafe'],hour:[10,18],weather:[],loudness:'normal',takes:[{url:'/a/k1.mp3',seconds:2},{url:'/a/k1b.mp3',seconds:2.5}]},{id:'k2',speaker:'s04',tags:['cafe'],hour:[22,2],weather:['zima'],loudness:'quiet',takes:[{url:'/a/k2.mp3',seconds:2}]}]
@@ -266,7 +301,9 @@ clearInterval(beat);await later(1700);assert.ok(!s.paused,'a slow computer makes
 p.fire('keydown',{code:'KeyU',defaultPrevented:true});assert.equal(s.on,true,'history shortcut does not mute the town')
 p.doc.body={classList:{contains:k=>k==='historyView'}}
 p.fire('keydown',{code:'KeyU'});assert.equal(s.on,true,'do not toggle sound inside history')
+s.tick(.05,true);assert.ok(s.paused,'the separate timeline mix owns the speakers')
 delete p.doc.body
+s.tick(.05,false);assert.ok(!s.paused,'town returns after history')
 p.fire('keydown',{code:'KeyU'});assert.equal(s.on,false);assert.equal(p.button.attrs['aria-pressed'],'false');assert.equal(JSON.parse(p.box.get('zv-sound')).on,false)
 p.slider.value='35';p.slider.l.input();assert.equal(s.on,true);assert.equal(JSON.parse(p.box.get('zv-sound')).volume,35)
 p.fire('keydown',{code:'KeyU'});const q=page();q.box.set('zv-sound',p.box.get('zv-sound'));contexts=0;const again=make(q);q.fire('pointerup');assert.equal(contexts,0,'muted stays muted and starts nothing');assert.equal(again.volume,35);assert.equal(+q.slider.value,35);assert.equal(q.button.attrs['aria-pressed'],'false')

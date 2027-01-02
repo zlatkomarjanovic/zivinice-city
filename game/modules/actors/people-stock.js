@@ -86,12 +86,20 @@ export function peopleStock(doc,{renderer=null,load=loadFile,limit=doc.people.le
   }
  }
  // Wishes of this frame: the nearest person without a body goes first.
- const wishes=new Map(),ready=[];let running=0,layers=0,clock=0
+ const wishes=[],requests=people.map(p=>({p,frame:-1,distance:0,near:false})),ready=[]
+ let running=0,layers=0,clock=0,loadingNear=0
+ const byDistance=(a,b)=>a.distance-b.distance
  function wish(p,distance,near=false){
   if(p.state===9)return
-  const old=wishes.get(p)
-  if(!old||old[0]>distance)wishes.set(p,[distance,near||old?.[1]])
-  else if(near)old[1]=true
+  // Multiple people can share one outfit. Keep one record per outfit,
+  // including when a frame is skipped because all download slots are busy.
+  const q=requests[p.index]
+  if(q.frame!==clock){
+   q.frame=clock;q.distance=distance;q.near=near;wishes.push(q)
+  }else{
+   if(distance<q.distance)q.distance=distance
+   if(near)q.near=true
+  }
  }
  async function fetchBody(p){
   p.state=1
@@ -108,7 +116,7 @@ export function peopleStock(doc,{renderer=null,load=loadFile,limit=doc.people.le
   return createImageBitmap(blob,{...w&&{resizeWidth:w,resizeHeight:h,resizeQuality:'high'},premultiplyAlpha:'none',colorSpaceConversion:'none'})
  }
  async function fetchNear(p){
-  p.near={state:1,used:clock}
+  loadingNear++;p.near={state:1,used:clock}
   try{
    const [body,colour,normal]=await Promise.all([load(p.files[1]),picture(p.files[2],...small?[1024,512]:[]),picture(p.files[3],...small?[512,256]:[])])
    stats.bytes+=body.length
@@ -120,6 +128,7 @@ export function peopleStock(doc,{renderer=null,load=loadFile,limit=doc.people.le
    Object.assign(p.near,{state:2,geometry:nearGeometry(body),map,normalMap,material:material(map,normalMap)})
    stats.near++
   }catch(e){p.near={state:9,used:clock};console.error('[people] '+p.id+' near',e)}
+  finally{loadingNear--}
  }
  function release(p){
   const n=p.near;p.near=null;stats.near--
@@ -130,11 +139,10 @@ export function peopleStock(doc,{renderer=null,load=loadFile,limit=doc.people.le
   clock++
   // One upload in a frame, so that arriving in a full street does not stutter.
   ready.shift()?.()
-  if(running<3&&wishes.size){
-   const list=[...wishes].sort((a,b)=>a[1][0]-b[1][0])
-   let rank=0,held=0
-   for(const p of people)if(p.near&&p.near.state<9)held++
-   for(const [p,[,wanted]] of list){
+  if(running<3&&wishes.length){
+   if(wishes.length>1)wishes.sort(byDistance)
+   let rank=0,held=stats.near+loadingNear
+   for(const {p,near:wanted} of wishes){
     // Only the closest bodies are worth 14 MB, whoever else is around.
     const near=wanted&&rank++<NEAR_KEPT-2&&(p.near||held<NEAR_KEPT)
     if(near&&p.near?.state===2)p.near.used=clock
@@ -145,11 +153,11 @@ export function peopleStock(doc,{renderer=null,load=loadFile,limit=doc.people.le
     if(job){running++;job.finally(()=>running--)}
    }
   }
-  wishes.clear()
-  const held=people.filter(p=>p.near?.state===2)
-  if(held.length>=NEAR_KEPT){
-   const old=held.filter(p=>!inUse(p)).sort((a,b)=>a.near.used-b.near.used)[0]
-   if(old&&clock-old.near.used>90)release(old)
+  wishes.length=0
+  if(stats.near>=NEAR_KEPT){
+   let old=null
+   for(const p of people)if(p.near?.state===2&&clock-p.near.used>90&&(!old||p.near.used<old.near.used)&&!inUse(p))old=p
+   if(old)release(old)
   }
  }
  return {doc,people,poses,flesh,skins,wish,tend,stats,joints:JOINTS,touch:p=>{if(p.near)p.near.used=clock},busy:()=>running+ready.length,

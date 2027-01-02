@@ -14,7 +14,7 @@
 import {reliefRows} from './relief.js'
 import {lieRows} from './surface-weather.js'
 import {startRadius,SPAWN_RADIUS} from './street-pass.js'
-import {createCity,firstTileRank} from './city.js'
+import {createCity,firstTileRank,tileIndex} from './city.js'
 import {createSurface} from './surface.js'
 import {zoneSource} from './atlas-zones.js'
 import {openMaterials} from './material-files.js'
@@ -63,7 +63,7 @@ export async function fetchAhead(desk,source,start=[134,-288],lanes=4){
  // latencies. Neither of the two critical request chains waits for the other.
  const terrain=indexReady.then(data=>{
   if(!data)return
-  const map=JSON.parse(new TextDecoder().decode(data)),[x,z]=start
+  const map=tileIndex(data),[x,z]=start
   const distance=t=>startRadius(t,x,z)
   const near=[]
   for(const t of map.tiles){
@@ -88,6 +88,9 @@ export async function fetchAhead(desk,source,start=[134,-288],lanes=4){
  if(A)list.push(mat(A.tail));if(doc.noise&&globalThis.zvWeatherBytes?.url!==mat(doc.noise.file))list.push(mat(doc.noise.file))
  // Only openMaterials schedules larger mips. Its queue is bounded by GPU consumption.
  list.push(url('rooms/rooms.json'))
+ // Reserve a spare lane for the room pictures while the scene is being
+ // assembled. Older builds without a room pack only probe the descriptor.
+ if(source.files?.['rooms/rooms.bin'])list.push(url('rooms/rooms.bin'))
  return desk.ahead(list,{lanes})
  })
  await Promise.all([first,terrain,textures])
@@ -132,9 +135,17 @@ export async function openTown({T,renderer,scene,source,desk=null,reduced=false,
   if(!lean&&profile!=='low')m.stats.relief=reliefRows(m.doc,cells);else lieRows(m.doc,cells)
   m.table.needsUpdate=true;return m
  })
- // The rooms behind the windows are 5 MB. The town does not wait for them, they light up when they come.
+ // Start alongside the prototype worker. Only build textures once the
+ // scene is available. A failed optional download keeps the plain windows.
  let loadRooms
- const roomsReady=new Promise(r=>loadRooms=r).then(()=>optional('rooms/rooms.json','json')).then(async meta=>{const data=meta&&await optional('rooms/rooms.bin');return data?roomSet(T,data,meta,materialsPacked(renderer)):null}).catch(error=>{console.warn('[town] rooms',error);return null})
+ const roomsReady=new Promise(r=>loadRooms=r).then(async()=>{
+  const file='rooms/rooms.bin'
+  const data=source.files?.[file]?optional(file):null
+  const meta=await optional('rooms/rooms.json','json')
+  if(!meta)return null
+  const bytes=await (data||optional(file))
+  return bytes?roomSet(T,bytes,meta,materialsPacked(renderer)):null
+ }).catch(error=>{console.warn('[town] rooms',error);return null})
  const stamp=(k,job)=>job.then(v=>{performance.mark('zv:town-'+k);return v})
  let [materials,replaced,orchard,houses,first]=await Promise.all([
   stamp('materials',library()),
@@ -188,7 +199,7 @@ export async function openTown({T,renderer,scene,source,desk=null,reduced=false,
    city=createCity({T,renderer,scene,base:source,surface,profile,target,edits,desk,houses,quick,street:walk?materials:null})
    city.row=name=>materials.row(name)
    city.rows=()=>materials.doc.rows
-   city.booted.then(()=>loadRooms(),()=>{})
+   loadRooms()
    return city.booted
   },
   // Called after construction and again for a while, because some modules add

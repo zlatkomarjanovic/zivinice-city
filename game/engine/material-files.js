@@ -130,8 +130,12 @@ export async function openMaterials({T,renderer,load,size=1024,compressed=suppor
   const d=atlasTail;let o=0
   for(let m=A.big;m<A.levels;m++){
    const c=block(A.size>>m)
-   for(let p=0;p<A.pages;p++){
-    s.put(m-half,p,1,d.subarray(o,o+c));o+=c
+   // Tail pages are consecutive within each mip. As with the scan maps,
+   // send one compressed 3D slice per level. Keep CPU decoding incremental.
+   const batch=compressed?A.pages:1
+   for(let p=0;p<A.pages;p+=batch){
+    const length=c*batch
+    s.put(m-half,p,batch,d.subarray(o,o+length));o+=length
     if(!compressed&&performance.now()>=until)await breathe()
    }
   }

@@ -4,13 +4,38 @@ import {readFileSync} from 'node:fs'
 import {gunzipSync} from 'node:zlib'
 import {setTimeout as wait} from 'node:timers/promises'
 import {zones} from './atlas-zone-data.js'
+import {openMaterials} from './material-files.js'
+import * as T from 'three'
 import {matchingZones,pageOrder,scanLoader,zoneSource,zoneStream} from './atlas-zones.js'
 
-const read=path=>readFileSync('../Deliverables/Files'+path)
+const read=path=>readFileSync((process.env.ZV_STAGE||'../Deliverables/Files')+path)
 const pins=JSON.parse(readFileSync('public-world.json'))
 const {city}=JSON.parse(gunzipSync(read(pins.world.url)))
 const raw=f=>read(city.files['mat/'+f])
 const doc=JSON.parse(raw('materials.json'))
+// Check the initial compressed uploads independently of the streamed mips.
+// Each mip must contain the entire set of pages in its original order.
+for(const size of [512,1024]){
+ let slot=0
+ const got=[],gl={
+  createTexture(){return ++slot},getExtension(n){return n.includes('anisotropic')?null:{}},
+  texStorage3D(){},texParameteri(){},deleteTexture(){},
+  compressedTexSubImage3D(target,mip,x,y,z,w,h,n,format,d){
+   if(slot!==4)return
+   assert.equal(n,doc.atlas.pages)
+   assert.equal(d.length,n*w*h)
+   assert.equal(w,doc.atlas.size>>(mip+(size===512?1:0)))
+   got.push(d)
+  }
+ }
+ const renderer={getContext:()=>gl,state:{bindTexture(){}},properties:{get:()=>({})}}
+ const load=async f=>/\.m\d+\.bin/.test(f)?new Promise(()=>{}):raw(f)
+ const lib=await openMaterials({T,renderer,load,size,compressed:true})
+ assert.equal(got.length,doc.atlas.levels-doc.atlas.big)
+ assert.deepEqual(Buffer.concat(got),raw(doc.atlas.tail))
+ lib.dispose()
+ console.log('byte-identical grouped atlas tail',size,got.length)
+}
 const a=pageOrder(134,-287.7),b=pageOrder(-500,-860)
 assert.notDeepEqual(a,b)
 assert.deepEqual(pageOrder(1e22,Infinity),pageOrder(134,-288))
